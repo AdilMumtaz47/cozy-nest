@@ -28,11 +28,31 @@ One style per pin group (all 3 pins of a group share the style; the 3 angles/tex
 | Nov 28 | Cozy Christmas | Control (friend's style) — done |
 | Nov 29 | Christmas Table | **Collage Grid** — Adil's pick (Nov 27, "both are nice") — 3 pins built, Collage Grid style, verified |
 | Nov 30 | christmas-table-decor-ideas | **Text-Over-Photo** — Adil's other pick (Nov 27, "both are nice"); remade Nov 27 on his feedback (band rejected — title overlaid directly on the single photo, like the friend's pin) |
-| Nov 30 | christmas-living-room | **Top Text Band** |
-| Dec 1 | boho-living-room | **Photo-Only Editorial** |
-| Dec 1 | christmas-dining-room-decor-ideas | **List Preview** |
+| Nov 30 | christmas-living-room | **Center Label** (cream ornamental label on the photo, Bambrise sample "Living Room Ideas for More Warmth") — replaces Top Text Band, per Adil's Nov 28 samples |
+| Dec 1 | doorway-garland | **Big Number + Ribbon** (like the "8 Floor Lamp Ideas" sample) — FIRST by GSC, 61 impressions Nov 28 |
+| Dec 1 | diy-tree-collar | **Big Bold Title Filling the Frame** (like the "15 Warm Farmhouse Living Room Ideas" sample — Adil's favourite, Nov 28; huge bold condensed title over the photo) — SECOND by GSC, 18 impressions Nov 28 |
+| Dec 2 | boho-living-room | **Big Serif Title Over Photo** (like the "Fall Decorations 2026" sample) — REBUILT Nov 28: Adil rejected the photo-only versions ("no title on it why i never asked for plain images"). **Photo-Only Editorial is DEAD — every pin carries a title, never use plain pins again.** |
+| Dec 2 | christmas-dining-room-decor-ideas | **Collage + Scalloped Badge** (like the "24 Moroccan Themed Bedroom Ideas" sample — Adil's favourite, Nov 28; 4-photo collage + white scalloped centre badge + "Click for more" button + "Cozy Nest" footer strip) — replaces List Preview, moved from Dec 1 by the GSC re-order |
+
+**GSC re-order (Adil, Nov 28, ~14:46 PKT): "see again google console and see which keyword of artical getting impression move that first than rest of each".** Fresh 24h check Nov 28, ~2:51 PM PKT (period Nov 27 1 PM – Nov 28 12 PM): 87 impressions, 2 clicks. Doorway Garland 61 impressions / 1 click (pos 9.4), DIY Tree Collar 18 / 1 click (pos 8.4), Cozy Christmas 6 / 0 (pos 8.0, already pinned Nov 28), Afrohemian 1 (pos 5.0), Valentine Mantel 1 (pos 11.0). Top queries: "christmas tree collar ideas" 5 (pos 7.6), "hallway garland ideas" 5 (pos 7.6), "entryway garland ideas" 3 (pos 4.7). Queue now follows impression order: Doorway Garland first, DIY Tree Collar second; Afrohemian + Valentine Mantel are next in line by impressions (1 each) after the Dec 2 groups, unless Adil says otherwise.
 
 Final assignments set Nov 27 by Adil's picks (Collage Grid + Bottom Panel, now Text-Over-Photo) and the parent agent's expert call: the two table articles are near-identical topics on consecutive days, so the Collage Grid vs Text-Over-Photo pair is the cleanest style comparison in the whole test. The remaining three styles fill the Nov 30 / Dec 1 groups in the default order.
+
+## Adil's sample styles (Nov 28, 2026 — 16 screenshots, use in upcoming pins)
+
+Adil sent a batch of Pinterest pin screenshots as the style reference for upcoming groups ("these are the sample use them in upcoming pins and create images accordingly"). Grouped into families — several overlap the test styles above, these are the concrete references:
+
+1. **Big Number + Ribbon** — big number on top, script/bold title, ribbon line underneath ("56 Christmas Coffee Table Decor", "8 Floor Lamp Ideas", "15 Farmhouse Living Room Ideas").
+2. **Circle Badge** — large circular/oval badge with number + title centred over the photo ("19 Conversation-Friendly Seating Ideas", "40 Easy Home Decorating & Simple Hacks", ribbon at the bottom on the 40 one).
+3. **Center Label** — cream ornamental label/badge in the middle of the photo ("Fall Indoor Decorations Ideas", "Living Room Ideas for More Warmth").
+4. **Script Title Over Photo** — large script/serif title laid directly on the photo ("Cozy Wall Decor Ideas", "Cozy Living Room Ideas on a Budget", "Small Space Decor Ideas big on style").
+5. **Big Serif Title Over Photo** — bold serif title across the top of the photo ("Fall Decorations 2026").
+6. **Collage + Center Label** — grid of photos with a title label in the centre ("Winter Favourites", "21 Stunning Cozy Living Room Ideas", "23 Stunning Cozy Living Room Ideas").
+7. **Scalloped Badge Over Collage** — white scalloped/cloud badge with the title over a photo collage ("10 Beautiful Living Room Decor Ideas").
+8. **Step-by-Step Collage** — hero photo + numbered step photos ("DIY Christmas Table Centerpiece").
+9. **Clean Photo, No Text** — full photo, no overlay at all ("Luxury Fall Entryway Decor Ideas").
+
+**Rule still stands (Adil, Nov 27): pin images are built ON the day of posting, never pre-pulled.** These samples set the STYLE for each upcoming group; the images themselves get finalised on Nov 30 / Dec 1 / Dec 2 as the day comes. **OVERRIDE (Adil, Nov 28, ~14:55 PKT): "start desiging images so i see them and you schdule them for upcoming days" — he now wants the images designed in advance so he can see and approve them first, then they get scheduled. A build run for Nov 30 + Dec 1 + Dec 2 (15 pins) started Nov 28 afternoon; scheduling happens only after his approval of the images.** Source screenshots: `~/workspace/user/media_library/image/image-69fa128a.png`, `image-7f71ca1d.png`, `image-f69dbe14.png`, `image-5473b7d3.png`, `image-2e600cc8.png`, `image-57df6d2b.png`, `image-695f2fea.png`, `image-58b9e4a1.png`, `image-cbcba81d.png`, `image-cd7e2d63.png`, `image-238475dc.png`, `image-245ccfdf.png`, `image-86778695.png`, `image-520bff91.png`, `image-49ebd018.png`, `image-9f53986f.png`.
 
 ## How to measure (and how honest the read is)
 

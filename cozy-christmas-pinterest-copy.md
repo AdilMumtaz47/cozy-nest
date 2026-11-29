@@ -22,7 +22,7 @@ Pin images: `images/pins/cozy-christmas-pin1.png`, `cozy-christmas-pin2.png`, `c
 
 - Image: images/pins/cozy-christmas-pin2.png
 - Title: 30+ Cozy Christmas Ideas For Warm Mantels and Glowing Fireplaces
-- **SCHEDULED Nov 28, 11:00 AM PKT (by Muse through Adil's browser): https://www.pinterest.com/cozynestbysayed/scheduled-pin/4073806000406475200/ — real pin URL to record after it publishes.**
+- **PUBLISHED Nov 28, 11:00 AM PKT: https://www.pinterest.com/pin/1151091986066138183/ — 2 impressions, 1 pin click within ~4 hours (checked ~3:00 PM PKT).**
 - Description: Discover 30+ cozy Christmas ideas with glowing mantels, stockings, garland and candlelight 🕯️🔥 — classic fireplace looks that make the whole room glow. Click through to explore 30+ and dress your mantel like the holidays! #CozyChristmas #ChristmasMantel #ChristmasDecor #FireplaceDecor #ChristmasStockings #HolidayDecor #ChristmasIdeas #WarmHome #FestiveHome #WinterDecor #ChristmasGarland #CozyHome
 - URL: https://www.cozynesthomeideas.com/posts/cozy-christmas/?utm_source=pinterest&utm_medium=organic&utm_campaign=cozy-christmas-pin2
 - Board name: Cozy Christmas Decor Ideas
@@ -33,7 +33,7 @@ Pin images: `images/pins/cozy-christmas-pin1.png`, `cozy-christmas-pin2.png`, `c
 
 - Image: images/pins/cozy-christmas-pin3.png
 - Title: 30+ Cozy Christmas Ideas For Hot Cocoa Bars and Candlelit Tables
-- **SCHEDULED Nov 28, 5:00 PM PKT (by Muse through Adil's browser): https://www.pinterest.com/cozynestbysayed/scheduled-pin/4073812644854672704/ — real pin URL to record after it publishes.**
+- **PUBLISHED Nov 28, 5:00 PM PKT: https://www.pinterest.com/pin/1151091986066154399/ — 2 impressions so far (checked ~6:21 PM PKT).**
 - Description: Discover 30+ cozy Christmas ideas with hot cocoa bars, candlelit tables and festive kitchens ☕🎄 — sweet corners and glowing dinners for slow December evenings. Click through to explore 30+ and set up your own cocoa corner! #CozyChristmas #HotCocoaBar #ChristmasTable #ChristmasDecor #ChristmasIdeas #HolidayDecor #CandlelitDinner #FestiveHome #CozyHome #WinterDecor #ChristmasKitchen #HolidayBaking
 - URL: https://www.cozynesthomeideas.com/posts/cozy-christmas/?utm_source=pinterest&utm_medium=organic&utm_campaign=cozy-christmas-pin3
 - Board name: Cozy Christmas Decor Ideas

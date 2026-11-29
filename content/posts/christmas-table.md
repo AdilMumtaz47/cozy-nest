@@ -5,6 +5,7 @@ description: "30 christmas table ideas for a festive dinner — candlelit center
 keyword: "christmas table"
 category: "Christmas Decor"
 date: "2026-11-23"
+pin_url: "https://www.pinterest.com/pin/1151091986066200384/"
 images:
   - file: "christmas-table-red-green-gold-centerpiece.jpg"
     alt: "Classic red, green and gold christmas table centerpiece with pillar candles"
