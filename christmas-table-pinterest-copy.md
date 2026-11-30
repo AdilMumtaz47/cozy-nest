@@ -15,7 +15,7 @@ Pin images: `images/pins/christmas-table-pin1.png`, `christmas-table-pin2.png`, 
 - URL: https://www.cozynesthomeideas.com/posts/christmas-table/
 - Board name: Christmas Table Decor Ideas
 - Schedule time: Nov 29, 2026, 5:00 AM PKT
-- **SCHEDULED Nov 28, ~10:03 PKT (by Muse through Adil's browser): https://www.pinterest.com/cozynestbysayed/scheduled-pin/4073840633680453184/ — real pin URL to record after it publishes.**
+- **PUBLISHED Nov 29, 5:00 AM PKT: https://www.pinterest.com/pin/1151091986066200384/ — 0 impressions so far (checked ~9:19 AM PKT). Save button wired to this pin Nov 29 (commit 7ad37555, verified live).**
 - Tags: ChristmasTable, ChristmasDecor, ChristmasIdeas, HolidayDecor, FestiveTable, ChristmasDinner, TableDecor, HolidayTable, ChristmasCenterpiece, CozyChristmas, WinterDecor, FestiveHome
 
 ## Pin 2 — 11:00 AM PKT, Nov 29
@@ -26,7 +26,7 @@ Pin images: `images/pins/christmas-table-pin1.png`, `christmas-table-pin2.png`, 
 - URL: https://www.cozynesthomeideas.com/posts/christmas-table/?utm_source=pinterest&utm_medium=organic&utm_campaign=christmas-table-pin2
 - Board name: Christmas Table Decor Ideas
 - Schedule time: Nov 29, 2026, 11:00 AM PKT
-- **SCHEDULED Nov 28, ~10:03 PKT (by Muse through Adil's browser): https://www.pinterest.com/cozynestbysayed/scheduled-pin/4073846290319032960/ — real pin URL to record after it publishes.**
+- **PUBLISHED Nov 29, 11:00 AM PKT (on schedule, by itself): https://www.pinterest.com/pin/1151091986066216569/ — 2 impressions, 0 saves, 1 pin click at ~12:57 PM PKT.**
 - Tags: ChristmasTable, ChristmasDecor, VelvetNapkins, GoldChargers, ChristmasIdeas, HolidayDecor, FestiveTable, ChristmasDinner, TableDecor, Candlelight, CozyChristmas, HolidayTable
 
 ## Pin 3 — 5:00 PM PKT, Nov 29

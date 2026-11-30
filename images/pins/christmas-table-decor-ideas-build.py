@@ -2,13 +2,17 @@
 """Build 3 text-over-photo Pinterest pins for Cozy Nest:
 '30 Christmas Table Decor Ideas for a Warm, Festive Feast' (publish Nov 30, 2026).
 
-Style (LOCKED, approved Nov 27): single full-bleed photo, big crimson title
-overlaid directly on it -- big "30", bold serif "Christmas Table / Decor Ideas",
-Great Vibes script angle line. Title colour deep Christmas crimson (168, 8, 32).
-Soft CREAM glow behind the text: the text is rendered in light cream on its own
-layer, blurred, and composited behind the crimson text. NEVER blur black/dark
-pixels (an earlier build had a dark-smudge glow bug). No band, no panel,
-no leaf sprigs, no year badge.
+Style (LOCKED, approved Nov 27; TITLE COLOUR CHANGED Nov 29): single full-bleed
+photo, big title overlaid directly on it -- big "30", bold serif
+"Christmas Table / Decor Ideas", Great Vibes script angle line. Title colour
+was deep Christmas crimson (168, 8, 32) with a cream glow; Adil said Nov 29
+the crimson looks odd over the red candles on pins 1 and 2, so the title is
+now light CREAM (236, 229, 211) with a soft DARK halo behind it, which stays
+dominant on the warm candle photos. Pin 3 (collage + badge v2) is unaffected.
+Soft glow method: the text is rendered in the halo colour on its own layer,
+blurred, and composited behind the title text. NEVER blur black/dark pixels
+from the photo itself (an earlier build had a dark-smudge glow bug). No band,
+no panel, no leaf sprigs, no year badge.
 
 Photos are downscaled only, NEVER upscaled: every source used here is
 >=1024px wide, so the 1024x1536 canvas is reached by crop + downscale only.
@@ -25,8 +29,9 @@ SERIF = "/usr/share/fonts/truetype/dejavu/DejaVuSerif-Bold.ttf"
 SCRIPT = os.path.join(BASE, "fonts/GreatVibes-Regular.ttf")
 
 W, H = 1024, 1536
-CRIMSON = (168, 8, 32)
-CREAM = (236, 229, 211)   # light cream used for the glow layer only
+CRIMSON = (168, 8, 32)          # retired Nov 29 (looked odd over red candles)
+CREAM = (236, 229, 211)         # title colour since Nov 29
+DARK_HALO = (38, 20, 10)        # soft dark halo behind the cream title
 
 PINS = [
     {
@@ -58,19 +63,19 @@ def fit_font(path, text, start_size, max_width):
     return ImageFont.truetype(path, 20)
 
 
-def draw_centered_with_glow(base, text, font, y, color=CRIMSON):
-    """Draw one centered line with a soft cream glow behind it.
+def draw_centered_with_glow(base, text, font, y, color=CREAM, glow_color=DARK_HALO):
+    """Draw one centered line with a soft dark halo behind it.
 
-    Glow method: render the text in light cream on a transparent layer,
-    blur THAT layer (only cream pixels exist, so no dark smudge), composite
-    it twice for strength, then draw the crimson text on top.
+    Halo method: render the text in the halo colour on a transparent layer,
+    blur THAT layer (only halo-coloured pixels exist, so no smudge), composite
+    it twice for strength, then draw the cream text on top.
     Returns the y-coordinate just below the drawn line.
     """
     tmp = Image.new("RGBA", base.size, (0, 0, 0, 0))
     d = ImageDraw.Draw(tmp)
     tw = d.textlength(text, font=font)
     x = (W - tw) / 2
-    d.text((x, y), text, font=font, fill=CREAM + (255,))
+    d.text((x, y), text, font=font, fill=glow_color + (255,))
     glow = tmp.filter(ImageFilter.GaussianBlur(16))
     base.alpha_composite(glow)
     base.alpha_composite(glow)  # second pass strengthens the halo

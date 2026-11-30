@@ -5,6 +5,7 @@ description: "30 christmas living room ideas to make your main room warm and fes
 keyword: "christmas living room"
 category: "Christmas Decor"
 date: "2026-11-23"
+pin_url: "https://www.pinterest.com/pin/1151091986066282364/"
 images:
   - file: "christmas-living-room-bright-white-tree-fireplace.jpg"
     alt: "Bright white christmas living room with a lit tree, fireplace and cream sofas"

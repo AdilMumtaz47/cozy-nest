@@ -5,6 +5,7 @@ description: "30 christmas table decor ideas for a warm, festive feast — candl
 keyword: "christmas table decor ideas"
 category: "Christmas Decor"
 date: "2026-11-23"
+pin_url: "https://www.pinterest.com/pin/1151091986066282449/"
 images:
   - file: "christmas-table-decor-red-taper-candles-gold-charger.jpg"
     alt: "Christmas table decor with red taper candles, gold chargers and pinecone garland"
