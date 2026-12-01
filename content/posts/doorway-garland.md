@@ -5,6 +5,7 @@ description: "30 doorway garland ideas — front doors, interior doorways, arche
 keyword: "doorway garland"
 category: "Outdoor Decor"
 date: "2026-11-26"
+pin_url: "https://www.pinterest.com/pin/1151091986066355044/"
 images:
   - file: "doorway-garland-navy-front-door.jpg"
     alt: "Front door framed by a lit Christmas garland with silver ornaments and a wreath"

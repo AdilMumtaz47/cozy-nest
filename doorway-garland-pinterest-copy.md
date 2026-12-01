@@ -15,6 +15,7 @@ Pin images: `images/pins/doorway-garland-pin1.png`, `doorway-garland-pin2.png`, 
 - URL: https://www.cozynesthomeideas.com/posts/doorway-garland/
 - Board name: Doorway Garland Ideas
 - Schedule time: Dec 1, 2026, 5:00 AM PKT
+- PUBLISHED Dec 1, 5:00 AM PKT — real pin: https://www.pinterest.com/pin/1151091986066355044/
 - Tags: DoorwayGarland, ChristmasDecor, ChristmasIdeas, FrontDoorDecor, HolidayDecor, GarlandIdeas, ChristmasGarland, FestiveHome, WinterDecor, CozyChristmas, FrontPorchDecor, ChristmasEntryway
 
 ## Pin 2 — 11:00 AM PKT, Dec 1

@@ -15,6 +15,7 @@ Pin images: `images/pins/christmas-living-room-pin1.png`, `christmas-living-room
 - URL: https://www.cozynesthomeideas.com/posts/christmas-living-room/
 - Board name: Christmas Living Room Decor Ideas
 - Schedule time: Nov 30, 2026, 5:00 AM PKT
+- PUBLISHED Nov 30, 5:00 AM PKT — real pin: https://www.pinterest.com/pin/1151091986066282364/
 - Tags: ChristmasLivingRoom, ChristmasDecor, ChristmasIdeas, HolidayDecor, CozyChristmas, ChristmasLivingRoomDecor, FestiveHome, WinterDecor, ChristmasTree, FireplaceDecor, PlaidDecor, HolidayHome
 
 ## Pin 2 — 11:00 AM PKT, Nov 30
@@ -25,6 +26,7 @@ Pin images: `images/pins/christmas-living-room-pin1.png`, `christmas-living-room
 - URL: https://www.cozynesthomeideas.com/posts/christmas-living-room/?utm_source=pinterest&utm_medium=organic&utm_campaign=christmas-living-room-pin2
 - Board name: Christmas Living Room Decor Ideas
 - Schedule time: Nov 30, 2026, 11:00 AM PKT
+- PUBLISHED Nov 30, 11:00 AM PKT — real pin: https://www.pinterest.com/pin/1151091986066297990/
 - Tags: ChristmasLivingRoom, ChristmasDecor, ChristmasTree, GarlandMantel, FireplaceDecor, ChristmasIdeas, HolidayDecor, CozyChristmas, FestiveHome, WinterDecor, ChristmasMantel, HolidayHome
 
 ## Pin 3 — 5:00 PM PKT, Nov 30
@@ -35,4 +37,5 @@ Pin images: `images/pins/christmas-living-room-pin1.png`, `christmas-living-room
 - URL: https://www.cozynesthomeideas.com/posts/christmas-living-room/?utm_source=pinterest&utm_medium=organic&utm_campaign=christmas-living-room-pin3
 - Board name: Christmas Living Room Decor Ideas
 - Schedule time: Nov 30, 2026, 5:00 PM PKT
+- PUBLISHED Nov 30, 5:00 PM PKT — first copy https://www.pinterest.com/pin/1151091986066313067/ (5 imp at 20:05 check). Both copies removed by Pinterest after the duplicate delete (~20:07–20:15). RE-PUBLISHED Dec 1, 00:04 PKT on Adil's approval — new live pin: https://www.pinterest.com/pin/1151091986066338811/ (same image, title, description, link, board).
 - Tags: ChristmasLivingRoom, ChristmasDecor, StringLights, FairyLights, Candlelight, ChristmasIdeas, HolidayDecor, CozyChristmas, FestiveHome, WinterDecor, ChristmasLights, HolidayHome

@@ -15,7 +15,7 @@ Pin images: `images/pins/christmas-table-decor-ideas-pin1.png`, `christmas-table
 - URL: https://www.cozynesthomeideas.com/posts/christmas-table-decor-ideas/
 - Board name: Christmas Table Decor Ideas
 - Schedule time: Nov 30, 2026, 5:00 AM PKT
-- Scheduled pin (new, cream title): https://www.pinterest.com/cozynestbysayed/scheduled-pin/4077854193645690432/
+- PUBLISHED Nov 30, 5:00 AM PKT (new cream-title image) — real pin: https://www.pinterest.com/pin/1151091986066282449/
 - Tags: ChristmasTableDecor, ChristmasDecor, ChristmasIdeas, HolidayDecor, FestiveTable, ChristmasDinner, TableDecor, HolidayTable, ChristmasCenterpiece, CozyChristmas, WinterDecor, FestiveHome
 
 ## Pin 2 — 11:00 AM PKT, Nov 30
@@ -26,7 +26,7 @@ Pin images: `images/pins/christmas-table-decor-ideas-pin1.png`, `christmas-table
 - URL: https://www.cozynesthomeideas.com/posts/christmas-table-decor-ideas/?utm_source=pinterest&utm_medium=organic&utm_campaign=christmas-table-decor-ideas-pin2
 - Board name: Christmas Table Decor Ideas
 - Schedule time: Nov 30, 2026, 11:00 AM PKT
-- Scheduled pin (new, cream title): https://www.pinterest.com/cozynestbysayed/scheduled-pin/4077857518755683904/
+- PUBLISHED Nov 30, 11:00 AM PKT — real pin: https://www.pinterest.com/pin/1151091986066297912/
 - Tags: ChristmasTableDecor, ChristmasDecor, CandlelitDinner, ChristmasIdeas, HolidayDecor, FestiveTable, ChristmasDinner, TableDecor, ChristmasCenterpiece, CozyChristmas, WinterDecor, Candlelight
 
 ## Pin 3 — 5:00 PM PKT, Nov 30
@@ -37,4 +37,5 @@ Pin images: `images/pins/christmas-table-decor-ideas-pin1.png`, `christmas-table
 - URL: https://www.cozynesthomeideas.com/posts/christmas-table-decor-ideas/?utm_source=pinterest&utm_medium=organic&utm_campaign=christmas-table-decor-ideas-pin3
 - Board name: Christmas Table Decor Ideas
 - Schedule time: Nov 30, 2026, 5:00 PM PKT
+- PUBLISHED Nov 30, 5:00 PM PKT (collage + badge v2) — real pin: https://www.pinterest.com/pin/1151091986066313690/
 - Tags: ChristmasTableDecor, ChristmasDecor, ChristmasIdeas, HolidayDecor, FestiveTable, ChristmasDinner, TableDecor, HolidayTable, BerryGarland, ChristmasCenterpiece, CozyChristmas, WinterDecor

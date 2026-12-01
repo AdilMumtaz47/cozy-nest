@@ -15,6 +15,7 @@ Pin images: `images/pins/diy-tree-collar-pin1.png`, `diy-tree-collar-pin2.png`, 
 - URL: https://www.cozynesthomeideas.com/posts/diy-tree-collar/
 - Board name: DIY Tree Collar Ideas
 - Schedule time: Dec 1, 2026, 5:00 AM PKT
+- PUBLISHED Dec 1, 5:00 AM PKT — real pin: https://www.pinterest.com/pin/1151091986066355173/
 - Tags: DIYTreeCollar, TreeCollar, ChristmasTree, ChristmasDecor, ChristmasIdeas, HolidayDecor, FarmhouseChristmas, ChristmasTreeDecor, CozyChristmas, WinterDecor, ChristmasDIY, HolidayHome
 
 ## Pin 2 — 11:00 AM PKT, Dec 1

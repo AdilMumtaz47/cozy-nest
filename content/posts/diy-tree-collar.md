@@ -5,6 +5,7 @@ description: "30 diy tree collar ideas in metal, wicker, rattan, burlap and fabr
 keyword: "diy tree collar"
 category: "Christmas Decor"
 date: "2026-11-26"
+pin_url: "https://www.pinterest.com/pin/1151091986066355173/"
 images:
   - file: "diy-tree-collar-burlap-gingham-bow.jpg"
     alt: "Burlap sack tree collar tied with a gingham bow under a flocked tree"
