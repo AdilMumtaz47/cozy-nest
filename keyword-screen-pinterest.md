@@ -405,3 +405,36 @@ Borderline notes: phrase 1's count of 8 includes "Top 3 Creative Designs"; exclu
 4. christmas nursery baby (STRONG, 2) — overlaps the live christmas nursery decor ideas article (baby angle); kept in queue with the overlap flagged.
 
 Discovery candidates (autocomplete extensions seen in settled dropdowns, for screen #9): gingerbread door decorations / decor / ideas / doorway decor / cover / decorating contest / decorating ideas / display / ideas for school; gingerbread house door decoration ideas / decoration / decoration diy / for classroom / front door decorations / door ideas; gingerbread man door decoration ideas; gingerbread classroom door decoration ideas; grinch door decorations diy / for classroom / for office / for school / christmas; christmas baby nursery decor; baby christmas tree nursery; christmas decor for baby nursery; baby girl nursery christmas decor; christmas baby boy nursery decor; neo deco interior design / living room / bedroom / kitchen; console table decor ideas for entryway / modern; entryway console table decor ideas / modern; christmas home decor ideas 2026; christmas tree decor ideas 2026 / 2026-2027; christmas mantle ideas 2026 simple / decor / farmhouse; garland on mantle christmas with tv; stocking hanging ideas no fireplace diy / wall; mantel decor ideas with tv above / christmas.
+
+## Screen #9 — Dec 3, 2026 (device browser, signed in as cozynestbysayed)
+20 phrases screened. 1 STRONG, 5 WINNABLE, 14 REJECT. Method as before: exact-phrase autocomplete check (settled dropdown, one retry if blank), then listicle count of first 12 pin cards (visible headings only; image-only numbers, years, prices, sizes, product quantities excluded).
+
+| # | Phrase | Autocomplete exact | Listicles (top 12) | Verdict |
+|---|--------|-------------------|-------------------|---------|
+| 1 | lunar new year living room decor ideas | No | 7 | REJECT |
+| 2 | christmas mantle ideas 2026 simple | No | 11 | REJECT |
+| 3 | christmas mantle ideas 2026 farmhouse | Glitch — dropdown blank | 7 | REJECT |
+| 4 | gingerbread classroom door decoration ideas | Glitch — dropdown blank | 6 | WINNABLE |
+| 5 | gingerbread house office door decoration ideas | Glitch — dropdown blank | 5 | WINNABLE |
+| 6 | christmas mantel ideas 2026 decor | No | 7 | REJECT |
+| 7 | spring mantel decorating ideas | No | 9 | REJECT |
+| 8 | easter table decor ideas simple | No | 7 | REJECT |
+| 9 | easter table decor ideas for kids | Glitch — dropdown blank | 9 | REJECT |
+| 10 | coffee bar ideas for small spaces | No | 10 | REJECT |
+| 11 | rental friendly home decor ideas | No | 9 | REJECT |
+| 12 | boho bathroom decor ideas on a budget | Glitch — dropdown blank | 7 | REJECT (borderline — see note) |
+| 13 | neutral kitchen wall decor ideas | Glitch — dropdown blank | 7 | REJECT |
+| 14 | small apartment decor ideas on a budget | No | 7 | REJECT |
+| 15 | home decor ideas for 2027 | No | 5 | WINNABLE |
+| 16 | christmas decor ideas 2027 trends | No | 5 | WINNABLE |
+| 17 | home decor trends forecast 2027 | No | 6 | WINNABLE |
+| 18 | home library cozy | No | 12 | REJECT |
+| 19 | half bathroom small | No | 2 | STRONG |
+| 20 | home library dark academia | YES | 8 | REJECT (saturated by exact autocomplete match) |
+
+Passers (6): half bathroom small STRONG (2); gingerbread classroom door decoration ideas WINNABLE (6); gingerbread house office door decoration ideas WINNABLE (5); home decor ideas for 2027 WINNABLE (5); christmas decor ideas 2027 trends WINNABLE (5); home decor trends forecast 2027 WINNABLE (6).
+Duplicate filter (Section 3.4): home decor ideas for 2027, christmas decor ideas 2027 trends, home decor trends forecast 2027 are RESERVES — same cluster as the live 2027 home decor / 2027 christmas decor / 2027 interior design trends articles. Genuine new: half bathroom small (powder-room angle, distinct from the general bathroom articles), gingerbread classroom door decoration ideas (teachers), gingerbread house office door decoration ideas (workplace).
+5th article pick: half bathroom small — STRONG, evergreen, added to the writing batch (now 5 articles: tree 2027, grinch door, console table, nursery baby, half bathroom small).
+Borderline: boho bathroom decor ideas on a budget counted 7 (REJECT), but one count was a description-text pin with no heading element; excluding it gives 6 (WINNABLE). Kept as a spare, not written now.
+Notes: dropdown rendered blank on 6 phrases (#3, #4, #5, #9, #12, #13), retried once, stayed blank. #4 reloaded and re-read cleanly after Pinterest reordered pins. #16's count includes "50 Photos Of Christmas Home Decor..." — excluding it gives 4, still WINNABLE.
+Discovery candidates for screen #10 (from settled dropdowns): simple christmas mantle ideas 2026; christmas mantel decorating ideas 2026; christmas mantel decor ideas 2026; spring mantel decorating ideas with tv / farmhouse / modern / 2026 / rustic / simple / under tv / bohemian / spring summer / vintage / garland; simple easter table decor ideas; easter table setting ideas simple decor; easter table decor ideas spring / simple cheap / 2026 / outdoor / centerpieces / for kids / cheap / for church / diy; coffee bar ideas corner / modern / diy / office / black / home; coffee bar ideas luxury; coffee and tea bar ideas for small spaces; home coffee and wine bar ideas for small spaces; coffee bar ideas kitchen small spaces / mini; rental-friendly home decor ideas (hyphenated); home decor ideas rental friendly; small apartment decor ideas budget; small apartment decor ideas on a budget living room / for women / bedroom / diy / for guys / boho / college; budget-friendly small apartment decor ideas; home decor ideas living room 2027; home decor ideas 2027; christmas home decor ideas 2027; modern home decor ideas 2027; home decor ideas 2027 trends; home decor spring trends forecast 2027; cozy home library ideas aesthetic / reading chairs / corner / room / reading room / dark / bright / and colorful / green / cottage / ideas; cozy home library ideas for small spaces; half bathroom ideas small; half bathroom decor ideas small; small half bathroom ideas; half bathroom small modern; half bathroom ideas modern small / on a budget; half bathroom wall decor ideas; half bathroom small with shower; half bathroom decor ideas farmhouse / modern; home library dark academia aesthetic / small / cozy / ideas / wallpaper / bedroom / office / desk; lunar new year decor ideas for living room.
