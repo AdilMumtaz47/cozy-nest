@@ -364,3 +364,44 @@ SENSITIVITY NOTE (from the screen run): counts use pin headings only, as in all 
 KEY FINDING: the friend's biggest board topics are all crowded — mudroom (11), entryway (10), home library decor (9), mens bedroom (8), half bathroom (9), home lighting (9), indoor plants (10), diy wall art (9). His advantage is volume + early start, not low competition on those phrases.
 Discovery candidates (autocomplete): mudroom farmhouse/with bench/laundry-room combo/sage green; home library cozy/small/dark academia/reading nook/ceiling lighting; half bathroom small/modern/farmhouse/with wallpaper; christmas sunroom "christmas decor ideas sunroom"/"for sunroom"; christmas nursery baby/toddler/girl/boy; new year living room "living room new year decor ideas"/lunar new year.
 Adil's call (Nov 27, "push the strong one quickly"): STRONG christmas sunroom + Christmas WINNABLEs (laundry, nursery) go next in the writing queue, ahead of the 2027 WINNABLEs (Christmas peaks Dec 7). Sent to the 2027 articles coordinator as a reordered queue Nov 27, 12:51 PKT.
+
+## Screen #8 — Dec 3, 2026 (15:13–15:29 PKT, device browser, signed in as Cozy Nest, search-only)
+
+Method: file's rules — exact phrase in settled autocomplete = saturated/reject; listicle count in top 12 (heading must promise a numbered list; numbers only in the pin image NOT counted): 0–3 STRONG, 4–6 WINNABLE, 7+ REJECT.
+
+| Phrase | Autocomplete exact? | Listicles top 12 | Verdict |
+|---|---|---|---|
+| gingerbread door decoration ideas | No | 8 | REJECT |
+| gingerbread door | No | 8 | REJECT |
+| gingerbread house door | No | 5 | WINNABLE |
+| grinch door decorations | No | 4 | WINNABLE |
+| door decorations christmas | No | 9 | REJECT |
+| christmas mantle ideas 2026 | No | 8 | REJECT |
+| garland on mantle with tv | No | 9 | REJECT |
+| stocking hanging ideas no fireplace | No | 7 | REJECT |
+| gingerbread house door decorations diy | No | 5 | WINNABLE |
+| tree topper ideas unique | YES | 11 | REJECT (saturated; also 7+ listicles) |
+| neo deco interior | No | 6 | WINNABLE |
+| christmas decor ideas sunroom | No | 5 | WINNABLE |
+| christmas nursery baby | No | 2 | STRONG |
+| living room new year decor ideas | No | 6 | WINNABLE |
+| home decor ideas living room 2027 | Glitch — dropdown blank twice | 7 | REJECT |
+| christmas home decor ideas 2027 | No | 5 | WINNABLE |
+| christmas tree decor ideas 2027 | No | 3 | STRONG |
+| 2027 interior design trends living room | No | 6 | WINNABLE |
+| console table decor ideas entryway | No | 4 | WINNABLE |
+| mantel decor ideas with tv | No | 10 | REJECT |
+
+Tally: 2 STRONG, 9 WINNABLE, 9 REJECT. Only one exact autocomplete match: tree topper ideas unique. No Pinterest block or session drop; all 20 screened.
+
+Borderline notes: phrase 1's count of 8 includes "Top 3 Creative Designs"; excluding it still 7, still REJECT. Phrase 16's count of 5 excludes "50 Photos Of Christmas Home Decor…" (photo-gallery count, not a list of ideas); counting it would make 6, still WINNABLE. Phrase 9's count of 5 includes the "20+ DIY Christmas Door Decorations" pin whose number is in its visible pin title.
+
+**Duplicate filter (Section 3.4 — one article per topic cluster): 7 of the 11 passers duplicate a live article's cluster and are RESERVES, not new articles** — gingerbread house door + gingerbread house door decorations diy (live: gingerbread house door decorations); christmas decor ideas sunroom (live: christmas sunroom decor ideas); neo deco interior (live: neo deco); living room new year decor ideas (live: new year living room decor ideas); christmas home decor ideas 2027 (live: 2027 christmas decor ideas); 2027 interior design trends living room (live: 2027 interior design trends).
+
+**Genuine new articles (4), ranked — Adil's Dec 3 call: "its always your call do reserch and than choose which pin need to be live first you are the expert over here":**
+1. christmas tree decor ideas 2027 (STRONG, 3) — write first, its pins go live first.
+2. grinch door decorations (WINNABLE, 4) — door decor is surging now (GSC top queries today are gingerbread door).
+3. console table decor ideas entryway (WINNABLE, 4) — evergreen entryway cluster.
+4. christmas nursery baby (STRONG, 2) — overlaps the live christmas nursery decor ideas article (baby angle); kept in queue with the overlap flagged.
+
+Discovery candidates (autocomplete extensions seen in settled dropdowns, for screen #9): gingerbread door decorations / decor / ideas / doorway decor / cover / decorating contest / decorating ideas / display / ideas for school; gingerbread house door decoration ideas / decoration / decoration diy / for classroom / front door decorations / door ideas; gingerbread man door decoration ideas; gingerbread classroom door decoration ideas; grinch door decorations diy / for classroom / for office / for school / christmas; christmas baby nursery decor; baby christmas tree nursery; christmas decor for baby nursery; baby girl nursery christmas decor; christmas baby boy nursery decor; neo deco interior design / living room / bedroom / kitchen; console table decor ideas for entryway / modern; entryway console table decor ideas / modern; christmas home decor ideas 2026; christmas tree decor ideas 2026 / 2026-2027; christmas mantle ideas 2026 simple / decor / farmhouse; garland on mantle christmas with tv; stocking hanging ideas no fireplace diy / wall; mantel decor ideas with tv above / christmas.
