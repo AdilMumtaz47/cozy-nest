@@ -37,5 +37,5 @@ Pin images: `images/pins/christmas-table-pin1.png`, `christmas-table-pin2.png`, 
 - URL: https://www.cozynesthomeideas.com/posts/christmas-table/?utm_source=pinterest&utm_medium=organic&utm_campaign=christmas-table-pin3
 - Board name: Christmas Table Decor Ideas
 - Schedule time: Nov 29, 2026, 5:00 PM PKT
-- **SCHEDULED Nov 28, ~10:03 PKT (by Muse through Adil's browser): https://www.pinterest.com/cozynestbysayed/scheduled-pin/4073850605083481728/ — real pin URL to record after it publishes.**
+- **PUBLISHED Nov 29, 5:00 PM PKT — real pin: https://www.pinterest.com/pin/1151091986066234831/**
 - Tags: ChristmasTable, ChristmasDecor, CandlelitDinner, ChristmasIdeas, HolidayDecor, FestiveTable, ChristmasDinner, TableDecor, CozyChristmas, WinterDecor, HolidayBaking, ChristmasCenterpiece

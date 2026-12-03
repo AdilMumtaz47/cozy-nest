@@ -15,6 +15,7 @@ Pin images: `images/pins/christmas-dining-room-decor-ideas-pin1.png`, `christmas
 - URL: https://www.cozynesthomeideas.com/posts/christmas-dining-room-decor-ideas/
 - Board name: Christmas Dining Room Decor Ideas
 - Schedule time: Dec 2, 2026, 5:00 AM PKT
+- PUBLISHED Dec 2, 5:00 AM PKT — real pin: https://www.pinterest.com/pin/1151091986066424612/
 - Tags: ChristmasDiningRoom, ChristmasDecor, ChristmasIdeas, HolidayDecor, DiningRoomDecor, ChristmasDinner, FestiveHome, CozyChristmas, WinterDecor, ChristmasTable, HolidayTable, ChristmasCenterpiece
 
 ## Pin 2 — 11:00 AM PKT, Dec 2
@@ -25,6 +26,7 @@ Pin images: `images/pins/christmas-dining-room-decor-ideas-pin1.png`, `christmas
 - URL: https://www.cozynesthomeideas.com/posts/christmas-dining-room-decor-ideas/?utm_source=pinterest&utm_medium=organic&utm_campaign=christmas-dining-room-decor-ideas-pin2
 - Board name: Christmas Dining Room Decor Ideas
 - Schedule time: Dec 2, 2026, 11:00 AM PKT
+- PUBLISHED Dec 2, 11:00 AM PKT — real pin: https://www.pinterest.com/pin/1151091986066438650/
 - Tags: ChristmasDiningRoom, ChristmasDecor, Candlelight, ChristmasIdeas, HolidayDecor, DiningRoomDecor, ChristmasDinner, FestiveHome, CozyChristmas, WinterDecor, ChristmasTable, HolidayTable
 
 ## Pin 3 — 5:00 PM PKT, Dec 2
@@ -35,4 +37,5 @@ Pin images: `images/pins/christmas-dining-room-decor-ideas-pin1.png`, `christmas
 - URL: https://www.cozynesthomeideas.com/posts/christmas-dining-room-decor-ideas/?utm_source=pinterest&utm_medium=organic&utm_campaign=christmas-dining-room-decor-ideas-pin3
 - Board name: Christmas Dining Room Decor Ideas
 - Schedule time: Dec 2, 2026, 5:00 PM PKT
+- PUBLISHED Dec 2, 5:00 PM PKT — real pin: https://www.pinterest.com/pin/1151091986066452833/
 - Tags: ChristmasDiningRoom, ChristmasDecor, ChristmasIdeas, HolidayDecor, DiningRoomDecor, ChristmasDinner, FestiveHome, CozyChristmas, WinterDecor, ChristmasTable, HolidayTable, FarmhouseChristmas

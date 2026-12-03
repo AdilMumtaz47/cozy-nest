@@ -26,6 +26,7 @@ Pin images: `images/pins/doorway-garland-pin1.png`, `doorway-garland-pin2.png`, 
 - URL: https://www.cozynesthomeideas.com/posts/doorway-garland/?utm_source=pinterest&utm_medium=organic&utm_campaign=doorway-garland-pin2
 - Board name: Doorway Garland Ideas
 - Schedule time: Dec 1, 2026, 11:00 AM PKT
+- PUBLISHED Dec 1, 11:00 AM PKT — real pin: https://www.pinterest.com/pin/1151091986066370817/
 - Tags: DoorwayGarland, ChristmasDecor, HangingOrnaments, ChristmasIdeas, HolidayDecor, GarlandIdeas, ChristmasGarland, FestiveHome, WinterDecor, CozyChristmas, ChristmasOrnaments, InteriorDecor
 
 ## Pin 3 — 5:00 PM PKT, Dec 1
@@ -36,4 +37,5 @@ Pin images: `images/pins/doorway-garland-pin1.png`, `doorway-garland-pin2.png`, 
 - URL: https://www.cozynesthomeideas.com/posts/doorway-garland/?utm_source=pinterest&utm_medium=organic&utm_campaign=doorway-garland-pin3
 - Board name: Doorway Garland Ideas
 - Schedule time: Dec 1, 2026, 5:00 PM PKT
+- PUBLISHED Dec 1, 5:00 PM PKT — real pin: https://www.pinterest.com/pin/1151091986066385256/
 - Tags: DoorwayGarland, ChristmasDecor, FrontDoorDecor, ChristmasIdeas, HolidayDecor, GarlandIdeas, ChristmasGarland, FestiveHome, WinterDecor, CozyChristmas, ChristmasEntryway, FrontPorchDecor

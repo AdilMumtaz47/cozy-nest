@@ -5,6 +5,7 @@ description: "30 boho living room ideas for a relaxed, layered home — rattan f
 keyword: "boho living room"
 category: "Living Room Decor"
 date: "2026-11-23"
+pin_url: "https://www.pinterest.com/pin/1151091986066424510/"
 images:
   - file: "boho-living-room-macrame-kilim-pillows.jpg"
     alt: "Boho living room with macrame wall hanging and colorful kilim pillows"

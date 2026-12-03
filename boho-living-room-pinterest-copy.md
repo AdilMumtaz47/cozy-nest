@@ -5,7 +5,7 @@ Board (NEW — create in Pinterest before scheduling): **Boho Living Room Ideas*
 
 > Relaxed boho living room ideas for a home that feels collected, not decorated — rattan and macrame, jute rugs, warm earth tones and plants at every height. Save the rooms you love and follow along for more cozy, layered inspiration for living rooms and small spaces.
 
-Pin images: `images/pins/boho-living-room-pin1.png`, `boho-living-room-pin2.png`, `boho-living-room-pin3.png` — all 1024×1536, Photo-Only Editorial style (one full-bleed real article photo, no text). Descriptions written by Muse following the Cozy Christmas pattern (workflow §§6–7).
+Pin images: `images/pins/boho-living-room-pin1.png`, `boho-living-room-pin2.png`, `boho-living-room-pin3.png` — all 1024×1536, Big Serif Title Over Photo style (full-bleed real article photo + big rust serif title with script subtitle). Descriptions written by Muse following the Cozy Christmas pattern (workflow §§6–7).
 
 ## Pin 1 — 5:00 AM PKT, Dec 2
 
@@ -16,6 +16,7 @@ Pin images: `images/pins/boho-living-room-pin1.png`, `boho-living-room-pin2.png`
 - URL: https://www.cozynesthomeideas.com/posts/boho-living-room/
 - Board name: Boho Living Room Ideas
 - Schedule time: Dec 2, 2026, 5:00 AM PKT
+- PUBLISHED Dec 2, 5:00 AM PKT — real pin: https://www.pinterest.com/pin/1151091986066424510/
 - Tags: BohoLivingRoom, BohoDecor, BohemianDecor, LivingRoomIdeas, BohoHome, RattanDecor, MacrameDecor, JuteRug, EarthTones, CozyHome, BohoStyle, HomeDecor
 
 ## Pin 2 — 11:00 AM PKT, Dec 2
@@ -27,6 +28,7 @@ Pin images: `images/pins/boho-living-room-pin1.png`, `boho-living-room-pin2.png`
 - URL: https://www.cozynesthomeideas.com/posts/boho-living-room/?utm_source=pinterest&utm_medium=organic&utm_campaign=boho-living-room-pin2
 - Board name: Boho Living Room Ideas
 - Schedule time: Dec 2, 2026, 11:00 AM PKT
+- PUBLISHED Dec 2, 11:00 AM PKT — real pin: https://www.pinterest.com/pin/1151091986066438601/
 - Tags: BohoLivingRoom, BohoDecor, HangingPlants, FloorCushions, MacrameDecor, BohemianDecor, LivingRoomIdeas, BohoHome, PlantLover, CozyHome, BohoStyle, HomeDecor
 
 ## Pin 3 — 5:00 PM PKT, Dec 2
@@ -38,4 +40,5 @@ Pin images: `images/pins/boho-living-room-pin1.png`, `boho-living-room-pin2.png`
 - URL: https://www.cozynesthomeideas.com/posts/boho-living-room/?utm_source=pinterest&utm_medium=organic&utm_campaign=boho-living-room-pin3
 - Board name: Boho Living Room Ideas
 - Schedule time: Dec 2, 2026, 5:00 PM PKT
+- PUBLISHED Dec 2, 5:00 PM PKT — real pin: https://www.pinterest.com/pin/1151091986066452798/
 - Tags: BohoLivingRoom, BohoDecor, BasketWall, Mudcloth, Afrohemian, BohemianDecor, LivingRoomIdeas, BohoHome, EarthTones, CozyHome, BohoStyle, HomeDecor

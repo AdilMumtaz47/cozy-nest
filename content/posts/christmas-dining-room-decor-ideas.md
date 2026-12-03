@@ -5,6 +5,7 @@ description: "30 christmas dining room decor ideas for a warm, festive gathering
 keyword: "christmas dining room decor ideas"
 category: "Dining Room Decor"
 date: "2026-11-24"
+pin_url: "https://www.pinterest.com/pin/1151091986066424612/"
 images:
   - file: "christmas-dining-room-decor-ideas-long-wooden-table-greenery-runner.jpg"
     alt: "Christmas dining room with a long wooden table, greenery runner and red napkins"

@@ -26,6 +26,7 @@ Pin images: `images/pins/diy-tree-collar-pin1.png`, `diy-tree-collar-pin2.png`, 
 - URL: https://www.cozynesthomeideas.com/posts/diy-tree-collar/?utm_source=pinterest&utm_medium=organic&utm_campaign=diy-tree-collar-pin2
 - Board name: DIY Tree Collar Ideas
 - Schedule time: Dec 1, 2026, 11:00 AM PKT
+- PUBLISHED Dec 1, 11:00 AM PKT — real pin: https://www.pinterest.com/pin/1151091986066370806/
 - Tags: DIYTreeCollar, TreeCollar, BurlapDecor, ChristmasTree, ChristmasDecor, ChristmasIdeas, HolidayDecor, FarmhouseChristmas, ChristmasTreeDecor, CozyChristmas, WinterDecor, ChristmasDIY
 
 ## Pin 3 — 5:00 PM PKT, Dec 1
@@ -36,4 +37,5 @@ Pin images: `images/pins/diy-tree-collar-pin1.png`, `diy-tree-collar-pin2.png`, 
 - URL: https://www.cozynesthomeideas.com/posts/diy-tree-collar/?utm_source=pinterest&utm_medium=organic&utm_campaign=diy-tree-collar-pin3
 - Board name: DIY Tree Collar Ideas
 - Schedule time: Dec 1, 2026, 5:00 PM PKT
+- PUBLISHED Dec 1, 5:00 PM PKT — real pin: https://www.pinterest.com/pin/1151091986066384948/
 - Tags: DIYTreeCollar, TreeCollar, WickerBasket, RattanDecor, ChristmasTree, ChristmasDecor, ChristmasIdeas, HolidayDecor, FarmhouseChristmas, CozyChristmas, WinterDecor, ChristmasDIY
