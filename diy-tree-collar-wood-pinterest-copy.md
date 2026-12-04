@@ -42,4 +42,5 @@ Pin images: `images/pins/diy-tree-collar-wood-pin1.png`, `diy-tree-collar-wood-p
 - URL: https://www.cozynesthomeideas.com/posts/diy-tree-collar-wood/?utm_source=pinterest&utm_medium=organic&utm_campaign=diy-tree-collar-wood-pin3
 - Board name: DIY Wood Tree Collar Ideas
 - Schedule time: Dec 4, 2026, 5:00 PM PKT
+- Live pin: https://www.pinterest.com/pin/1151091986066600681/ — VERIFIED LIVE Dec 4, 20:01 PKT; board holds exactly 3 pins, no duplicates; stats 0 (just published).
 - Tags: DIYTreeCollar, WoodTreeCollar, StainedWood, BarnDoor, ChristmasTree, ChristmasDecor, ChristmasIdeas, HolidayDecor, RusticChristmas, FarmhouseChristmas, CozyChristmas, WinterDecor

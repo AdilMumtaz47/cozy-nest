@@ -42,4 +42,5 @@ Pin images: `images/pins/garland-on-mantle-pin1.png`, `garland-on-mantle-pin2.pn
 - URL: https://www.cozynesthomeideas.com/posts/garland-on-mantle/?utm_source=pinterest&utm_medium=organic&utm_campaign=garland-on-mantle-pin3
 - Board name: Garland on Mantle Ideas
 - Schedule time: Dec 4, 2026, 5:00 PM PKT
+- Live pin: https://www.pinterest.com/pin/1151091986066600679/ — VERIFIED LIVE Dec 4, 20:01 PKT; board holds exactly 3 pins, no duplicates; stats 0 (just published).
 - Tags: GarlandOnMantle, MantelDecor, ChristmasOrnaments, ChristmasMantel, ChristmasDecor, ChristmasIdeas, HolidayDecor, FireplaceDecor, ChristmasGarland, FestiveHome, WinterDecor, ChristmasFireplace

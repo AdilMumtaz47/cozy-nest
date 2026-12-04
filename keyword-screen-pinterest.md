@@ -470,3 +470,65 @@ Duplicate filter (Section 3.4): half bathroom decor ideas small is a RESERVE —
 Borderline: #9 coffee bar ideas diy at 6, top edge of WINNABLE. #8 coffee bar ideas modern, #13 small apartment decor ideas on a budget living room, #19 home decor ideas 2027 all at 7, lowest REJECT band — a re-check could tip any. #17's 0 counts the first 12 only; the 15th card is "16 Brilliant Half Bathroom Ideas…", so listicles sit just below the cut. #18's 2 includes "30 Moody Home Library Ideas…" whose title rendered as pin link text, not a separate heading.
 Session note: midway through #15 the original tab closed unexpectedly; reopened Pinterest in a new tab, still signed in, re-verified #15's first 12 cards (identical results/order), completed #15–#20 without further issues. No block, no bot check.
 Discovery candidates for screen #11 (from settled dropdowns): spring farmhouse mantel decorating ideas; spring fireplace mantel decorating ideas farmhouse; spring mantel decorating ideas farmhouse country / under tv / with tv above; mantel christmas decorating ideas 2026; coffee bar ideas corner counter / cabinet / wall / kitchen counter / decor; mini coffee bar ideas corner; coffee bar shelf ideas corner; coffee bar ideas for small corner spaces; modern coffee bar countertop ideas; modern coffee bar shelves ideas; coffee bar ideas diy small spaces / plans / corner / ikea / cabinet; diy coffee bar ideas for small spaces; coffee and tea bar ideas small spaces; rental-friendly home decor ideas for apartments / small spaces / kitchen / budget / living room / bedroom; rental-friendly apartment decor ideas; small apartment decor ideas budget living room / budget friendly; small apartment decor ideas on a budget bedroom / for renters / diy; small apartment living room decor ideas on a budget; budget-friendly small apartment decor ideas living room / for renters / diy; cozy home library ideas small spaces; home library ideas cozy aesthetic; small home dark academia library; half bathroom decor ideas small modern / boho / spaces / on a budget / farmhouse / wallpaper / shelves / dark / cozy / contemporary / for renters / neutral; home decor ideas 2027 trends; home decor ideas living room 2027; home decor ideas for 2027; christmas home decor ideas 2027; modern home decor ideas 2027.
+
+## Screen #11 — Dec 4, 2026 (device browser, signed in as cozynestbysayed)
+20 phrases screened. 1 STRONG, 3 WINNABLE, 16 REJECT. Method as before: exact-phrase autocomplete check (settled dropdown, one retry if blank), then listicle count of first 12 pin cards (visible headings only).
+
+| # | Phrase | Autocomplete exact | Listicles (top 12) | Verdict |
+|---|--------|-------------------|-------------------|---------|
+| 1 | spring farmhouse mantel decorating ideas | YES | 9 | REJECT (saturated) |
+| 2 | spring fireplace mantel decorating ideas farmhouse | Blank, twice | 7 | REJECT |
+| 3 | spring mantel decorating ideas farmhouse country | Blank, twice | 11 | REJECT |
+| 4 | mantel christmas decorating ideas 2026 | No | 7 | REJECT |
+| 5 | coffee bar ideas corner counter | No | 8 | REJECT |
+| 6 | mini coffee bar ideas corner | No | 8 | REJECT |
+| 7 | coffee bar shelf ideas corner | No | 7 | REJECT |
+| 8 | coffee bar ideas for small corner spaces | No | 8 | REJECT |
+| 9 | modern coffee bar countertop ideas | No | 9 | REJECT |
+| 10 | modern coffee bar shelves ideas | Blank, twice | 8 | REJECT |
+| 11 | coffee bar ideas diy small spaces | No | 3 | STRONG |
+| 12 | diy coffee bar ideas for small spaces | No | 5 | WINNABLE |
+| 13 | coffee and tea bar ideas small spaces | No | 7 | REJECT |
+| 14 | rental-friendly home decor ideas for apartments | Blank, twice | 10 | REJECT |
+| 15 | rental-friendly apartment decor ideas | No | 9 | REJECT |
+| 16 | small apartment decor ideas budget living room | No | 8 | REJECT |
+| 17 | small apartment living room decor ideas on a budget | No | 6 | WINNABLE (borderline, rechecked) |
+| 18 | cozy home library ideas small spaces | No | 8 | REJECT |
+| 19 | home library ideas cozy aesthetic | Blank, twice | 9 | REJECT |
+| 20 | coffee bar ideas diy plans | Blank, twice | 5 | WINNABLE |
+
+Passers (4): coffee bar ideas diy small spaces STRONG (3); diy coffee bar ideas for small spaces WINNABLE (5); coffee bar ideas diy plans WINNABLE (5); small apartment living room decor ideas on a budget WINNABLE (6).
+Duplicate filter (Section 3.4): the THREE coffee bar phrases are RESERVES — same cluster as the live Coffee Bar Ideas DIY article (Dec 4). Genuine new (1): small apartment living room decor ideas on a budget (WINNABLE, borderline confirmed).
+Borderline: #17 at 6, top edge of WINNABLE, rechecked by reload, still 6. #2, #4, #7, #13 all at 7, lowest REJECT band.
+Discovery candidates for screen #12 (from settled dropdowns): spring farmhouse mantel decorating ideas 2024; spring farmhouse mantel decor; spring mantel decorating ideas farmhouse style; spring mantel decorating ideas farmhouse simple; spring farmhouse mantel decorating ideas simple; spring farmhouse mantel decorating ideas diy; spring farmhouse mantel decorating ideas 2025; spring farmhouse mantel decorating ideas for tv; spring farmhouse mantel decorating ideas cozy; spring mantel decorating ideas farmhouse diy; christmas mantel decorating ideas 2026; coffee bar ideas kitchen counter corner decor; kitchen counter corner coffee bar ideas; small coffee bar ideas counter space corner store; coffee bar counter corner ideas; coffee bar countertop ideas corner; small corner counter coffee bar ideas; small coffee bar ideas counter space corner table; coffee bar ideas kitchen counter corner design; small coffee bar ideas counter space corner; coffee bar ideas kitchen counter corner farmhouse; coffee bar ideas for corner kitchen counters; small corner countertop coffee bar ideas; coffee corner ideas with mini bar; corner coffee bar ideas with mini fridge; corner shelf coffee bar ideas; coffee and wine bar ideas small spaces corner; coffee bar ideas for small spaces corner; corner coffee bar ideas small spaces; corner coffee bar ideas diy small spaces; modern countertop coffee bar ideas; coffee bar ideas diy small spaces rustic; diy coffee bar ideas small spaces kitchen; coffee bar ideas small spaces diy; coffee and wine bar ideas small spaces diy; coffee and tea bar ideas for small spaces; coffee/tea bar ideas for small spaces; home decor ideas living room on a budget kitchens small spaces apartment; christmas decor ideas for living room apartment small budget; cozy home library ideas for small spaces.
+
+## Screen #12 — Dec 4, 2026 (device browser, signed in as cozynestbysayed)
+20 phrases screened. 0 STRONG, 4 WINNABLE, 16 REJECT. Method as before: exact-phrase autocomplete check (settled dropdown, one retry if blank), then listicle count of first 12 pin cards (visible headings only).
+
+| # | Phrase | Autocomplete exact | Listicles (top 12) | Verdict |
+|---|--------|-------------------|-------------------|---------|
+| 1 | spring farmhouse mantel decor | YES | 10 | REJECT (saturated) |
+| 2 | spring mantel decorating ideas farmhouse style | Blank, twice | 10 | REJECT |
+| 3 | spring mantel decorating ideas farmhouse simple | Blank, twice | 9 | REJECT |
+| 4 | spring farmhouse mantel decorating ideas diy | Blank, twice | 7 | REJECT |
+| 5 | spring farmhouse mantel decorating ideas for tv | No | 8 | REJECT |
+| 6 | spring mantel decorating ideas farmhouse diy | Blank, twice | 9 | REJECT |
+| 7 | christmas mantel decorating ideas 2026 | No | 7 | REJECT |
+| 8 | corner coffee bar ideas small spaces | YES | 9 | REJECT (saturated) |
+| 9 | coffee bar ideas for small spaces corner | No | 8 | REJECT |
+| 10 | corner shelf coffee bar ideas | No | 6 | WINNABLE (borderline, rechecked) |
+| 11 | coffee bar ideas kitchen counter corner decor | Blank, twice | 8 | REJECT |
+| 12 | kitchen counter corner coffee bar ideas | No | 5 | WINNABLE |
+| 13 | coffee bar counter corner ideas | No | 9 | REJECT |
+| 14 | corner coffee bar ideas with mini fridge | Blank, twice | 4 | WINNABLE |
+| 15 | coffee and wine bar ideas small spaces corner | YES | 2 | REJECT (saturated; count alone would be STRONG) |
+| 16 | modern countertop coffee bar ideas | No | 10 | REJECT |
+| 17 | coffee bar ideas diy small spaces rustic | Blank, twice | 5 | WINNABLE |
+| 18 | christmas decor ideas for living room apartment small budget | Blank, twice | 8 | REJECT |
+| 19 | home decor ideas living room on a budget kitchens small spaces apartment | Blank, twice | 8 | REJECT |
+| 20 | spring farmhouse mantel decorating ideas cozy | Blank, twice | 9 | REJECT |
+
+Passers (4, all WINNABLE): corner coffee bar ideas with mini fridge (4); kitchen counter corner coffee bar ideas (5); coffee bar ideas diy small spaces rustic (5); corner shelf coffee bar ideas (6).
+Duplicate filter (Section 3.4): ALL FOUR are RESERVES — same coffee bar cluster as the live Coffee Bar Ideas DIY article (Dec 4). Genuine new articles from screen #12: 0. Writing batch remains 1 article (small apartment living room decor ideas on a budget, from screen #11).
+Note: the discovery pool is now very coffee-heavy — screen #13's candidates are mostly coffee/wine bar and spring mantel variants, the same families already mined. Next screen should seed FRESH phrase families (new rooms/topics not yet screened) instead of more variants of these.
+Discovery candidates for screen #13 (from settled dropdowns): spring farmhouse mantel decorating ideas; spring farmhouse mantel decor ideas; spring fireplace mantel decorating ideas farmhouse; spring mantel decorating ideas farmhouse country; farmhouse spring mantel decorating ideas; mantel christmas decorating ideas 2026; coffee bar ideas for small corner spaces; small corner coffee bar ideas bedroom; coffee bar ideas small corner; small corner coffee bar ideas kitchen cabinets; small coffee bar ideas counter space corner store; rustic small corner coffee bar ideas; small corner counter coffee bar ideas; home bar ideas small corner coffee; small coffee bar ideas counter space corner table; small corner coffee bar ideas office; corner coffee bar ideas diy small spaces; coffee bar shelf ideas corner; corner coffee bar ideas kitchen counter; coffee bar ideas kitchen counter corner design; coffee bar ideas kitchen counter corner farmhouse; coffee bar ideas kitchen counter corner shelves; coffee bar corner counter ideas; small corner counter coffee bar ideas; small coffee bar ideas counter space corner; corner counter top coffee bar ideas; coffee bar ideas counter corner decor; coffee and wine bar ideas small spaces; home coffee and wine bar ideas small spaces; coffee and wine bar ideas for small spaces; coffee wine bar ideas small spaces apartment; wine and coffee bar ideas small spaces apartment; wine and coffee bar ideas small spaces kitchen; coffee/wine bar ideas small spaces rustic; coffee wine bar ideas small spaces; coffee and wine bar ideas small spaces diy; modern coffee bar countertop ideas.
