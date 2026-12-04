@@ -1,5 +1,7 @@
 # Garland on Mantle — Pinterest copy (publish Dec 4, 2026)
 
+**SCHEDULED Dec 3, 17:53 PKT:** all 3 pins scheduled for Dec 4 (5 AM / 11 AM / 5 PM PKT), verified on the Scheduled Pins page. Images scheduled are Adil's Gemini versions — pin 1 `Gemini_Generated_Image_h2vewdh2vewdh2ve.jpg`, pin 2 `Gemini_Generated_Image_po2zy2po2zy2po2z.jpg`, pin 3 `Gemini_Generated_Image_p0dhnnp0dhnnp0dh.jpg` — NOT the Muse-built `images/pins/*.png` masters listed below. Board "Garland on Mantle Ideas" created: https://www.pinterest.com/cozynestbysayed/garland-on-mantle-ideas/. Public pin URLs appear only once each pin publishes — wire `pin_url` after pin 1 goes live (5 AM Dec 4) and verify by curl.
+
 Article: "30 Garland on Mantle Ideas for a Warm, Festive Home" — keyword `garland on mantle`, category Christmas Decor, WINNABLE passer.
 Board (NEW — create in Pinterest before scheduling): **Garland on Mantle Ideas**
 

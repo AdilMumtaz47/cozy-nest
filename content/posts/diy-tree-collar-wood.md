@@ -5,6 +5,7 @@ description: "30 diy tree collar wood ideas — reclaimed wood, pallet wood, sta
 keyword: "diy tree collar wood"
 category: "Christmas Decor"
 date: "2026-11-26"
+pin_url: "https://www.pinterest.com/pin/1151091986066569947/"
 images:
   - file: "diy-tree-collar-wood-pallet-collar-living-room.jpg"
     alt: "Lit Christmas tree in a pallet wood collar in a cozy living room"

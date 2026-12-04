@@ -1,5 +1,7 @@
 # DIY Wood Tree Collar — Pinterest copy (publish Dec 4, 2026)
 
+**SCHEDULED Dec 3, 17:53 PKT:** all 3 pins scheduled for Dec 4 (5 AM / 11 AM / 5 PM PKT), verified on the Scheduled Pins page. Images scheduled are Adil's Gemini versions — pin 1 is the edited fix `~/workspace/your_files/diy-tree-collar-wood-pins/pin1-fixed.jpg` (word "Tree" added), pins 2–3 are `Gemini_Generated_Image_dexmrldexmrldexm.jpg` / `Gemini_Generated_Image_ysnmjzysnmjzysnm.jpg` — NOT the Muse-built `images/pins/*.png` masters listed below. Board "DIY Wood Tree Collar Ideas" created: https://www.pinterest.com/cozynestbysayed/diy-wood-tree-collar-ideas/. Public pin URLs appear only once each pin publishes — wire `pin_url` after pin 1 goes live (5 AM Dec 4) and verify by curl.
+
 Article: "30 DIY Wood Tree Collar Ideas for a Rustic Christmas" — keyword `diy tree collar wood`, category Christmas Decor, STRONG passer.
 Board (NEW — create in Pinterest before scheduling): **DIY Wood Tree Collar Ideas**
 

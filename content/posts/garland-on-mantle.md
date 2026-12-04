@@ -5,6 +5,7 @@ description: "30 garland on mantle ideas — lush greenery, eucalyptus, pinecone
 keyword: "garland on mantle"
 category: "Christmas Decor"
 date: "2026-11-26"
+pin_url: "https://www.pinterest.com/pin/1151091986066569857/"
 images:
   - file: "garland-on-mantle-classic-stockings-wreath.jpg"
     alt: "Fireplace mantel with a lush green garland, white stockings and a lit wreath"
