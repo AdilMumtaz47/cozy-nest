@@ -438,3 +438,35 @@ Duplicate filter (Section 3.4): home decor ideas for 2027, christmas decor ideas
 Borderline: boho bathroom decor ideas on a budget counted 7 (REJECT), but one count was a description-text pin with no heading element; excluding it gives 6 (WINNABLE). Kept as a spare, not written now.
 Notes: dropdown rendered blank on 6 phrases (#3, #4, #5, #9, #12, #13), retried once, stayed blank. #4 reloaded and re-read cleanly after Pinterest reordered pins. #16's count includes "50 Photos Of Christmas Home Decor..." — excluding it gives 4, still WINNABLE.
 Discovery candidates for screen #10 (from settled dropdowns): simple christmas mantle ideas 2026; christmas mantel decorating ideas 2026; christmas mantel decor ideas 2026; spring mantel decorating ideas with tv / farmhouse / modern / 2026 / rustic / simple / under tv / bohemian / spring summer / vintage / garland; simple easter table decor ideas; easter table setting ideas simple decor; easter table decor ideas spring / simple cheap / 2026 / outdoor / centerpieces / for kids / cheap / for church / diy; coffee bar ideas corner / modern / diy / office / black / home; coffee bar ideas luxury; coffee and tea bar ideas for small spaces; home coffee and wine bar ideas for small spaces; coffee bar ideas kitchen small spaces / mini; rental-friendly home decor ideas (hyphenated); home decor ideas rental friendly; small apartment decor ideas budget; small apartment decor ideas on a budget living room / for women / bedroom / diy / for guys / boho / college; budget-friendly small apartment decor ideas; home decor ideas living room 2027; home decor ideas 2027; christmas home decor ideas 2027; modern home decor ideas 2027; home decor ideas 2027 trends; home decor spring trends forecast 2027; cozy home library ideas aesthetic / reading chairs / corner / room / reading room / dark / bright / and colorful / green / cottage / ideas; cozy home library ideas for small spaces; half bathroom ideas small; half bathroom decor ideas small; small half bathroom ideas; half bathroom small modern; half bathroom ideas modern small / on a budget; half bathroom wall decor ideas; half bathroom small with shower; half bathroom decor ideas farmhouse / modern; home library dark academia aesthetic / small / cozy / ideas / wallpaper / bedroom / office / desk; lunar new year decor ideas for living room.
+
+## Screen #10 — Dec 4, 2026 (device browser, signed in as cozynestbysayed)
+20 phrases screened. 2 STRONG, 2 WINNABLE, 16 REJECT. Method as before: exact-phrase autocomplete check (settled dropdown, one retry if blank), then listicle count of first 12 pin cards (visible headings only; image-only numbers, years, prices, sizes, product quantities excluded).
+
+| # | Phrase | Autocomplete exact | Listicles (top 12) | Verdict |
+|---|--------|-------------------|-------------------|---------|
+| 1 | spring mantel decorating ideas farmhouse | No | 9 | REJECT |
+| 2 | spring mantel decorating ideas modern | No | 8 | REJECT |
+| 3 | spring mantel decorating ideas with tv | No | 5 | WINNABLE |
+| 4 | easter table decor ideas spring | No | 10 | REJECT |
+| 5 | easter table decor ideas 2026 | Glitch — dropdown blank | 10 | REJECT |
+| 6 | easter table decor ideas for church | Glitch — dropdown blank | 10 | REJECT |
+| 7 | coffee bar ideas corner | YES | — | REJECT (saturated) |
+| 8 | coffee bar ideas modern | No | 7 | REJECT |
+| 9 | coffee bar ideas diy | No | 6 | WINNABLE |
+| 10 | coffee and tea bar ideas for small spaces | No | 8 | REJECT |
+| 11 | rental-friendly home decor ideas | YES | — | REJECT (saturated) |
+| 12 | small apartment decor ideas budget | No | 8 | REJECT |
+| 13 | small apartment decor ideas on a budget living room | No | 7 | REJECT |
+| 14 | budget-friendly small apartment decor ideas | YES | — | REJECT (saturated) |
+| 15 | cozy home library ideas for small spaces | No | 8 | REJECT |
+| 16 | cozy home library ideas aesthetic | No | 8 | REJECT |
+| 17 | half bathroom decor ideas small | No | 0 | STRONG |
+| 18 | home library dark academia small | No | 2 | STRONG |
+| 19 | home decor ideas 2027 | No | 7 | REJECT |
+| 20 | christmas mantel decorating ideas 2026 | No | 8 | REJECT |
+
+Passers (4): half bathroom decor ideas small STRONG (0); home library dark academia small STRONG (2); spring mantel decorating ideas with tv WINNABLE (5); coffee bar ideas diy WINNABLE (6).
+Duplicate filter (Section 3.4): half bathroom decor ideas small is a RESERVE — same cluster as the live half bathroom small article (Dec 3). Genuine new (3): home library dark academia small (STRONG), spring mantel decorating ideas with tv (WINNABLE), coffee bar ideas diy (WINNABLE).
+Borderline: #9 coffee bar ideas diy at 6, top edge of WINNABLE. #8 coffee bar ideas modern, #13 small apartment decor ideas on a budget living room, #19 home decor ideas 2027 all at 7, lowest REJECT band — a re-check could tip any. #17's 0 counts the first 12 only; the 15th card is "16 Brilliant Half Bathroom Ideas…", so listicles sit just below the cut. #18's 2 includes "30 Moody Home Library Ideas…" whose title rendered as pin link text, not a separate heading.
+Session note: midway through #15 the original tab closed unexpectedly; reopened Pinterest in a new tab, still signed in, re-verified #15's first 12 cards (identical results/order), completed #15–#20 without further issues. No block, no bot check.
+Discovery candidates for screen #11 (from settled dropdowns): spring farmhouse mantel decorating ideas; spring fireplace mantel decorating ideas farmhouse; spring mantel decorating ideas farmhouse country / under tv / with tv above; mantel christmas decorating ideas 2026; coffee bar ideas corner counter / cabinet / wall / kitchen counter / decor; mini coffee bar ideas corner; coffee bar shelf ideas corner; coffee bar ideas for small corner spaces; modern coffee bar countertop ideas; modern coffee bar shelves ideas; coffee bar ideas diy small spaces / plans / corner / ikea / cabinet; diy coffee bar ideas for small spaces; coffee and tea bar ideas small spaces; rental-friendly home decor ideas for apartments / small spaces / kitchen / budget / living room / bedroom; rental-friendly apartment decor ideas; small apartment decor ideas budget living room / budget friendly; small apartment decor ideas on a budget bedroom / for renters / diy; small apartment living room decor ideas on a budget; budget-friendly small apartment decor ideas living room / for renters / diy; cozy home library ideas small spaces; home library ideas cozy aesthetic; small home dark academia library; half bathroom decor ideas small modern / boho / spaces / on a budget / farmhouse / wallpaper / shelves / dark / cozy / contemporary / for renters / neutral; home decor ideas 2027 trends; home decor ideas living room 2027; home decor ideas for 2027; christmas home decor ideas 2027; modern home decor ideas 2027.

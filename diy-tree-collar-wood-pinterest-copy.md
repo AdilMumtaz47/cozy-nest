@@ -26,6 +26,7 @@ Pin images: `images/pins/diy-tree-collar-wood-pin1.png`, `diy-tree-collar-wood-p
 - Image: images/pins/diy-tree-collar-wood-pin2.png
 - Source photo: images/diy-tree-collar-wood/diy-tree-collar-wood-rustic-pallet-box.jpg (rustic pallet wood box collar holding a lit tree, 768px — upscaled 1.5x, no 1024px pallet photo exists in the article folder)
 - Title: 30+ DIY Wood Tree Collar Ideas For Pallet and Reclaimed Wood
+- Live pin: https://www.pinterest.com/pin/1151091986066585498/ (verified live Dec 4, 14:33 PKT; board holds exactly pins 1 and 2, no duplicates)
 - Description: Discover 30+ DIY wood tree collar ideas with pallet and reclaimed wood 🎄✨ — weathered planks and rustic boxes that give your tree a warm, handmade base. Click through to explore 30+ and pick your reclaimed-wood collar! #DIYTreeCollar #WoodTreeCollar #PalletWood #ReclaimedWood #ChristmasTree #ChristmasDecor #ChristmasIdeas #HolidayDecor #RusticChristmas #FarmhouseChristmas #CozyChristmas #ChristmasDIY
 - URL: https://www.cozynesthomeideas.com/posts/diy-tree-collar-wood/?utm_source=pinterest&utm_medium=organic&utm_campaign=diy-tree-collar-wood-pin2
 - Board name: DIY Wood Tree Collar Ideas

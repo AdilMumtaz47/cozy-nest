@@ -26,6 +26,7 @@ Pin images: `images/pins/garland-on-mantle-pin1.png`, `garland-on-mantle-pin2.pn
 - Image: images/pins/garland-on-mantle-pin2.png
 - Source photos (2×2): images/garland-on-mantle/garland-on-mantle-berry-wreath-candlesticks.jpg, garland-on-mantle-gold-red-stockings.jpg, garland-on-mantle-knit-stockings-pine.jpg, garland-on-mantle-wreath-garland-lanterns.jpg
 - Title: 30+ Garland on Mantle Ideas For Stockings and Lit Wreaths
+- Live pin: https://www.pinterest.com/pin/1151091986066585660/ (verified live Dec 4, 14:33 PKT; board holds exactly pins 1 and 2, no duplicates)
 - Description: Discover 30+ garland on mantle ideas with hanging stockings and a lit wreath 🎄✨ — a classic mantel dressed for Christmas morning. Click through to explore 30+ and dress your mantel with stockings! #GarlandOnMantle #MantelDecor #ChristmasStockings #ChristmasMantel #ChristmasDecor #ChristmasIdeas #HolidayDecor #FireplaceDecor #ChristmasGarland #FestiveHome #WinterDecor #CozyChristmas
 - URL: https://www.cozynesthomeideas.com/posts/garland-on-mantle/?utm_source=pinterest&utm_medium=organic&utm_campaign=garland-on-mantle-pin2
 - Board name: Garland on Mantle Ideas
