@@ -5,6 +5,7 @@ description: "Christmas tree decor ideas 2027: 30 fresh looks — emerald and go
 keyword: "christmas tree decor ideas 2027"
 category: "Christmas Decor"
 date: "2026-12-03"
+pin_url: "https://www.pinterest.com/pin/1151091986066643447/"
 images:
   - file: "christmas-tree-decor-ideas-2027-emerald-gold-tree.jpg"
     alt: "Emerald and gold Christmas tree with gold ornaments beside a green velvet sofa"

@@ -5,6 +5,7 @@ description: "30 christmas nursery baby ideas for a baby's first Christmas — k
 keyword: "christmas nursery baby"
 category: "Christmas Decor"
 date: "2026-12-03"
+pin_url: "https://www.pinterest.com/pin/1151091986066643273/"
 images:
   - file: "christmas-nursery-baby-milestone-blanket-teddy.jpg"
     alt: "My First Christmas blanket with a red teddy bear laid out flat for a baby's first Christmas photo"
