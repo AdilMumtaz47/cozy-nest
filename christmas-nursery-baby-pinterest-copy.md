@@ -17,6 +17,7 @@ Pin images: Adil builds them in Gemini from the reference style (white scalloped
 - Board name: Christmas Nursery Baby Ideas
 - Schedule time: Dec 5, 2026, 5:00 AM PKT
 - Tags: ChristmasNursery, BabysFirstChristmas, NurseryDecor, ChristmasDecor, ChristmasIdeas, HolidayDecor, BabyChristmas, FirstChristmas, NurseryIdeas, CozyChristmas, WinterDecor, ChristmasBaby
+- Live pin (verified Dec 5, 08:49 PKT): https://www.pinterest.com/pin/1151091986066643273/ — Save button wired (pin_url in frontmatter, commit cc607f6d, verified live by curl: pin URL appears 2x on the article page).
 
 ## Pin 2 — 11:00 AM PKT, Dec 5
 
@@ -28,6 +29,7 @@ Pin images: Adil builds them in Gemini from the reference style (white scalloped
 - Board name: Christmas Nursery Baby Ideas
 - Schedule time: Dec 5, 2026, 11:00 AM PKT
 - Tags: ChristmasNursery, BabysFirstChristmas, FirstStocking, NurseryDecor, ChristmasDecor, ChristmasIdeas, HolidayDecor, BabyChristmas, FirstChristmas, NurseryIdeas, CozyChristmas, ChristmasBaby
+- Live pin (verified Dec 5, 17:29 PKT): https://www.pinterest.com/pin/1151091986066658692/ — title matches, 0 impressions/saves/clicks at check.
 
 ## Pin 3 — 5:00 PM PKT, Dec 5
 
@@ -39,3 +41,4 @@ Pin images: Adil builds them in Gemini from the reference style (white scalloped
 - Board name: Christmas Nursery Baby Ideas
 - Schedule time: Dec 5, 2026, 5:00 PM PKT
 - Tags: ChristmasNursery, BabysFirstChristmas, CribMobile, NurseryDecor, ChristmasDecor, ChristmasIdeas, HolidayDecor, BabyChristmas, FirstChristmas, NurseryIdeas, CozyChristmas, ChristmasBaby
+- Live pin (verified Dec 5, 17:29 PKT): https://www.pinterest.com/pin/1151091986066675946/ — title matches, 0 impressions/saves/clicks at check.

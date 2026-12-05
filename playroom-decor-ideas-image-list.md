@@ -1,0 +1,36 @@
+# Playroom Decor Ideas — Image List
+
+30 real photos, each verified by eye (contact sheets of the finished files) for watermarks, off-topic content, people as the subject and AI tells. All JPEG, quality 82. No upscaling; square/landscape sources centre-cropped to portrait where noted.
+
+1. playroom-decor-ideas-reading-nook-teepee.jpg — 896x1200 portrait — source: https://images.suite101.com/wp-content/uploads/2026/03/Playroom-Teepee.jpg (via https://suite101.com/30-playroom-ideas/)
+2. playroom-decor-ideas-labelled-toy-storage-bins.jpg — 896x1200 portrait — source: https://images.suite101.com/wp-content/uploads/2026/03/Labeled-Bin-Zone.jpg (via https://suite101.com/30-toy-rotation-storage-ideas/)
+3. playroom-decor-ideas-forward-facing-bookshelf.jpg — 810x1080 portrait — source: https://i.etsystatic.com/52157633/r/il/5e7a07/6729972728/il_1080xN.6729972728_76ys.jpg (via https://www.etsy.com/listing/1889704205/montessori-bookshelf-kids-bookshelf) — centre-cropped from 1080x1080 square
+4. playroom-decor-ideas-art-corner-easel.jpg — 896x1200 portrait — source: https://images.suite101.com/wp-content/uploads/2026/03/Kids-Art-Station.jpg (via https://suite101.com/30-playroom-ideas/)
+5. playroom-decor-ideas-chalkboard-wall.jpg — 896x1200 portrait — source: https://images.suite101.com/wp-content/uploads/2026/03/Chalkboard-Wall-2.jpg (via https://suite101.com/30-playroom-ideas/)
+6. playroom-decor-ideas-colourful-play-rug-zone.jpg — 1125x1500 portrait — source: https://i5.walmartimages.com/asr/583ff787-381e-4447-9f64-112ff0a5952a.d191d46a80075696b77af0ae5b4f6e48.jpeg (via n/a) — centre-cropped from 1500x1500 square
+7. playroom-decor-ideas-toy-rotation-baskets.jpg — 736x1104 portrait — source: https://anurisjourney.com/wp-content/uploads/2026/06/Montessori-Toy-Rotation-Shelf-for-Toddlers.jpg (via https://anurisjourney.com/neutral-kids-room-ideas-that-never-go-out-of-style/) — EXCEPTION: sub-768px short side (source tops out at this size; never upscaled)
+8. playroom-decor-ideas-dress-up-corner.jpg — 896x1200 portrait — source: https://images.suite101.com/wp-content/uploads/2026/03/Costume-Dress-Up-Station.jpg (via https://suite101.com/30-playroom-closet-ideas/)
+9. playroom-decor-ideas-lego-building-table.jpg — 896x1200 portrait — source: https://images.suite101.com/wp-content/uploads/2026/03/Lego-Storage-Table.jpg (via https://suite101.com/30-playroom-ideas/)
+10. playroom-decor-ideas-craft-table-chairs.jpg — 896x1200 portrait — source: https://images.suite101.com/wp-content/uploads/2026/03/Playroom-Storage.jpg (via https://suite101.com/30-playroom-ideas/)
+11. playroom-decor-ideas-cube-storage-trofast.jpg — 896x1200 portrait — source: https://images.suite101.com/wp-content/uploads/2026/03/Trofast-Storage-Station.jpg (via https://suite101.com/30-playroom-ideas/)
+12. playroom-decor-ideas-soft-foam-play-mats.jpg — 896x1200 portrait — source: https://images.suite101.com/wp-content/uploads/2026/03/Toddler-Playroom.jpg (via https://suite101.com/30-playroom-ideas/)
+13. playroom-decor-ideas-kids-art-gallery-wall.jpg — 896x1200 portrait — source: https://images.suite101.com/wp-content/uploads/2026/03/Kids-Art-Eclectic-Display.jpg (via https://suite101.com/30-eclectic-frame-wall-ideas/)
+14. playroom-decor-ideas-pastel-colour-story.jpg — 896x1200 portrait — source: https://images.suite101.com/wp-content/uploads/2026/03/Pastel-Playroom.jpg (via https://suite101.com/30-playroom-ideas/)
+15. playroom-decor-ideas-toy-kitchen-pretend-play.jpg — 1522x2030 portrait — source: https://i.etsystatic.com/17543774/r/il/f7d818/5253016479/il_fullxfull.5253016479_3uoi.jpg (via https://ttmc.co.ca/Kids-Toy-Kitchen-Kitchen-Pretend-Play-for-Toddler-668-125824.html) — centre-cropped from 3000x2030 landscape
+16. playroom-decor-ideas-jungle-wall-mural.jpg — 896x1200 portrait — source: https://images.suite101.com/wp-content/uploads/2026/03/Jungle-Theme-Playroom.jpg (via https://suite101.com/30-playroom-ideas/)
+17. playroom-decor-ideas-hidden-storage-ottoman.jpg — 896x1200 portrait — source: https://images.suite101.com/wp-content/uploads/2026/03/Hidden-Storage-Playroom.jpg (via https://suite101.com/30-playroom-ideas/)
+18. playroom-decor-ideas-reading-canopy.jpg — 896x1200 portrait — source: https://images.suite101.com/wp-content/uploads/2026/03/Kids-Reading-Nook.jpg (via https://suite101.com/30-playroom-ideas/)
+19. playroom-decor-ideas-pegboard-art-supplies.jpg — 896x1200 portrait — source: https://images.suite101.com/wp-content/uploads/2026/03/Large-pegboard-for-playroom.jpg (via https://suite101.com/30-sensory-playroom-ideas/)
+20. playroom-decor-ideas-music-corner.jpg — 1024x1536 portrait — source: https://sereneandspace.com/img/image15_indoor-playground-ideas_diy-musical-instruments.jpg (via https://sereneandspace.com/blog/indoor-playground-designs/)
+21. playroom-decor-ideas-sensory-wall-panel.jpg — 896x1200 portrait — source: https://images.suite101.com/wp-content/uploads/2026/03/Tactile-sensory-wall-panel.jpg (via https://suite101.com/30-playroom-ideas/)
+22. playroom-decor-ideas-climbing-arch-slide.jpg — 896x1200 portrait — source: https://images.suite101.com/wp-content/uploads/2026/03/Minimalist-Playroom-For-Kids.jpg (via https://suite101.com/30-playroom-ideas/)
+23. playroom-decor-ideas-montessori-low-shelves.jpg — 896x1200 portrait — source: https://images.suite101.com/wp-content/uploads/2026/03/Montessori-Play-Space.jpg (via https://suite101.com/30-playroom-ideas/)
+24. playroom-decor-ideas-display-shelves-books.jpg — 896x1200 portrait — source: https://images.suite101.com/wp-content/uploads/2026/03/Wall-Mounted-Bookshelf.jpg (via https://suite101.com/30-playroom-ideas/)
+25. playroom-decor-ideas-window-seat-reading.jpg — 896x1200 portrait — source: https://images.suite101.com/wp-content/uploads/2026/03/Window-Seat-Playroom-1.jpg (via https://suite101.com/30-small-playroom-ideas/)
+26. playroom-decor-ideas-bunting-garland.jpg — 1024x1536 portrait — source: https://lightandlayer.com/img/image14_what-to-do-with-an-extra-room-ideas_set-up-a-kids-playroom.jpg (via https://lightandlayer.com/blog/extra-room-ideas/)
+27. playroom-decor-ideas-homework-study-desk.jpg — 896x1200 portrait — source: https://images.suite101.com/wp-content/uploads/2026/03/Pastel-Kids-Study-Space.jpg (via https://suite101.com/30-playroom-ideas/)
+28. playroom-decor-ideas-stuffed-animal-hammock.jpg — 1078x1438 portrait — source: https://vidsells.com/upload/photos/2026/06/1M1XdnZ92CXDM6CfcXKG_13_2ace40b2d4ca4009be916775d25be532_image.jpg (via https://vidsells.com/watch/stuffed-animal-storage-hammock-review-cute-corner-toy-organizer-for-plush-toys-amp-nursery-dec_aZtXtrNEGdNyHr1.html) — centre-cropped from 1453x1438
+29. playroom-decor-ideas-rolling-toy-cart.jpg — 1000x1500 portrait — source: https://i.pinimg.com/originals/83/cf/93/83cf9339232978a713f60edf24719887.jpg (via https://hauskoi.netlify.app/ikea-spielzeug-aufbewahrung) — resized from 2676x4014
+30. playroom-decor-ideas-whole-room-tidy-overview.jpg — 896x1200 portrait — source: https://images.suite101.com/wp-content/uploads/2026/03/Gender-Neutral-Playroom-1.jpg (via https://suite101.com/30-playroom-ideas/)
+
+Sub-768px exceptions: 1 — playroom-decor-ideas-toy-rotation-baskets.jpg (736x1104, source tops out there). Kept as-is, never upscaled.

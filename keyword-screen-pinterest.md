@@ -532,3 +532,36 @@ Passers (4, all WINNABLE): corner coffee bar ideas with mini fridge (4); kitchen
 Duplicate filter (Section 3.4): ALL FOUR are RESERVES — same coffee bar cluster as the live Coffee Bar Ideas DIY article (Dec 4). Genuine new articles from screen #12: 0. Writing batch remains 1 article (small apartment living room decor ideas on a budget, from screen #11).
 Note: the discovery pool is now very coffee-heavy — screen #13's candidates are mostly coffee/wine bar and spring mantel variants, the same families already mined. Next screen should seed FRESH phrase families (new rooms/topics not yet screened) instead of more variants of these.
 Discovery candidates for screen #13 (from settled dropdowns): spring farmhouse mantel decorating ideas; spring farmhouse mantel decor ideas; spring fireplace mantel decorating ideas farmhouse; spring mantel decorating ideas farmhouse country; farmhouse spring mantel decorating ideas; mantel christmas decorating ideas 2026; coffee bar ideas for small corner spaces; small corner coffee bar ideas bedroom; coffee bar ideas small corner; small corner coffee bar ideas kitchen cabinets; small coffee bar ideas counter space corner store; rustic small corner coffee bar ideas; small corner counter coffee bar ideas; home bar ideas small corner coffee; small coffee bar ideas counter space corner table; small corner coffee bar ideas office; corner coffee bar ideas diy small spaces; coffee bar shelf ideas corner; corner coffee bar ideas kitchen counter; coffee bar ideas kitchen counter corner design; coffee bar ideas kitchen counter corner farmhouse; coffee bar ideas kitchen counter corner shelves; coffee bar corner counter ideas; small corner counter coffee bar ideas; small coffee bar ideas counter space corner; corner counter top coffee bar ideas; coffee bar ideas counter corner decor; coffee and wine bar ideas small spaces; home coffee and wine bar ideas small spaces; coffee and wine bar ideas for small spaces; coffee wine bar ideas small spaces apartment; wine and coffee bar ideas small spaces apartment; wine and coffee bar ideas small spaces kitchen; coffee/wine bar ideas small spaces rustic; coffee wine bar ideas small spaces; coffee and wine bar ideas small spaces diy; modern coffee bar countertop ideas.
+
+## Screen #13 — Dec 5, 2026 (device browser, signed in as cozynestbysayed)
+20 phrases screened, all FRESH families (guest bedroom, breakfast nook, craft room, playroom, coastal living room, teen bedroom, home gym, dorm room, studio apartment, mid century modern living room, maximalist living room, sage green bedroom, spring bedroom, small dining room, farmhouse dining room, cottage bedroom, japandi, art deco living room, backyard, deck — all "decor ideas"). Seed list: ~/workspace/goals/cozy-nest-pinterest-blog-home-decor/files/screen-13-seed-list-dec5.md. 0 STRONG, 4 WINNABLE, 16 REJECT. Method as before: exact-phrase autocomplete check (settled dropdown, one retry if blank), then listicle count of first 12 pin cards (visible headings only). No dropdown rendered blank; no re-checks needed; tab did not glitch.
+
+| # | Phrase | Autocomplete exact | Listicles (top 12) | Verdict |
+|---|--------|-------------------|-------------------|---------|
+| 1 | guest bedroom decor ideas | No | 7 | REJECT (borderline 7) |
+| 2 | breakfast nook decor ideas | No | 7 | REJECT (borderline 7) |
+| 3 | craft room decor ideas | No | 7 | REJECT (borderline 7) |
+| 4 | playroom decor ideas | No | 5 | WINNABLE |
+| 5 | coastal living room decor ideas | No | 8 | REJECT |
+| 6 | teen bedroom decor ideas | No | 10 | REJECT |
+| 7 | home gym decor ideas | No | 9 | REJECT |
+| 8 | dorm room decor ideas | No | 10 | REJECT |
+| 9 | studio apartment decor ideas | No | 9 | REJECT |
+| 10 | mid century modern living room decor ideas | No* | 6 | WINNABLE (borderline 6) |
+| 11 | maximalist living room decor ideas | No | 7 | REJECT (borderline 7) |
+| 12 | sage green bedroom decor ideas | No | 4 | WINNABLE |
+| 13 | spring bedroom decor ideas | No | 7 | REJECT (borderline 7) |
+| 14 | small dining room decor ideas | No | 7 | REJECT (borderline 7) |
+| 15 | farmhouse dining room decor ideas | No | 9 | REJECT |
+| 16 | cottage bedroom decor ideas | YES | — | REJECT (saturated) |
+| 17 | japandi decor ideas | No | 6 | WINNABLE (borderline 6) |
+| 18 | art deco living room decor ideas | YES | — | REJECT (saturated) |
+| 19 | backyard decor ideas | No | 9 | REJECT |
+| 20 | deck decor ideas | No | 8 | REJECT |
+
+*Phrase 10: only the HYPHENATED variant "mid-century modern living room decor ideas" appeared verbatim in autocomplete, not the unhyphenated screened phrase — autocomplete check passes on the exact-phrase rule, but the hyphenated form's presence is flagged for Adil.
+
+Passers (4, all WINNABLE): playroom decor ideas (5); mid century modern living room decor ideas (6, borderline); sage green bedroom decor ideas (4); japandi decor ideas (6, borderline).
+Duplicate filter (Section 3.4): all 4 are GENUINE NEW articles — no live article covers playroom, mid century modern living room, sage green bedroom, or japandi (verified by slug + content grep across the 73 live articles, Dec 5). No reserves among the passers.
+Borderline REJECTs at 7 (re-check candidates for a later screen): guest bedroom, breakfast nook, craft room, maximalist living room, spring bedroom, small dining room.
+Discovery candidates for screen #14 (from the screen #13 spares + borderlines): basement living room decor ideas; kitchen organization ideas; walk in closet ideas; dark moody bedroom decor ideas; blue living room decor ideas; green kitchen decor ideas; fall porch decor ideas; outdoor kitchen decor ideas; she shed decor ideas; man cave decor ideas; toddler bedroom decor ideas; girls bedroom decor ideas; boys bedroom decor ideas (NOTE: kids-room parent phrase was REJECT at 7, so the toddler/girls/boys variants are risky extensions, not fresh families).

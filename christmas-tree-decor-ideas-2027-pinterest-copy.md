@@ -17,6 +17,7 @@ Pin images: Adil builds them in Gemini from the reference style (white scalloped
 - Board name: Christmas Tree Decor Ideas 2027
 - Schedule time: Dec 5, 2026, 5:00 AM PKT
 - Tags: ChristmasTreeDecor, ChristmasTreeIdeas2027, ChristmasTree, ChristmasDecor, ChristmasIdeas, HolidayDecor, ChristmasTreeDecorating, FlockedTree, VelvetBows, EmeraldAndGold, CozyChristmas, WinterDecor
+- Live pin (verified Dec 5, 08:49 PKT): https://www.pinterest.com/pin/1151091986066643447/ — Save button wired (pin_url in frontmatter, commit cc607f6d, verified live by curl: pin URL appears 2x on the article page).
 
 ## Pin 2 — 11:00 AM PKT, Dec 5
 
@@ -28,6 +29,7 @@ Pin images: Adil builds them in Gemini from the reference style (white scalloped
 - Board name: Christmas Tree Decor Ideas 2027
 - Schedule time: Dec 5, 2026, 11:00 AM PKT
 - Tags: ChristmasTreeDecor, ChristmasTreeIdeas2027, VelvetBows, BurgundyChristmas, ChristmasTree, ChristmasDecor, ChristmasIdeas, HolidayDecor, ChristmasTreeDecorating, CozyChristmas, WinterDecor, ChristmasDIY
+- Live pin (verified Dec 5, 17:29 PKT): https://www.pinterest.com/pin/1151091986066658718/ — title matches, 0 impressions/saves/clicks at check.
 
 ## Pin 3 — 5:00 PM PKT, Dec 5
 
@@ -39,3 +41,4 @@ Pin images: Adil builds them in Gemini from the reference style (white scalloped
 - Board name: Christmas Tree Decor Ideas 2027
 - Schedule time: Dec 5, 2026, 5:00 PM PKT
 - Tags: ChristmasTreeDecor, ChristmasTreeIdeas2027, FlockedTree, WhiteAndSilver, ChristmasTree, ChristmasDecor, ChristmasIdeas, HolidayDecor, ChristmasTreeDecorating, CozyChristmas, WinterDecor, ChristmasDIY
+- Live pin (verified Dec 5, 17:29 PKT): https://www.pinterest.com/pin/1151091986066676408/ — title matches, 0 impressions/saves/clicks at check.
