@@ -5,6 +5,7 @@ description: "Grinch door decorations: 30 playful ideas — Grinch faces, Merry 
 keyword: "grinch door decorations"
 category: "Outdoor Decor"
 date: "2026-12-03"
+pin_url: "https://www.pinterest.com/pin/1151091986066721444/"
 images:
   - file: "grinch-door-decorations-grinch-face-green-front-door.jpg"
     alt: "Green front door with a Grinch face wearing a Santa hat, a sleigh of gifts and snow on the porch"

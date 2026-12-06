@@ -1,5 +1,7 @@
 # Grinch Door Decorations — Pinterest copy (publish Dec 6, 2026)
 
+**SCHEDULED Dec 5, 18:04 PKT** — all 3 pins scheduled for Dec 6 (5 AM / 11 AM / 5 PM PKT), verified on the Scheduled Pins page ("3 Pins · Only visible to you"). Board created: https://www.pinterest.com/cozynestbysayed/grinch-door-decorations/. Images scheduled were the code-built finals (pin1-final.jpg / pin2-final.jpg / pin3-final.jpg), NOT the old pin1/2/3.jpg drafts. Note: Pinterest's "Tagged topics" only accepts existing topics, so the hashtag-style tags live in each description verbatim; topics tagged were Grinch, Christmas, Christmas Decor.
+
 Article: "30 Grinch Door Decorations for a Playful Christmas Entry" — keyword `grinch door decorations`, category Outdoor Decor, WINNABLE passer.
 Board (NEW — create in Pinterest before scheduling): **Grinch Door Decorations**
 
@@ -9,7 +11,7 @@ Pin images: built in Adil's new reference style (cream ornamental crest badge, g
 
 ## Pin 1 — 5:00 AM PKT, Dec 6
 
-- Image: ~/workspace/your_files/grinch-door-decorations-pins/pin1.jpg
+- Image: ~/workspace/your_files/grinch-door-decorations-pins/pin1-final.jpg (scheduled Dec 5, 18:04 PKT)
 - Source photos (2x2 collage, top-left to bottom-right): images/grinch-door-decorations/grinch-door-decorations-grinch-face-green-front-door.jpg (green front door with a Grinch face wearing a Santa hat, 818x1023) | images/grinch-door-decorations/grinch-door-decorations-grinch-face-wreath-grey-door.jpg (Grinch face in a pine wreath on a grey door, 800x1000) | images/grinch-door-decorations/grinch-door-decorations-grinch-stealing-lights-red-door.jpg (red door with a Grinch face pulling down Christmas lights, 819x1024) | images/grinch-door-decorations/grinch-door-decorations-merry-grinchmas-round-door-hanger.jpg (round Merry Grinchmas door hanger on a blue door, 691x720)
 - Title: 30 Grinch Door Decorations for a Playful Christmas Entry
 - Image text: "30 Grinch Door Decorations" in the crest badge + "Ideas" on the burgundy ribbon + subtitle "That Bring Whoville to Your Front Door"
@@ -21,7 +23,7 @@ Pin images: built in Adil's new reference style (cream ornamental crest badge, g
 
 ## Pin 2 — 11:00 AM PKT, Dec 6
 
-- Image: ~/workspace/your_files/grinch-door-decorations-pins/pin2.jpg
+- Image: ~/workspace/your_files/grinch-door-decorations-pins/pin2-final.jpg (scheduled Dec 5, 18:04 PKT)
 - Source photos (2x2 collage, top-left to bottom-right): images/grinch-door-decorations/grinch-door-decorations-grinch-stealing-christmas-tree-classroom.jpg (classroom door with the Grinch stealing a decorated Christmas tree, 869x1365) | images/grinch-door-decorations/grinch-door-decorations-welcome-to-whoville-door.jpg (classroom door with a Welcome to Whoville sign and Grinch hand, 1024x1365) | images/grinch-door-decorations/grinch-door-decorations-grinch-face-santa-hat-classroom-door.jpg (classroom door covered with a giant Grinch face in a Santa hat, 1024x1365) | images/grinch-door-decorations/grinch-door-decorations-grinch-santa-suit-classroom-door.jpg (classroom door decorated as the Grinch in a Santa suit, 1024x1365)
 - Title: 30+ Grinch Door Decorations For Whoville Classroom Doors
 - Image text: "30 Grinch Door Decorations" in the crest badge + "Ideas" on the burgundy ribbon + subtitle "That Bring Whoville to the Classroom"
@@ -33,7 +35,7 @@ Pin images: built in Adil's new reference style (cream ornamental crest badge, g
 
 ## Pin 3 — 5:00 PM PKT, Dec 6
 
-- Image: ~/workspace/your_files/grinch-door-decorations-pins/pin3.jpg
+- Image: ~/workspace/your_files/grinch-door-decorations-pins/pin3-final.jpg (scheduled Dec 5, 18:04 PKT)
 - Source photos (2x2 collage, top-left to bottom-right): images/grinch-door-decorations/grinch-door-decorations-grinch-front-porch-garland.jpg (front porch with a Grinch wreath, green garland and Whoville signs, 1024x1280) | images/grinch-door-decorations/grinch-door-decorations-grinch-hand-stealing-ornament-wreath.jpg (Christmas wreath with a green Grinch hand reaching for a red ornament, 768x800) | images/grinch-door-decorations/grinch-door-decorations-merry-grinchmas-banners-red-door.jpg (red front door with Merry Grinchmas banners and a lit garland frame, 800x1000) | images/grinch-door-decorations/grinch-door-decorations-grinch-stealing-lights-cutout-door.jpg (white door with a large Grinch cutout tangled in Christmas lights, 794x1617)
 - Title: 30+ Grinch Door Decorations For Wreaths and Front Porches
 - Image text: "30 Grinch Door Decorations" in the crest badge + "Ideas" on the burgundy ribbon + subtitle "That Make Your Front Porch Merry"

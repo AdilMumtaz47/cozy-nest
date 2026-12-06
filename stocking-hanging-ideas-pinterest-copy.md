@@ -1,11 +1,15 @@
 # Stocking Hanging Ideas — Pinterest copy (publish Dec 7, 2026)
 
+**SCHEDULED Dec 5, 19:03 PKT** — all 3 pins scheduled for Dec 7 (5 AM / 11 AM / 5 PM PKT), verified on the Scheduled Pins page. Board created: https://www.pinterest.com/cozynestbysayed/stocking-hanging-ideas/. Tagged topics: Christmas, Christmas Decor (hashtag lists live in descriptions verbatim).
+
 Article: "30 Stocking Hanging Ideas for a Cozy Christmas" — keyword `stocking hanging ideas`, category Christmas Decor, WINNABLE passer (screen #5, Nov 25, 2026).
 Board (NEW — create in Pinterest before scheduling): **Stocking Hanging Ideas**
 
 > Stocking hanging ideas for a cozy Christmas — ladders with knit stockings and fairy lights, stockings on the fireplace, stair garlands and stands for homes without a mantel. Save the looks you love and follow along for more cozy seasonal inspiration for living rooms, staircases and holiday corners.
 
 Pin images: built by Muse in the new reference style (cream irregular wavy badge, big orange 30, dark-brown serif + script title, orange accent words, small orange maple leaves, thin gold swoosh — badge TIGHT around the title, only a small margin of white, no large empty white area at the bottom). Image title text = the pin title below with "Beautiful" added after "30". Background photos are the article's real photos listed per pin below. Descriptions written by Muse following the Cozy Christmas pattern (workflow §§6–7).
+
+Final images (Dec 5, 18:43 PKT): built by Adil in Gemini from Muse's title prompt (reference: Farmhouse Hub stocking display pin). Pins 2 and 3 backgrounds fixed by Muse — pin 2 now shows the stone fireplace, pin 3 now shows the staircase garland.
 
 ## Pin 1 — 5:00 AM PKT, Dec 7
 

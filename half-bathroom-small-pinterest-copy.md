@@ -1,11 +1,15 @@
 # Half Bathroom Small — Pinterest copy (publish Dec 7, 2026)
 
+**SCHEDULED Dec 5, 19:03 PKT** — all 3 pins scheduled for Dec 7 (5 AM / 11 AM / 5 PM PKT), verified on the Scheduled Pins page. Board created: https://www.pinterest.com/cozynestbysayed/half-bathroom-small-ideas/. Tagged topics: Bathroom, Small Bathroom Design (hashtag lists live in descriptions verbatim).
+
 Article: "30 Half Bathroom Small Ideas for a Stylish Powder Room" — keyword `half bathroom small`, category Bathroom Decor, STRONG passer (2 listicles, screen 9, Dec 3, 2026).
 Board (NEW — create in Pinterest before scheduling): **Half Bathroom Small Ideas**
 
 > Half bathroom small ideas for a stylish powder room — bold wallpaper, moody walls, floating vanities, vessel sinks and mirrors that make a tiny room feel grand. Save the looks you love and follow along for more cozy inspiration for bathrooms, powder rooms and small spaces.
 
 Pin images: built by Muse in the new reference style (cream irregular wavy badge, big orange 30, dark-brown serif + script title, orange accent words, small orange maple leaves, thin gold swoosh — badge TIGHT around the title, only a small margin of white, no large empty white area at the bottom). Image title text = the pin title below with "Beautiful" added after "30". Background photos are the article's real photos listed per pin below. Descriptions written by Muse following the Cozy Christmas pattern (workflow §§6–7).
+
+Final images (Dec 5, 18:43 PKT): built by Adil in Gemini from Muse's title prompt (reference: IndoorDecorHub half bathroom pin). Pin 2 ribbon fixed by Muse — now reads the full "For a Dark and Moody Powder Room". Pin 1 image says "30+" while its pin title is "30" — left as-is.
 
 ## Pin 1 — 5:00 AM PKT, Dec 7
 
