@@ -1,6 +1,7 @@
 # Half Bathroom Small — Pinterest copy (publish Dec 7, 2026)
 
 **SCHEDULED Dec 5, 19:03 PKT** — all 3 pins scheduled for Dec 7 (5 AM / 11 AM / 5 PM PKT), verified on the Scheduled Pins page. Board created: https://www.pinterest.com/cozynestbysayed/half-bathroom-small-ideas/. Tagged topics: Bathroom, Small Bathroom Design (hashtag lists live in descriptions verbatim).
+**LIVE Dec 7, 15:02 PKT:** pins 1+2 verified live (0 stats at check); pin 3 due 5 PM. **Save button wired Dec 7, ~15:10 PKT:** pin_url set to pin 1, rebuilt, pushed (commit 707c121a), verified live — pin URL appears 2x on the article page. **Pin 3 LIVE Dec 7, 17:04 PKT:** "30+ Half Bathroom Small Ideas For a Floating Vanity" — https://www.pinterest.com/pin/1151091986066830060/ (3 impressions, 1 pin click at 17:16 re-check — likely the browser's own opening). All 3 pins live.
 
 Article: "30 Half Bathroom Small Ideas for a Stylish Powder Room" — keyword `half bathroom small`, category Bathroom Decor, STRONG passer (2 listicles, screen 9, Dec 3, 2026).
 Board (NEW — create in Pinterest before scheduling): **Half Bathroom Small Ideas**

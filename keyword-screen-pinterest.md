@@ -565,3 +565,15 @@ Passers (4, all WINNABLE): playroom decor ideas (5); mid century modern living r
 Duplicate filter (Section 3.4): all 4 are GENUINE NEW articles — no live article covers playroom, mid century modern living room, sage green bedroom, or japandi (verified by slug + content grep across the 73 live articles, Dec 5). No reserves among the passers.
 Borderline REJECTs at 7 (re-check candidates for a later screen): guest bedroom, breakfast nook, craft room, maximalist living room, spring bedroom, small dining room.
 Discovery candidates for screen #14 (from the screen #13 spares + borderlines): basement living room decor ideas; kitchen organization ideas; walk in closet ideas; dark moody bedroom decor ideas; blue living room decor ideas; green kitchen decor ideas; fall porch decor ideas; outdoor kitchen decor ideas; she shed decor ideas; man cave decor ideas; toddler bedroom decor ideas; girls bedroom decor ideas; boys bedroom decor ideas (NOTE: kids-room parent phrase was REJECT at 7, so the toddler/girls/boys variants are risky extensions, not fresh families).
+
+## Screen #15 — Dec 7, 2026 (device browser, signed in as cozynestbysayed)
+2 phrases screened, gingerbread door family — follow-up to GSC Dec 7 showing "gingerbread door decoration ideas" (6 clicks / 363 imp, 7d) as the top query. Method as before: exact-phrase autocomplete check (settled dropdown, one retry if blank), then listicle count of first 12 pin cards.
+
+| # | Phrase | Autocomplete exact | Listicles (top 12) | Verdict |
+|---|--------|-------------------|-------------------|---------|
+| 1 | gingerbread man door decoration ideas | No (dropdown empty, twice; control "christmas door" returned 12 suggestions, so the empty result is genuine) | 6 | WINNABLE (top of band; numbered headings only = 3) |
+| 2 | christmas door decorating contest ideas | YES | 12 | REJECT (saturated + 7+ count) |
+
+Passers (1): gingerbread man door decoration ideas (6). **MARKED Dec 7, 17:26 PKT — WRITING:** Adil approved ("ok mark it and write on it"); article build delegated Dec 7, 17:25 PKT (30 ideas + 30 real photos, same format as the other gingerbread articles; pins after Adil approves).
+Duplicate filter (Section 3.4): GENUINE NEW — no live article covers the gingerbread man; live gingerbread articles cover the house door (general, DIY, classroom, office). Article must lean into the gingerbread MAN angle (man-shaped door decor, wreaths, porch men) to stay distinct from the house-door cluster.
+Discovery candidates (from contest autocomplete — for a later screen, not now): christmas door decorating contest ideas diy; ...for home; ...for work; ...contest office; ...contest home.

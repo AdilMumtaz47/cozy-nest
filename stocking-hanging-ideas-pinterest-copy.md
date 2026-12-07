@@ -1,6 +1,7 @@
 # Stocking Hanging Ideas — Pinterest copy (publish Dec 7, 2026)
 
 **SCHEDULED Dec 5, 19:03 PKT** — all 3 pins scheduled for Dec 7 (5 AM / 11 AM / 5 PM PKT), verified on the Scheduled Pins page. Board created: https://www.pinterest.com/cozynestbysayed/stocking-hanging-ideas/. Tagged topics: Christmas, Christmas Decor (hashtag lists live in descriptions verbatim).
+**LIVE Dec 7, 15:02 PKT:** pins 1+2 verified live (0 stats at check); pin 3 due 5 PM. **Save button wired Dec 7, ~15:10 PKT:** pin_url set to pin 1, rebuilt, pushed (commit 707c121a), verified live — pin URL appears 2x on the article page. **Pin 3 LIVE Dec 7, ~17:14 PKT (about 10 min late):** "30+ Stocking Hanging Ideas For Stockings Along the Stair Garland" — https://www.pinterest.com/pin/1151091986066830413/ (0 stats at 17:15 check). At 17:05 it was still in Scheduled Pins; it published on its own by 17:14, no action needed. All 3 pins live.
 
 Article: "30 Stocking Hanging Ideas for a Cozy Christmas" — keyword `stocking hanging ideas`, category Christmas Decor, WINNABLE passer (screen #5, Nov 25, 2026).
 Board (NEW — create in Pinterest before scheduling): **Stocking Hanging Ideas**
