@@ -44,3 +44,9 @@ Pin images: built in Adil's new reference style (cream ornamental crest badge, g
 - Board name: Grinch Door Decorations
 - Schedule time: Dec 6, 2026, 5:00 PM PKT
 - Tags: GrinchDoorDecor, GrinchChristmas, MerryGrinchmas, ChristmasWreath, FrontPorchDecor, ChristmasDoorDecor, ChristmasDecor, ChristmasIdeas, HolidayDecor, ChristmasEntryway, Grinch, CozyChristmas
+
+## LIVE — verified Dec 6, 2026 (device browser)
+- Pin 1 (5 AM): https://www.pinterest.com/pin/1151091986066721444/ — "30 Grinch Door Decorations for a Playful Christmas Entry" — 1 impression, 1 click at ~15:32 PKT check.
+- Pin 2 (11 AM): https://www.pinterest.com/pin/1151091986066736863/ — "30+ Grinch Door Decorations For Whoville Classroom Doors" — 1 impression at ~15:33 PKT check.
+- Pin 3 (5 PM): https://www.pinterest.com/pin/1151091986066753966/ — "30+ Grinch Door Decorations For Wreaths and Front Porches" — verified live Dec 6, ~22:32 PKT; board holds exactly 3 pins, no duplicates; stats 0 at check (fresh, stats vary in first 48h). **Grinch set CLOSED — all 3 live.**
+- Save button WIRED: pin_url added to frontmatter, rebuild + push commit 25368c90 (Dec 6, ~15:37 PKT); verified live by curl — pin 1 URL appears exactly 2x on the article page (Save button + hero badge).

@@ -13,6 +13,7 @@ Final images (Dec 5, 18:43 PKT): built by Adil in Gemini from Muse's title promp
 
 ## Pin 1 — 5:00 AM PKT, Dec 7
 
+- LIVE: https://www.pinterest.com/pin/1151091986066800030/ — verified live Dec 7, 15:02 PKT; 0 impressions, 0 saves, 0 pin clicks at check.
 - Image: ~/workspace/your_files/half-bathroom-small-pins/pin1.jpg
 - Source photo: images/half-bathroom-small/half-bathroom-small-bold-floral-wallpaper.jpg (small half bathroom with bold floral wallpaper, a white pedestal sink and a toilet, 896px)
 - Title: 30 Half Bathroom Small Ideas for a Stylish Powder Room
@@ -24,6 +25,7 @@ Final images (Dec 5, 18:43 PKT): built by Adil in Gemini from Muse's title promp
 
 ## Pin 2 — 11:00 AM PKT, Dec 7
 
+- LIVE: https://www.pinterest.com/pin/1151091986066815467/ — verified live Dec 7, 15:02 PKT; 0 impressions, 0 saves, 0 pin clicks at check.
 - Image: ~/workspace/your_files/half-bathroom-small-pins/pin2.jpg
 - Source photo: images/half-bathroom-small/half-bathroom-small-dark-moody-black-walls.jpg (dark moody half bathroom with black walls, a gold mirror and a white pedestal sink, 896px)
 - Title: 30+ Half Bathroom Small Ideas For a Dark and Moody Powder Room

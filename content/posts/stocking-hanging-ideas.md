@@ -5,6 +5,7 @@ description: "30 stocking hanging ideas for homes with or without a mantel — l
 keyword: "stocking hanging ideas"
 category: "Christmas Decor"
 date: "2026-11-26"
+pin_url: "https://www.pinterest.com/pin/1151091986066800079/"
 images:
   - file: "stocking-hanging-ideas-ladder-knit-stockings-fairy-lights.jpg"
     alt: "Wooden ladder with white and red knit stockings wrapped in fairy lights"

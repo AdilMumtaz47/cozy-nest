@@ -13,6 +13,7 @@ Final images (Dec 5, 18:43 PKT): built by Adil in Gemini from Muse's title promp
 
 ## Pin 1 — 5:00 AM PKT, Dec 7
 
+- LIVE: https://www.pinterest.com/pin/1151091986066800079/ — verified live Dec 7, 15:02 PKT; 0 impressions, 0 saves, 0 pin clicks at check.
 - Image: ~/workspace/your_files/stocking-hanging-ideas-pins/pin1.jpg
 - Source photo: images/stocking-hanging-ideas/stocking-hanging-ideas-ladder-knit-stockings-fairy-lights.jpg (wooden ladder with white and red knit stockings wrapped in fairy lights, 840px)
 - Title: 30 Stocking Hanging Ideas for a Cozy Christmas
@@ -24,6 +25,7 @@ Final images (Dec 5, 18:43 PKT): built by Adil in Gemini from Muse's title promp
 
 ## Pin 2 — 11:00 AM PKT, Dec 7
 
+- LIVE: https://www.pinterest.com/pin/1151091986066815633/ — verified live Dec 7, 15:02 PKT; 0 impressions, 0 saves, 0 pin clicks at check.
 - Image: ~/workspace/your_files/stocking-hanging-ideas-pins/pin2.jpg
 - Source photo: images/stocking-hanging-ideas/stocking-hanging-ideas-stone-fireplace-row-stockings.jpg (stone fireplace with a row of red stockings hung on a lit garland, 1024px)
 - Title: 30+ Stocking Hanging Ideas For Stockings on the Fireplace

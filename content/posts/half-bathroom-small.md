@@ -5,6 +5,7 @@ description: "30 half bathroom small ideas for a stylish powder room — compact
 keyword: "half bathroom small"
 category: "Bathroom Decor"
 date: "2026-12-03"
+pin_url: "https://www.pinterest.com/pin/1151091986066800030/"
 images:
   - file: "half-bathroom-small-bold-floral-wallpaper.jpg"
     alt: "Small half bathroom with bold floral wallpaper, a white pedestal sink and a toilet"

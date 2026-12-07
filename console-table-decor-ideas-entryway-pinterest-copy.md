@@ -1,11 +1,11 @@
-# Console Table Decor Ideas Entryway — Pinterest copy (publish Dec 6, 2026)
+# Console Table Decor Ideas Entryway — Pinterest copy (publish Dec 8, 2026)
 
 Article: "30 Console Table Decor Ideas for a Welcoming Entryway" — keyword `console table decor ideas entryway`, category Hallway Decor, WINNABLE passer.
 Board (NEW — create in Pinterest before scheduling): **Console Table Decor Ideas Entryway**
 
 > Console table decor ideas for a welcoming entryway — mirrors, lamps, vases, trays, baskets and seasonal styling for a warm, welcoming first impression. Save the looks you love and follow along for more cozy inspiration for entryways, hallways and first impressions.
 
-Pin images: built in Adil's new reference style (peach/cream torn-paper badge, huge dark-green serif number, small peach "EASY" ribbon, topic in dark-green script + serif, "for Entryway" in script on a peach brush stroke, red curved arrow, burgundy ribbon at the bottom with "cozynesthomeideas.com"). Each pin is a 2x2 collage of the article's real photos with thin white gutters. Image title text = the pin title below. Descriptions written by Muse following the Cozy Christmas pattern (workflow §§6–7).
+Pin images: built in Adil's new reference style (peach/cream torn-paper badge, huge dark-green serif number, small peach "EASY" ribbon, topic in dark-green script + serif, "for Entryway" in script on a peach brush stroke, red curved arrow, burgundy ribbon at the bottom with "cozynesthomeideas.com"). Each pin is a SINGLE best photo (Dec 3 rebuilds — the 2x2 collage versions were replaced; the per-pin "Source photos (2x2 collage)" lines below are stale). Image title text = the pin title below. Descriptions written by Muse following the Cozy Christmas pattern (workflow §§6–7).
 
 ## Pin 1 — 5:00 AM PKT, Dec 6
 
@@ -42,3 +42,13 @@ Pin images: built in Adil's new reference style (peach/cream torn-paper badge, h
 - Board name: Console Table Decor Ideas Entryway
 - Schedule time: Dec 6, 2026, 5:00 PM PKT
 - Tags: ConsoleTableDecor, EntrywayDecor, ChristmasEntryway, ChristmasDecor, ConsoleTable, HallwayDecor, EntrywayIdeas, HomeDecor, ChristmasIdeas, HolidayDecor, CozyChristmas, CozyHome
+
+## SCHEDULED — Dec 6, 2026, ~15:44 PKT (device browser)
+- Board created: "Console Table Decor Ideas Entryway" — https://www.pinterest.com/cozynestbysayed/console-table-decor-ideas-entryway/ (the earlier stopped attempt had NOT created it; no duplicate). Description set exactly as above.
+- All 3 scheduled for Tue Dec 8, 2026, verified on the Scheduled Pins page (10 pins total):
+  - Pin 1, 5 AM: "30 Console Table Decor Ideas for a Welcoming Entryway" (pin1.jpg, clean URL)
+  - Pin 2, 11 AM: "30+ Console Table Decor Ideas For Mirrors Above the Table" (pin2.jpg, UTM pin2)
+  - Pin 3, 5 PM: "30+ Console Table Decor Ideas For a Welcoming Christmas Entryway" (pin3.jpg, UTM pin3)
+- Tagged topics (Pinterest-offered only): pin 1 Console Table + Entryway; pin 2 Console Table + Mirror; pin 3 Console Table + Christmas Decor. "Entryway Decor" and "Home Decor" were not offered as topics; hashtag lists remain verbatim in descriptions.
+- Grinch pin 3 (Dec 6, 5 PM) and the Dec 7 pins were not touched.
+- After Dec 8 pin 1 publishes: verify live, wire the article's Save button (pin_url), rebuild, push, verify by curl.
