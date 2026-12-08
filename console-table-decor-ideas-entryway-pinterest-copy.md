@@ -51,4 +51,4 @@ Pin images: built in Adil's new reference style (peach/cream torn-paper badge, h
   - Pin 3, 5 PM: "30+ Console Table Decor Ideas For a Welcoming Christmas Entryway" (pin3.jpg, UTM pin3)
 - Tagged topics (Pinterest-offered only): pin 1 Console Table + Entryway; pin 2 Console Table + Mirror; pin 3 Console Table + Christmas Decor. "Entryway Decor" and "Home Decor" were not offered as topics; hashtag lists remain verbatim in descriptions.
 - Grinch pin 3 (Dec 6, 5 PM) and the Dec 7 pins were not touched.
-- After Dec 8 pin 1 publishes: verify live, wire the article's Save button (pin_url), rebuild, push, verify by curl.
+**STATUS Dec 8, 2026, ~09:15 PKT:** PIN 1 LIVE — https://www.pinterest.com/pin/1151091986066874947/ ("30 Console Table Decor Ideas for a Welcoming Entryway"), verified published on its board, 1 impression, 0 saves/clicks at check. Save button wired to pin 1 (pin_url in frontmatter, rebuild + push commit db453950, live page shows pin ID twice — verified by curl ~09:20 PKT). Verify pins 2 and 3 after 11:00 and 17:00 PKT Dec 8.

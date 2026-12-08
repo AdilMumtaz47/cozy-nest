@@ -1,18 +1,20 @@
 ---
 title: "Privacy Policy — Cozy Nest"
 slug: "privacy-policy"
-description: "Cozy Nest collects no personal information directly from visitors — no accounts, no newsletter, no contact form."
+description: "Cozy Nest collects your email address only if you subscribe to the newsletter or send a message through the contact form. No accounts, no advertising trackers."
 ---
 
 ## What this site collects
 
-Cozy Nest collects **no personal information directly from visitors**. There are:
+Cozy Nest collects personal information **only when you choose to share it** — through the newsletter signup or the contact form. There are:
 
 - **No accounts** — you do not need to sign up or log in to read anything
-- **No newsletter signup** — the site does not collect email addresses
-- **No contact form** — there is no form on the site that asks for your details
+- **Newsletter signup** — if you subscribe, the site collects your email address, used only to send you new lists and updates. You can unsubscribe at any time using the link in any email.
+- **Contact form** — if you send a message, the site collects the name, email address and message you type in, used only to read and reply to your message.
 
 You can browse every list on Cozy Nest without giving the site any information about yourself.
+
+Both forms are handled by Formspree, which delivers the submissions to Cozy Nest. What Formspree collects and how it handles it is covered by [Formspree's own privacy policy](https://formspree.io/legal/privacy-policy/). Cozy Nest does not sell, rent or share your information with anyone else.
 
 ## How the site is hosted
 
@@ -24,11 +26,11 @@ Cozy Nest links out to Pinterest, and those links take you to Pinterest's own we
 
 ## Information you share by choice
 
-The only way to contact Cozy Nest is by sending a message through Pinterest. Anything you choose to write in such a message is shared with Cozy Nest through Pinterest, and handled by Pinterest under its own policies. Cozy Nest does not ask for, and does not need, any other personal information from you.
+You can also contact Cozy Nest by sending a message through Pinterest. Anything you choose to write in such a message is shared with Cozy Nest through Pinterest, and handled by Pinterest under its own policies.
 
 ## What the site does not do
 
-Cozy Nest does not run accounts, advertising trackers or analytics tools that follow individual visitors around the web. The site does not sell, rent or share visitor information with anyone, because it does not collect any in the first place.
+Cozy Nest does not run accounts, advertising trackers or analytics tools that follow individual visitors around the web.
 
 ## Cookies
 
@@ -36,4 +38,4 @@ Cozy Nest itself does not set cookies. Links and buttons that lead to Pinterest 
 
 ## Changes to this policy
 
-This policy may be updated from time to time as the site grows — for example, if a newsletter or contact form is ever added. Any change will be reflected on this page.
+This policy may be updated from time to time as the site grows. Any change will be reflected on this page.
