@@ -5,6 +5,7 @@ description: "Discover 30 gingerbread man door decoration ideas, from giant door
 keyword: "gingerbread man door decoration ideas"
 category: "Outdoor Decor"
 date: "2026-12-07"
+pin_url: "https://www.pinterest.com/pin/1151091986066874723/"
 images:
   - file: "gingerbread-man-door-decoration-ideas-giant-door-hanger.jpg"
     alt: "Large gingerbread man door hanger with a red gingham bow on a dark front door"

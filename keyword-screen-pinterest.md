@@ -577,3 +577,32 @@ Discovery candidates for screen #14 (from the screen #13 spares + borderlines): 
 Passers (1): gingerbread man door decoration ideas (6). **MARKED Dec 7, 17:26 PKT — WRITING:** Adil approved ("ok mark it and write on it"); article build delegated Dec 7, 17:25 PKT (30 ideas + 30 real photos, same format as the other gingerbread articles; pins after Adil approves).
 Duplicate filter (Section 3.4): GENUINE NEW — no live article covers the gingerbread man; live gingerbread articles cover the house door (general, DIY, classroom, office). Article must lean into the gingerbread MAN angle (man-shaped door decor, wreaths, porch men) to stay distinct from the house-door cluster.
 Discovery candidates (from contest autocomplete — for a later screen, not now): christmas door decorating contest ideas diy; ...for home; ...for work; ...contest office; ...contest home.
+
+## Screen #16 — Dec 7, 2026 (device browser, signed in as cozynestbysayed)
+3 phrases screened — follow-ups to the Dec 7, 17:28 GSC check: modern farmhouse bathroom (farmhouse-family gap), neo deco bedroom (sibling of the AI-cited living room), mantel garland ideas (query already getting GSC impressions). Method as before.
+
+| # | Phrase | Autocomplete exact | Listicles (top 12) | Verdict |
+|---|--------|-------------------|-------------------|---------|
+| 1 | modern farmhouse bathroom decor ideas | No (9 suggestions, extensions only) | 11 | REJECT |
+| 2 | neo deco bedroom decor ideas | No (dropdown blank, twice; control "christmas door" returned 12, so blank is genuine) | 9 | REJECT |
+| 3 | mantel garland ideas | No (12 suggestions, seasonal extensions) | 7 (9 incl. borderline list-style pins) | REJECT (borderline 7) |
+
+Passers: 0. All three REJECT on listicle count.
+Borderline REJECT at 7 (re-check candidate for a later screen): mantel garland ideas.
+Discovery candidates (from autocomplete extensions): modern farmhouse small bathroom decor ideas; modern farmhouse bathroom decor ideas on a budget; modern farmhouse bathroom decor ideas gray; mantel garland ideas year round; fireplace mantel christmas garland ideas; christmas garland on mantel.
+
+## Screen #17 — Dec 7, 2026 (device browser, signed in as cozynestbysayed)
+6 phrases screened, FRESH families from the screen #14 spares (basement living room, kitchen organization, walk-in closet, dark moody bedroom, blue living room, green kitchen). Method as before.
+
+| # | Phrase | Autocomplete exact | Listicles (top 12) | Verdict |
+|---|--------|-------------------|-------------------|---------|
+| 1 | basement living room decor ideas | No | 11 | REJECT |
+| 2 | kitchen organization ideas | No (every suggestion added a word) | 10 | REJECT |
+| 3 | walk in closet ideas | No | 12 | REJECT |
+| 4 | dark moody bedroom decor ideas | No (2 suggestions, both reordered) | 11 | REJECT |
+| 5 | blue living room decor ideas | No | 11 | REJECT |
+| 6 | green kitchen decor ideas | YES (first suggestion — saturated) | 10 | REJECT |
+
+Passers: 0. All six REJECT on listicle count (green kitchen also saturated).
+Discovery candidates (from autocomplete extensions): small basement living room decor ideas; basement living room wall decor ideas; sage green kitchen decor ideas; green kitchen decor ideas for small kitchens; green kitchen decor ideas with white cabinets; walk in closet ideas for small spaces; walk in closet ideas minimalist.
+Note: the screen #14 spares are now exhausted (fall porch, outdoor kitchen, she shed, man cave remain unscreened, plus the borderline re-checks: guest bedroom, breakfast nook, craft room, maximalist living room, spring bedroom, small dining room, mantel garland ideas).

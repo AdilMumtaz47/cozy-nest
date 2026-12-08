@@ -5,6 +5,7 @@ description: "30 console table decor ideas for the entryway — mirrors, lamps, 
 keyword: "console table decor ideas entryway"
 category: "Hallway Decor"
 date: "2026-12-03"
+pin_url: "https://www.pinterest.com/pin/1151091986066874947/"
 images:
   - file: "console-table-decor-ideas-entryway-round-mirror.jpg"
     alt: "Entryway console table with a large round mirror, woven basket and stacked books"
