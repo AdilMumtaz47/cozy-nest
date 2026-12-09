@@ -3,7 +3,7 @@ title: "30 Valentine Mantel Decor Ideas for a Romantic Home"
 slug: "valentine-mantel-decor"
 description: "30 valentine mantel decor ideas with heart garlands, roses, candles and soft pink touches for a romantic, cozy home."
 keyword: "valentine mantel decor"
-category: "Home Decor"
+category: "Living Room Decor"
 date: "2026-11-26"
 images:
   - file: "valentine-mantel-decor-felt-heart-garland-candles.jpg"

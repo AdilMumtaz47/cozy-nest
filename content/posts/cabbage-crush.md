@@ -3,7 +3,7 @@ title: "30 Cabbage Crush Ideas for a Fresh, Garden-Inspired Home"
 slug: "cabbage-crush"
 description: "30 cabbage crush ideas for a fresh, garden-inspired home — sage and cabbage-green kitchens, botanical wallpaper, green dining rooms and leafy table settings."
 keyword: "cabbage crush"
-category: "Home Decor"
+category: "Kitchen Decor"
 date: "2026-11-26"
 images:
   - file: "cabbage-crush-dining-room-green-panelled-walls.jpg"
