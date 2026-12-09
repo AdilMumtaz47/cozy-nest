@@ -5,6 +5,7 @@ description: "30 modern farmhouse bedroom ideas for a fresh, calm retreat — wh
 keyword: "modern farmhouse bedroom"
 category: "Bedroom Decor"
 date: "2026-11-24"
+pin_url: "https://www.pinterest.com/pin/1151091986066947259/"
 images:
   - file: "modern-farmhouse-bedroom-shiplap-dark-beams.jpg"
     alt: "Modern farmhouse bedroom with white shiplap walls, dark wood ceiling beams and a reclaimed wood headboard"
