@@ -5,6 +5,7 @@ description: "30 small apartment living room decor ideas on a budget — thrifte
 keyword: "small apartment living room decor ideas on a budget"
 category: "Living Room Decor"
 date: "2026-12-04"
+pin_url: "https://www.pinterest.com/pin/1151091986067018161/"
 images:
   - file: "small-apartment-living-room-decor-ideas-on-a-budget-thrifted-sofa-slipcovers.jpg"
     alt: "Small apartment living room with a thrifted sofa dressed in a fresh white slipcover, budget cushions and a soft throw"

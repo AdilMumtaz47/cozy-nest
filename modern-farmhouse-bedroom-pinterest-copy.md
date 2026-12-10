@@ -1,6 +1,9 @@
 # Modern Farmhouse Bedroom — Pinterest copy (publish Dec 9, 2026)
 
 **SCHEDULED Dec 7, 17:16 PKT** — all 3 pins scheduled for Dec 9 (5 AM / 11 AM / 5 PM PKT), verified on the Scheduled Pins page (6 pins total there incl. the 3 Console pins for Dec 8). Board created: https://www.pinterest.com/cozynestbysayed/modern-farmhouse-bedroom-ideas/. Tagged topics: Bedroom, Farmhouse Decor (hashtag lists live in descriptions verbatim). After pin 1 goes live Dec 9, wire the article's Save button to pin 1.
+**PIN 1 LIVE Dec 9, 12:44 PKT** — https://www.pinterest.com/pin/1151091986066947259/ — 1 impression, 1 pin click, 0 saves at check. **Save button wired Dec 9, 12:50 PKT** — pin_url added to frontmatter, rebuild + push commit 800c4ee3, live page verified by curl to contain pin ID 1151091986066947259 exactly twice.
+**PIN 2 LIVE Dec 9, 13:43 PKT** — https://www.pinterest.com/pin/1151091986066962173/ — 2 impressions, 0 saves, 0 pin clicks at check.
+**PIN 3 LIVE Dec 10, 12:45 PKT** — https://www.pinterest.com/pin/1151091986066976678/ — 1 impression, 0 saves, 0 pin clicks at check. Image and description matched, sage bedding with woven pendant light.
 
 Why now: on Dec 6, 2026 Google cited this article in Search Console's Generative AI results (1 impression) and the citation brought a real click — the Modern Farmhouse Bedroom article is in the site's top 10 queries for the week. It is the one article Google is already trusting enough to cite, and it has NO pins yet: no `modern-farmhouse-bedroom-pinterest-copy.md` existed before this file, and its Save button still points at Pinterest's generic pin creator (`pinterest.com/pin/create/button/?url=...`), not at its own pin. Three pins give it the Pinterest side to match the search side.
 
