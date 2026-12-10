@@ -1,7 +1,7 @@
 ---
 title: "30 Stocking Hanging Ideas for a Cozy Christmas"
 slug: "stocking-hanging-ideas"
-description: "30 stocking hanging ideas for homes with or without a mantel — ladders, hooks, shelves, stair rails, windows and baskets."
+description: "30 stocking hanging ideas for homes with or without a mantel , ladders, hooks, shelves, stair rails, windows and baskets."
 keyword: "stocking hanging ideas"
 category: "Christmas Decor"
 date: "2026-11-26"
@@ -71,25 +71,25 @@ images:
 
 # 30 Stocking Hanging Ideas for a Cozy Christmas
 
-Stocking hanging ideas do not have to start with a fireplace. If you have no mantel, or the mantel is already full, stockings can hang from a ladder, a row of hooks, a stair rail, a window or a freestanding stand — and the best spot is often the one you walk past every day. These 30 stocking hanging ideas cover every corner of the house, so every stocking gets a home and Santa never has to guess.
+Stocking hanging ideas do not have to start with a fireplace. If you have no mantel, or the mantel is already full, stockings can hang from a ladder, a row of hooks, a stair rail, a window or a freestanding stand, and the best spot is often the one you walk past every day. These 30 stocking hanging ideas cover every corner of the house, so every stocking gets a home and Santa never has to guess.
 
-The rule for every spot is the same: hang the stocking where it can be seen, where it will not be knocked over, and where it is strong enough to hold a full stocking on Christmas morning. If you want the garland that ties the whole display together, our [30 Garland on Mantle Ideas for Every Season](/posts/garland-on-mantle/) shows how to run greenery along any shelf, rail or mantel.
+The rule for every spot is the same, hang the stocking where it can be seen, where it will not be knocked over, and where it is strong enough to hold a full stocking on Christmas morning. If you want the garland that ties the whole display together, our [30 Garland on Mantle Ideas for Every Season](/posts/garland-on-mantle/) shows how to run greenery along any shelf, rail or mantel.
 
 ## 1. Ladder with Knit Stockings and Fairy Lights
 
-A wooden ladder is the classic no-mantel stocking solution, and it looks like it was always meant for the job. White and red knit stockings hang from the rungs on little hooks, fairy lights wind around the sides, and the whole ladder leans against the wall by the tree.
+A wooden ladder is the classic no mantel stocking solution, and it looks like it was always meant for the job. White and red knit stockings hang from the rungs on little hooks, fairy lights wind around the sides, and the whole ladder leans against the wall by the tree.
 
-Lean the ladder at a slight angle so the stockings hang free of the wall, and put the heaviest stocking on the lowest rung. A ladder holds three or four stockings comfortably; for more, use two ladders or add a rail beside it.
+Lean the ladder at a slight angle so the stockings hang free of the wall, and put the heaviest stocking on the lowest rung. A ladder holds three or four stockings comfortably. For more, use two ladders or add a rail beside it.
 
 ![Wooden ladder with white and red knit stockings wrapped in fairy lights](/images/stocking-hanging-ideas/stocking-hanging-ideas-ladder-knit-stockings-fairy-lights.jpg)
 
-> TIP:QUICK: Lean the ladder so stockings hang free of the wall — a ladder flat against the wall crushes the cuffs.
+> TIP:QUICK: Lean the ladder so stockings hang free of the wall, a ladder flat against the wall crushes the cuffs.
 
 ## 2. Ladder by the Christmas Tree
 
 A ladder beside the Christmas tree keeps all the Christmas in one corner. Red stockings hang from the rungs, the tree glows beside it, and a basket of greenery sits at the foot of the ladder to hide the feet.
 
-Match the ladder to the tree: a rustic ladder with a rustic tree, a white ladder with a white tree. Keep the ladder on the same side of the room as the tree so the eye reads them as one display.
+Match the ladder to the tree, a rustic ladder with a rustic tree, a white ladder with a white tree. Keep the ladder on the same side of the room as the tree so the eye reads them as one display.
 
 ![Wooden ladder with red stockings beside a lit Christmas tree](/images/stocking-hanging-ideas/stocking-hanging-ideas-ladder-by-christmas-tree.jpg)
 
@@ -99,7 +99,7 @@ Match the ladder to the tree: a rustic ladder with a rustic tree, a white ladder
 
 A stone fireplace with a row of stockings is the traditional picture, and it still works beautifully. Red stockings hang in a neat row from a lit garland strung across the stone, with a framed picture above and a little snowman on the hearth.
 
-On stone, use adhesive hooks or a tension rod across the firebox opening — never drill into the stone. Space the stockings evenly and keep the garland lights warm white so the stone glows.
+On stone, use adhesive hooks or a tension rod across the firebox opening, never drill into the stone. Space the stockings evenly and keep the garland lights warm white so the stone glows.
 
 ![Stone fireplace with a row of red stockings hung on a lit garland](/images/stocking-hanging-ideas/stocking-hanging-ideas-stone-fireplace-row-stockings.jpg)
 
@@ -113,17 +113,17 @@ Matching stockings look best in a row, and knit ones hold their shape when fille
 
 ![Cream knit stockings hanging over a roaring brick fireplace](/images/stocking-hanging-ideas/stocking-hanging-ideas-knit-stockings-roaring-fire.jpg)
 
-> TIP:QUICK: Hang stockings from the shelf, never the firebox — and take them down before building the fire up.
+> TIP:QUICK: Hang stockings from the shelf, never the firebox, and take them down before building the fire up.
 
 ## 5. Stockings on a Freestanding Rail
 
 A freestanding rail is the answer for a house with no mantel and no free wall. This black metal rail holds a row of colorful stockings on hooks, stands on its own feet, and can be moved to wherever the family gathers on Christmas Eve.
 
-A rail is also the best choice for renters: no holes, no adhesive, nothing to repair in January. Choose a rail with feet wide enough that a row of full stockings cannot tip it forward.
+A rail is also the best choice for renters, no holes, no adhesive, nothing to repair in January. Choose a rail with feet wide enough that a row of full stockings cannot tip it forward.
 
 ![Row of Christmas stockings hanging from a black freestanding rail](/images/stocking-hanging-ideas/stocking-hanging-ideas-stockings-freestanding-rail.jpg)
 
-> TIP:CHECK: a rail with wide feet so full stockings cannot tip it; no holes and no adhesive — ideal for renters; folds away flat in January
+> TIP:CHECK: a rail with wide feet so full stockings cannot tip it; no holes and no adhesive, ideal for renters; folds away flat in January
 
 ## 6. Stocking Stand with Garland and Gifts
 
@@ -133,23 +133,23 @@ Stands work best in a corner where they cannot be bumped. If you have small chil
 
 ![Freestanding stocking stand with garland, striped stockings and wrapped gifts](/images/stocking-hanging-ideas/stocking-hanging-ideas-stocking-stand-garland-gifts.jpg)
 
-> TIP:GUIDE: Budget: $25–$50 for a freestanding stocking stand | Time: twenty minutes to assemble and style | Skill: beginner
+> TIP:GUIDE: Budget: $25 to $50 for a freestanding stocking stand | Time: twenty minutes to assemble and style | Skill: beginner
 
 ## 7. White Stand by the Tree
 
 A white stand by the tree is the tidiest stocking display here. Patterned stockings hang from its arms in front of the Christmas tree, with the mantel garland behind it, and nothing else competing for attention.
 
-White stands disappear against a white wall, so the stockings look like they are floating. Put the stand where it catches the tree lights — the stockings will glow without any lights of their own.
+White stands disappear against a white wall, so the stockings look like they are floating. Put the stand where it catches the tree lights, the stockings will glow without any lights of their own.
 
 ![White freestanding stocking stand holding patterned stockings by the tree](/images/stocking-hanging-ideas/stocking-hanging-ideas-white-stand-by-tree.jpg)
 
-> TIP:QUICK: Place the stand where it catches the tree lights — the stockings glow with no lights of their own.
+> TIP:QUICK: Place the stand where it catches the tree lights, the stockings glow with no lights of their own.
 
 ## 8. Stockings Along the Stair Garland
 
 Stockings along the stair garland turn the staircase into the Christmas display. White and patterned stockings hang from a green garland running up the banister, one per spindle, with the stairs themselves doing the work of a mantel.
 
-Hang one stocking per spindle so the spacing is even, and use ribbon loops rather than the stocking's own loop — ribbon is stronger and lets you set the exact height. Start at the bottom of the stairs so the first stocking is at eye level.
+Hang one stocking per spindle so the spacing is even, and use ribbon loops rather than the stocking's own loop, ribbon is stronger and lets you set the exact height. Start at the bottom of the stairs so the first stocking is at eye level.
 
 ![White staircase with stockings hanging along a green garland](/images/stocking-hanging-ideas/stocking-hanging-ideas-stockings-stair-garland.jpg)
 
@@ -169,11 +169,11 @@ Small stockings are lighter, so they can hang from the garland itself with a sim
 
 Stockings down the stair rail look generous and a little bit grand. Red stockings with green cuffs hang in a row from a berry garland on a wooden rail, with the stairs carpeted and the hallway warm behind them.
 
-A wooden rail takes hooks better than a painted one, so use small S-hooks over the rail rather than adhesive. Keep the stockings on the side of the rail facing the room, not the stairs, so they are seen from the hallway.
+A wooden rail takes hooks better than a painted one, so use small S hooks over the rail rather than adhesive. Keep the stockings on the side of the rail facing the room, not the stairs, so they are seen from the hallway.
 
 ![Wooden stair rail with red stockings hanging from a berry garland](/images/stocking-hanging-ideas/stocking-hanging-ideas-stockings-down-stair-rail.jpg)
 
-> TIP:QUICK: S-hooks over a wooden rail, stockings facing the room — they read from the hallway, not the stairs.
+> TIP:QUICK: S hooks over a wooden rail, stockings facing the room, they read from the hallway, not the stairs.
 
 ## 11. Velvet Stockings on the Staircase
 
@@ -187,13 +187,13 @@ Velvet is heavy when filled, so use wide ribbon loops and test the weight before
 
 ## 12. A Full Staircase of Stockings
 
-A full staircase of stockings is the showstopper: eight or nine stockings along a garland that runs the whole flight. Each one is different — red, green, cream, patterned — and the staircase looks like a Christmas card.
+A full staircase of stockings is the showstopper, eight or nine stockings along a garland that runs the whole flight. Each one is different, red, green, cream, patterned, and the staircase looks like a Christmas card.
 
 Count your spindles before you buy stockings, and hang the garland first, then the stockings. If the stairs are the main route through the house, hang the stockings on the side away from the handrail.
 
 ![Wooden staircase with a long row of stockings along the garland](/images/stocking-hanging-ideas/stocking-hanging-ideas-full-staircase-stockings.jpg)
 
-> TIP:GUIDE: Budget: $30–$60 for a full stair garland and stockings | Time: one hour to hang | Skill: beginner
+> TIP:GUIDE: Budget: $30 to $60 for a full stair garland and stockings | Time: one hour to hang | Skill: beginner
 
 ## 13. Rustic Hooks on a Wood Wall
 
@@ -203,13 +203,13 @@ Three hooks are enough for a small family, and the wood wall does the decorating
 
 ![Knit stockings filled with gifts hanging from hooks on a rustic wood wall](/images/stocking-hanging-ideas/stocking-hanging-ideas-rustic-hooks-wood-wall.jpg)
 
-> TIP:QUICK: Fill the cuffs with a candy cane and a gift tag — the stockings look generous before they are even filled.
+> TIP:QUICK: Fill the cuffs with a candy cane and a gift tag, the stockings look generous before they are even filled.
 
 ## 14. A Row of Hooks in the Hallway
 
 A row of hooks in the hallway turns a plain wall into the stocking wall. Six colorful stockings hang from a wooden peg rail, each one different, with a Christmas tree just visible at the end of the hall.
 
-A peg rail is the most flexible stocking spot in the house: add a hook when the family grows, move the rail when you move house. Hang it at adult chest height so the stockings clear the floor when full.
+A peg rail is the most flexible stocking spot in the house, add a hook when the family grows, move the rail when you move house. Hang it at adult chest height so the stockings clear the floor when full.
 
 ![Row of colorful stockings hanging from hooks along a hallway wall](/images/stocking-hanging-ideas/stocking-hanging-ideas-row-hooks-hallway.jpg)
 
@@ -219,7 +219,7 @@ A peg rail is the most flexible stocking spot in the house: add a hook when the 
 
 Pet stockings on wall pegs make sure the animals are not forgotten. Small burgundy and red stockings hang from pegs on a white wall, one for each pet, with a paw print stitched on the cuff.
 
-Pet stockings are small and light, so a single peg each is plenty. Hang them lower than the family stockings — at a height where you can reach them easily with treats in hand on Christmas morning.
+Pet stockings are small and light, so a single peg each is plenty. Hang them lower than the family stockings, at a height where you can reach them easily with treats in hand on Christmas morning.
 
 ![Small pet stockings in red and burgundy hanging from pegs on a white wall](/images/stocking-hanging-ideas/stocking-hanging-ideas-pet-stockings-wall-pegs.jpg)
 
@@ -229,17 +229,17 @@ Pet stockings are small and light, so a single peg each is plenty. Hang them low
 
 Metal stocking holders on the mantel are the classic solution for a mantel with no hooks. White and plaid stockings hang from heavy metal holders weighted to stay put, with a garland and ornaments along the shelf.
 
-The holders must be heavy: a good one weighs at least a pound, and the stocking hangs from the front, not the back, so the weight pulls it onto the mantel instead of off it. Test with a full stocking before the big night.
+The holders must be heavy, a good one weighs at least a pound, and the stocking hangs from the front, not the back, so the weight pulls it onto the mantel instead of off it. Test with a full stocking before the big night.
 
 ![White and plaid stockings hanging from metal holders on a white mantel](/images/stocking-hanging-ideas/stocking-hanging-ideas-metal-stocking-holders-mantel.jpg)
 
-> TIP:QUICK: Holders must weigh at least a pound — hang the stocking from the front so the weight pulls it onto the mantel.
+> TIP:QUICK: Holders must weigh at least a pound, hang the stocking from the front so the weight pulls it onto the mantel.
 
 ## 17. Mudroom Lockers with Stockings
 
 Mudroom lockers with stockings give every family member a cubby and a stocking. White lockers with baskets above and wreaths on the doors hold one stocking each, and the mudroom becomes the Christmas morning meeting point.
 
-This is the best idea for a big family: no arguing over whose stocking is whose, because each locker is labeled by its owner. Hang the stockings from the locker hooks, not the wreaths, so the wreaths stay put.
+This is the best idea for a big family, no arguing over whose stocking is whose, because each locker is labeled by its owner. Hang the stockings from the locker hooks, not the wreaths, so the wreaths stay put.
 
 ![White mudroom lockers with stockings hanging under wreaths and baskets](/images/stocking-hanging-ideas/stocking-hanging-ideas-mudroom-lockers-stockings.jpg)
 
@@ -253,7 +253,7 @@ Screw the hooks into the underside of the shelf, not the wall, so the stockings 
 
 ![Red and cream stockings hanging from hooks under wooden open shelves](/images/stocking-hanging-ideas/stocking-hanging-ideas-stockings-under-open-shelves.jpg)
 
-> TIP:GUIDE: Budget: under $10 for screw-in hooks | Time: twenty minutes to fit | Skill: beginner with a drill
+> TIP:GUIDE: Budget: under $10 for screw in hooks | Time: twenty minutes to fit | Skill: beginner with a drill
 
 ## 19. Peg Rail with Knit Stockings
 
@@ -263,13 +263,13 @@ Knit stockings stretch when filled, so hang them from the cuff loop and leave an
 
 ![Knit stockings in red, green and cream hanging from a wooden peg rail](/images/stocking-hanging-ideas/stocking-hanging-ideas-peg-rail-knit-stockings.jpg)
 
-> TIP:QUICK: Hang knit stockings from the cuff loop and leave an inch of clearance — knit stretches when filled.
+> TIP:QUICK: Hang knit stockings from the cuff loop and leave an inch of clearance, knit stretches when filled.
 
 ## 20. Wall Shelf with Hooks Below
 
 A wall shelf with hooks below is two decorations in one. The shelf holds a garland, candles and a framed print, and five knit stockings hang from hooks under it, over the sofa, where everyone can see them.
 
-This is the idea to copy if your mantel is already full: the shelf does the mantel's job on any wall. Keep the shelf at a height where the stockings hang above the sofa back, not behind it.
+This is the idea to copy if your mantel is already full, the shelf does the mantel's job on any wall. Keep the shelf at a height where the stockings hang above the sofa back, not behind it.
 
 ![Knit stockings hanging from hooks under a wooden wall shelf with garland](/images/stocking-hanging-ideas/stocking-hanging-ideas-wall-shelf-hooks-below.jpg)
 
@@ -277,29 +277,29 @@ This is the idea to copy if your mantel is already full: the shelf does the mant
 
 ## 21. Stockings on a Window Rail
 
-Stockings on a window rail are the brightest idea here — literally. Colorful stockings with candy canes hang from a rail across a sunny window, and the daylight shines through the knit so the colors glow.
+Stockings on a window rail are the brightest idea here, literally. Colorful stockings with candy canes hang from a rail across a sunny window, and the daylight shines through the knit so the colors glow.
 
-A window rail is a curtain rod with S-hooks, nothing more. Hang it inside the window frame so the stockings do not block the curtains, and keep the stockings short so they clear the sill.
+A window rail is a curtain rod with S hooks, nothing more. Hang it inside the window frame so the stockings do not block the curtains, and keep the stockings short so they clear the sill.
 
 ![Colorful stockings with candy canes hanging from a rail across a window](/images/stocking-hanging-ideas/stocking-hanging-ideas-stockings-window-rail.jpg)
 
-> TIP:GUIDE: Budget: under $15 for a rod and S-hooks | Time: fifteen minutes to hang | Skill: beginner
+> TIP:GUIDE: Budget: under $15 for a rod and S hooks | Time: fifteen minutes to hang | Skill: beginner
 
 ## 22. Stockings on a Line Across the Window
 
 Stockings on a line across the window look like washing day at the North Pole. Knit stockings hang from a cord strung across a snowy window, with the winter light behind them and a little tree on the sill.
 
-A line is the lightest-weight stocking display of all, so use small stockings and a cord rated for the weight. Tie the cord to the window latches or small adhesive hooks, and keep the stockings evenly spaced.
+A line is the lightest weight stocking display of all, so use small stockings and a cord rated for the weight. Tie the cord to the window latches or small adhesive hooks, and keep the stockings evenly spaced.
 
 ![Knit stockings hanging from a line strung across a snowy window](/images/stocking-hanging-ideas/stocking-hanging-ideas-stockings-line-across-window.jpg)
 
-> TIP:QUICK: Small stockings only — a line cannot hold a full-size stocking; tie the cord to the window latches.
+> TIP:QUICK: Small stockings only, a line cannot hold a full size stocking. Tie the cord to the window latches.
 
 ## 23. Mini Stockings in a Window Grid
 
 Mini stockings in a window grid turn the window into an advent calendar. Twelve mini stockings and candy canes hang in a grid across a lit window at night, framed in garland, each one holding a tiny treat.
 
-This is the best idea for counting down to Christmas: one mini stocking per day, or one per child per week. Number the stockings with gift tags so the countdown is part of the decoration.
+This is the best idea for counting down to Christmas, one mini stocking per day, or one per child per week. Number the stockings with gift tags so the countdown is part of the decoration.
 
 ![Mini stockings and candy canes arranged in a grid across a lit window](/images/stocking-hanging-ideas/stocking-hanging-ideas-mini-stockings-window-grid.jpg)
 
@@ -307,9 +307,9 @@ This is the best idea for counting down to Christmas: one mini stocking per day,
 
 ## 24. A Basket of Stockings Under the Tree
 
-A basket of stockings under the tree is the zero-hanging solution. Knit stockings spill out of a wicker basket at the foot of the Christmas tree, ready to be grabbed, filled and hung on the night itself.
+A basket of stockings under the tree is the zero hanging solution. Knit stockings spill out of a wicker basket at the foot of the Christmas tree, ready to be grabbed, filled and hung on the night itself.
 
-This is the answer for a house where nothing can be hung — a rental, a new build, a room with no rails. The basket holds the stockings until Christmas Eve, when they go on the bedposts or the tree.
+This is the answer for a house where nothing can be hung, a rental, a new build, a room with no rails. The basket holds the stockings until Christmas Eve, when they go on the bedposts or the tree.
 
 ![Wicker basket under the Christmas tree filled with knit stockings](/images/stocking-hanging-ideas/stocking-hanging-ideas-basket-stockings-under-tree.jpg)
 
@@ -323,7 +323,7 @@ Felt stockings are lighter than knit, so they hang well from the rungs with a si
 
 ![Wooden ladder with white and red felt stockings wrapped in fairy lights](/images/stocking-hanging-ideas/stocking-hanging-ideas-ladder-felt-stockings-lights.jpg)
 
-> TIP:QUICK: Felt stockings are light enough for a simple loop; fairy lights do the decorating, so keep the ladder bare.
+> TIP:QUICK: Felt stockings are light enough for a simple loop. Fairy lights do the decorating, so keep the ladder bare.
 
 ## 26. Ladder with Plaid Stockings and Gifts
 
@@ -337,29 +337,29 @@ Plaid stockings look best in a set of three with one plain cream stocking to bre
 
 ## 27. Stocking Stand on a White Background
 
-A stocking stand on a white background is the product shot that proves the point: a black metal stand holding six red and green stockings needs nothing else. It stands anywhere, holds a full row, and folds away in January.
+A stocking stand on a white background is the product shot that proves the point, a black metal stand holding six red and green stockings needs nothing else. It stands anywhere, holds a full row, and folds away in January.
 
 This is the stand to buy if you want one stocking display that works in every house you ever live in. Look for one with a wide base and hooks that swivel, so the stockings hang straight.
 
 ![Black metal stocking stand holding red and green stockings](/images/stocking-hanging-ideas/stocking-hanging-ideas-stocking-stand-white-background.jpg)
 
-> TIP:GUIDE: Budget: $20–$40 for a folding stocking stand | Time: five minutes to set up | Skill: beginner
+> TIP:GUIDE: Budget: $20 to $40 for a folding stocking stand | Time: five minutes to set up | Skill: beginner
 
 ## 28. Wicker Stocking Basket with Fairy Lights
 
-A wicker stocking basket with fairy lights is the basket idea dressed up. A woven stocking-shaped basket holds ornaments and fairy lights, with a cinnamon stick, a pinecone and holly tucked into the top.
+A wicker stocking basket with fairy lights is the basket idea dressed up. A woven stocking shaped basket holds ornaments and fairy lights, with a cinnamon stick, a pinecone and holly tucked into the top.
 
-The basket is the stocking here — fill it with small gifts and hang it from a hook by its handle. It works on a door, a wall peg or a ladder rung, and it is the only stocking that is also its own container.
+The basket is the stocking here, fill it with small gifts and hang it from a hook by its handle. It works on a door, a wall peg or a ladder rung, and it is the only stocking that is also its own container.
 
 ![Wicker stocking basket filled with ornaments and fairy lights](/images/stocking-hanging-ideas/stocking-hanging-ideas-wicker-stocking-basket-lights.jpg)
 
-> TIP:QUICK: Hang the basket by its handle from any hook — it is the only stocking that is also its own container.
+> TIP:QUICK: Hang the basket by its handle from any hook, it is the only stocking that is also its own container.
 
 ## 29. Hanging Shelf with Three Stockings
 
-A hanging shelf with three stockings is the small-space solution. A wooden shelf hangs from ropes on the wall, fairy lights run along its edge, and three stockings hang from hooks underneath, with gifts stacked on the table below.
+A hanging shelf with three stockings is the small space solution. A wooden shelf hangs from ropes on the wall, fairy lights run along its edge, and three stockings hang from hooks underneath, with gifts stacked on the table below.
 
-A hanging shelf needs a solid wall fixing — a stud or a proper wall plug — because it carries the shelf, the stockings and the gifts. Hang it where the stockings can be reached without standing on furniture.
+A hanging shelf needs a solid wall fixing, a stud or a proper wall plug, because it carries the shelf, the stockings and the gifts. Hang it where the stockings can be reached without standing on furniture.
 
 ![Wooden hanging shelf with three stockings, fairy lights and gifts below](/images/stocking-hanging-ideas/stocking-hanging-ideas-hanging-shelf-three-stockings.jpg)
 
@@ -369,7 +369,7 @@ A hanging shelf needs a solid wall fixing — a stud or a proper wall plug — b
 
 Stockings in the window and on the sill use the whole window as the display. Three stockings hang in the glass above, four more line up on the sill below, and the snowy garden outside does the rest.
 
-This is the idea for a window that faces the street: the neighbors get the display too. Keep the stockings inside the glass so they stay dry, and use suction hooks if you do not want to drill the frame.
+This is the idea for a window that faces the street, the neighbors get the display too. Keep the stockings inside the glass so they stay dry, and use suction hooks if you do not want to drill the frame.
 
 ![Stockings hanging in a snowy window with more lined up on the sill](/images/stocking-hanging-ideas/stocking-hanging-ideas-stockings-window-and-sill.jpg)
 
@@ -377,7 +377,7 @@ This is the idea for a window that faces the street: the neighbors get the displ
 
 ## Takeaway
 
-- Pick the spot first and the stockings second: a ladder for a home with no mantel, a stair rail for a house full of children, a peg rail for a hallway everyone passes, and a basket for a home where nothing can be hung.
+- Pick the spot first and the stockings second, a ladder for a home with no mantel, a stair rail for a house full of children, a peg rail for a hallway everyone passes, and a basket for a home where nothing can be hung.
 - Whichever spot you choose, hang the stockings where they can be seen and where they will hold a full stocking on Christmas morning.
 - If you want the garland to go with them, our [30 Garland on Mantle Ideas for Every Season](/posts/garland-on-mantle/) shows how to run greenery along any rail, shelf or mantel.
 
@@ -389,7 +389,7 @@ Use a wooden ladder, a freestanding stocking stand, a peg rail on the wall, or t
 
 ### How do I hang stockings on a staircase?
 
-Run a garland along the banister first, then hang one stocking per spindle from ribbon loops tied to the garland. Use S-hooks on a wooden rail or adhesive hooks on a painted one, and hang the stockings on the side facing the room.
+Run a garland along the banister first, then hang one stocking per spindle from ribbon loops tied to the garland. Use S hooks on a wooden rail or adhesive hooks on a painted one, and hang the stockings on the side facing the room.
 
 ### What is the best way to hang stockings without damaging walls?
 
@@ -401,11 +401,11 @@ A good metal stocking holder weighs at least a pound and holds a stocking filled
 
 ### Can I hang stockings on a window?
 
-Yes — use a curtain rod with S-hooks inside the frame, a cord strung across the glass, or suction hooks on the pane. Keep the stockings short so they clear the sill, and use small stockings on a line, which cannot hold a full-size one.
+Yes, use a curtain rod with S hooks inside the frame, a cord strung across the glass, or suction hooks on the pane. Keep the stockings short so they clear the sill, and use small stockings on a line, which cannot hold a full size one.
 
 ### How do I hang stockings for a large family?
 
-Use the staircase, a long peg rail, or mudroom lockers — all three scale to any number of stockings. Give each person their own hook or locker, label the stockings, and spread them across two spots rather than crowding one rail.
+Use the staircase, a long peg rail, or mudroom lockers, all three scale to any number of stockings. Give each person their own hook or locker, label the stockings, and spread them across two spots rather than crowding one rail.
 
 ### What do I do with stockings after Christmas?
 
@@ -413,4 +413,4 @@ Empty them, fold knit stockings flat, and store them in a labeled box with tissu
 
 ### Are stocking stands stable enough for full stockings?
 
-A well-made stand with a wide base is stable for a row of full stockings, but test it before Christmas Eve by hanging the stockings filled with books of the same weight. Put the stand in a corner where it cannot be bumped, and keep the heaviest stocking lowest.
+A well made stand with a wide base is stable for a row of full stockings, but test it before Christmas Eve by hanging the stockings filled with books of the same weight. Put the stand in a corner where it cannot be bumped, and keep the heaviest stocking lowest.

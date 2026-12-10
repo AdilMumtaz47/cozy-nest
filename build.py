@@ -13,7 +13,7 @@ POSTS_DIR = os.path.join(ROOT, "content", "posts")
 PAGES_DIR = os.path.join(ROOT, "content", "pages")
 SITE_NAME = "Cozy Nest"
 SITE_URL = "https://www.cozynesthomeideas.com"
-SITE_DESC = "Home decor inspiration — room ideas, seasonal looks and cozy corners, one list at a time."
+SITE_DESC = "Home decor inspiration, room ideas, seasonal looks and cozy corners, one list at a time."
 # Seasonal featured article for the homepage hero (build_home): the best
 # article for the current season sits at the top of the site when it opens,
 # not just the newest one. Rotate with the season — Christmas now through
@@ -150,7 +150,7 @@ def render_tip(line):
                 f'<div class="tip-guide-cols">{"".join(cols)}</div></aside>')
     # QUICK (default)
     return ('<aside class="tip-box tip-quick">'
-            f"<p><strong>💡 Quick Tip:</strong> {md_inline(content)}</p></aside>")
+            f"<p><strong>💡 Quick Tip</strong> {md_inline(content)}</p></aside>")
 
 
 def md_to_html(body, meta):
@@ -345,7 +345,7 @@ def page_shell(title, meta_desc, body_html, extra_head="", nav_cats=None, og_ima
 <div class="footer-group"><h3>Legal</h3><a href="/privacy-policy/">Privacy Policy</a><a href="/terms-and-conditions/">Terms &amp; Conditions</a><a href="/disclaimer/">Disclaimer</a><a href="/cookie-policy/">Cookie Policy</a></div>
 </div>
 <div class="footer-note">{esc(SITE_DESC)} Every list is made to be saved and actually used at home.</div>
-<div class="footer-bottom">&copy; {year} {esc(SITE_NAME)} — home decor inspiration, one list at a time.</div></footer>
+<div class="footer-bottom">&copy; {year} {esc(SITE_NAME)}. Home decor inspiration, one list at a time.</div></footer>
 <div class="search-overlay" id="search-overlay" hidden>
 <div class="search-panel" role="dialog" aria-modal="true" aria-label="Search Cozy Nest">
 <div class="search-bar">
@@ -353,7 +353,7 @@ def page_shell(title, meta_desc, body_html, extra_head="", nav_cats=None, og_ima
 <input id="search-input" type="search" placeholder="Search ideas, rooms, styles…" aria-label="Search ideas" autocomplete="off">
 <button type="button" class="search-close" id="search-close" aria-label="Close search">&times;</button>
 </div>
-<p class="search-hint" id="search-hint">Search every list — try “bathroom”, “bookshelf” or “fall”.</p>
+<p class="search-hint" id="search-hint">Search every list. Try “bathroom”, “bookshelf” or “fall”.</p>
 <div class="search-results" id="search-results"></div>
 </div>
 </div>
@@ -599,7 +599,7 @@ def build_article(a, all_articles):
     author_html = (
         f"<section class='author-box'><img src='{LOGO_URL}' alt='Cozy Nest logo' width='64' height='64'>"
         f"<div><h3>About Cozy Nest</h3><p>Cozy Nest shares warm, practical home decor "
-        f"ideas — room by room, season by season — so your home feels like home. "
+        f"ideas, room by room, season by season, so your home feels like home. "
         f"Every list is made to be saved and actually used.</p></div></section>"
     )
     # Table of contents: all 30 ideas + FAQ, linked to the H2 anchors.
@@ -810,17 +810,17 @@ def build_home(articles):
             n = len(items)
             sections.append(
                 f"<h2 class='section-title'>{esc(cat)}</h2>"
-                f"<p class='section-sub'>{n} idea list{'s' if n != 1 else ''} — "
+                f"<p class='section-sub'>{n} idea list{'s' if n != 1 else ''}. "
                 f"<a href='/categories/{cat_slug(cat)}/'>See all {n} {esc(cat)} ideas &rarr;</a></p>"
                 f"<section class='grid'>{cards}</section>"
             )
         grid = "".join(sections)
     else:
         hero = ""
-        grid = "<section class='grid'><p>First articles coming soon — the first list is being written now.</p></section>"
+        grid = "<section class='grid'><p>First articles coming soon. The first list is being written now.</p></section>"
     body = f"{hero}{grid}"
     with open(os.path.join(ROOT, "index.html"), "w", encoding="utf-8") as f:
-        f.write(page_shell(SITE_NAME + " — Home Decor Ideas", SITE_DESC, body,
+        f.write(page_shell(SITE_NAME + ", Home Decor Ideas", SITE_DESC, body,
                            nav_cats=nav_cats, og_image=SITE_URL + LOGO_URL))
 
 
@@ -837,8 +837,8 @@ def build_categories(articles):
         out_dir = os.path.join(ROOT, "categories", slug)
         os.makedirs(out_dir, exist_ok=True)
         with open(os.path.join(out_dir, "index.html"), "w", encoding="utf-8") as f:
-            f.write(page_shell(f"{cat} — {SITE_NAME}",
-                               f"{cat} ideas from {SITE_NAME} — room ideas, seasonal looks and cozy corners.",
+            f.write(page_shell(f"{cat}, {SITE_NAME}",
+                               f"{cat} ideas from {SITE_NAME}, room ideas, seasonal looks and cozy corners.",
                                body, nav_cats=nav_cats))
     return [cat_slug(c) for c in categories_of(articles)]
 

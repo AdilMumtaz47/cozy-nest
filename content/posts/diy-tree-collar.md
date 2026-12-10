@@ -1,7 +1,7 @@
 ---
 title: "30 DIY Tree Collar Ideas for a Finished Christmas Tree"
 slug: "diy-tree-collar"
-description: "30 diy tree collar ideas in metal, wicker, rattan, burlap and fabric — no wood needed — to hide the tree stand and finish your Christmas tree."
+description: "30 diy tree collar ideas in metal, wicker, rattan, burlap and fabric , no wood needed , to hide the tree stand and finish your Christmas tree."
 keyword: "diy tree collar"
 category: "Christmas Decor"
 date: "2026-11-26"
@@ -71,29 +71,29 @@ images:
 
 # 30 DIY Tree Collar Ideas for a Finished Christmas Tree
 
-A diy tree collar is the neatest way to finish a Christmas tree: a short ring that hides the stand, the cords and the water reservoir, so the tree looks complete from the floor up. Collars come in every material now — galvanized metal, woven wicker, rattan, burlap and soft fabric — and each one changes the mood of the tree underneath it.
+A diy tree collar is the neatest way to finish a Christmas tree, a short ring that hides the stand, the cords and the water reservoir, so the tree looks complete from the floor up. Collars come in every material now, galvanized metal, woven wicker, rattan, burlap and soft fabric, and each one changes the mood of the tree underneath it.
 
-This list gathers 30 collar ideas in mixed materials, with no wooden collars at all — wood gets its own list. Whether your room is farmhouse, glamorous or minimalist, there is a collar here that fits it, and most of them need no building at all.
+This list gathers 30 collar ideas in mixed materials, with no wooden collars at all, wood gets its own list. Whether your room is farmhouse, glamorous or minimalist, there is a collar here that fits it, and most of them need no building at all.
 
 ## 1. Burlap Sack with Gingham Bow
 
 A burlap sack tied with a big gingham bow is the farmhouse classic in its simplest form. The bow is the whole decoration, and it takes thirty seconds to tie, which makes this the fastest collar on the list to refresh each year.
 
-Choose a gingham that matches your ornaments — black and white for a modern farmhouse, red and white for a traditional one. A wired ribbon holds its shape better than a flat one.
+Choose a gingham that matches your ornaments, black and white for a modern farmhouse, red and white for a traditional one. A wired ribbon holds its shape better than a flat one.
 
 ![Burlap sack tree collar tied with a gingham bow under a flocked tree](/images/diy-tree-collar/diy-tree-collar-burlap-gingham-bow.jpg)
 
-> TIP:QUICK: Choose a wired ribbon for the bow — it holds its shape far better than flat ribbon.
+> TIP:QUICK: Choose a wired ribbon for the bow, it holds its shape far better than flat ribbon.
 
 ## 2. Christmas Tree Farm Galvanized Collar
 
 A printed Christmas Tree Farm design turns a plain metal collar into a piece of signage, like the signs at a tree lot. The red lettering and little pine trees do the decorating, so the tree above it can stay simple.
 
-This is a bought collar, not a build, so the DIY part is the styling: pair it with a plaid tree skirt underneath or a few wrapped gifts beside it, and let the print be the only text in the room.
+This is a bought collar, not a build, so the DIY part is the styling, pair it with a plaid tree skirt underneath or a few wrapped gifts beside it, and let the print be the only text in the room.
 
 ![Galvanized metal tree collar printed with Christmas Tree Farm](/images/diy-tree-collar/diy-tree-collar-galvanized-christmas-tree-farm.jpg)
 
-> TIP:CHECK: styling only: plaid skirt underneath or gifts beside it; let the print be the only text in the room
+> TIP:CHECK: styling only, plaid skirt underneath or gifts beside it; let the print be the only text in the room
 
 ## 3. Plain Galvanized Collar
 
@@ -107,9 +107,9 @@ Plain metal suits modern and industrial rooms best, especially with a white or f
 
 ## 4. Red Truck Merry Little Christmas Collar
 
-The little red truck carrying a tree is the most nostalgic print a collar can wear, and on galvanized metal it looks like an old-fashioned sign. The Merry Little Christmas lettering makes the whole base of the tree feel like a greeting card.
+The little red truck carrying a tree is the most nostalgic print a collar can wear, and on galvanized metal it looks like an old fashioned sign. The Merry Little Christmas lettering makes the whole base of the tree feel like a greeting card.
 
-Keep the rest of the base simple when the collar carries a print — no extra signage nearby, or the two messages compete. Red and white ornaments above it pick up the colors in the print.
+Keep the rest of the base simple when the collar carries a print, no extra signage nearby, or the two messages compete. Red and white ornaments above it pick up the colors in the print.
 
 ![Galvanized metal tree collar with a red truck and Merry Little Christmas print](/images/diy-tree-collar/diy-tree-collar-galvanized-red-truck.jpg)
 
@@ -129,7 +129,7 @@ This collar suits trees with gold and silver ornaments and warm white lights. A 
 
 A silver metal collar with a thin gold rim is the most elegant metal option here. The gold edge catches the light and frames the base of the tree like a picture frame, and the whole collar reads as jewelry for the tree.
 
-Pair it with metallic ornaments and a gold star topper, and keep the tree skirt out entirely — the collar is doing that job. A plain floor underneath keeps the focus on the metal.
+Pair it with metallic ornaments and a gold star topper, and keep the tree skirt out entirely, the collar is doing that job. A plain floor underneath keeps the focus on the metal.
 
 ![Silver metal tree collar with a gold rim](/images/diy-tree-collar/diy-tree-collar-silver-gold-rim.jpg)
 
@@ -143,7 +143,7 @@ This collar suits a tree with silver and white ornaments and warm white lights, 
 
 ![Silver textured metal tree collar under a lit Christmas tree](/images/diy-tree-collar/diy-tree-collar-silver-textured-metal.jpg)
 
-> TIP:QUICK: Textured metal hides fingerprints and scuffs — and it grips the floor slightly, so the collar stays put.
+> TIP:QUICK: Textured metal hides fingerprints and scuffs, and it grips the floor slightly, so the collar stays put.
 
 ## 8. Gold Hammered Metal Collar
 
@@ -159,11 +159,11 @@ Hammered metal shows fingerprints, so handle it by the rim when you set it up. A
 
 A collar made from distressed white tin ceiling panels looks like it was salvaged from an old farmhouse, even when it is brand new. The chipped paint and embossed pattern give it more character than any flat metal collar.
 
-This is a good choice for a shabby-chic or cottage room, especially with a white or flocked tree. The pale metal reflects the lights, so the base of the tree glows softly in the evening.
+This is a good choice for a shabby chic or cottage room, especially with a white or flocked tree. The pale metal reflects the lights, so the base of the tree glows softly in the evening.
 
 ![Distressed white tin panel tree collar under a Christmas tree](/images/diy-tree-collar/diy-tree-collar-distressed-white-tin.jpg)
 
-> TIP:GUIDE: Style: shabby-chic or cottage | Tree: white or flocked | Effect: pale metal reflects the lights
+> TIP:GUIDE: Style: shabby chic or cottage | Tree: white or flocked | Effect: pale metal reflects the lights
 
 ## 10. Copper Slatted Collar
 
@@ -177,9 +177,9 @@ Copper suits rooms with warm wood floors and brass or gold ornaments. Polish it 
 
 ## 11. Woven Seagrass Basket Collar
 
-A woven seagrass basket collar brings natural texture to the base of the tree, and it is the softest-looking option on this list. The open weave lets a little light through, and the honey color warms up a room with white walls.
+A woven seagrass basket collar brings natural texture to the base of the tree, and it is the softest looking option on this list. The open weave lets a little light through, and the honey color warms up a room with white walls.
 
-Seagrass collars are usually sold as baskets, so measure the opening against your stand before you buy — the tree needs to fit through the top. A basket collar also hides the water reservoir completely, which is a bonus with a real tree.
+Seagrass collars are usually sold as baskets, so measure the opening against your stand before you buy, the tree needs to fit through the top. A basket collar also hides the water reservoir completely, which is a bonus with a real tree.
 
 ![Woven seagrass basket tree collar under a tree with gold ornaments](/images/diy-tree-collar/diy-tree-collar-woven-seagrass-basket.jpg)
 
@@ -189,11 +189,11 @@ Seagrass collars are usually sold as baskets, so measure the opening against you
 
 A dark wicker collar is the most dramatic basket option, and it suits a tree with deep red ornaments and a dark wood floor. The dark weave reads as solid and substantial, so the tree looks anchored rather than perched.
 
-Dark wicker shows dust, so give it a shake outside before you set it up and a quick vacuum with a brush attachment once a week. Keep it away from the fireplace — wicker dries out and becomes brittle near heat.
+Dark wicker shows dust, so give it a shake outside before you set it up and a quick vacuum with a brush attachment once a week. Keep it away from the fireplace, wicker dries out and becomes brittle near heat.
 
 ![Dark wicker basket tree collar under a tree with red berries](/images/diy-tree-collar/diy-tree-collar-dark-wicker-basket.jpg)
 
-> TIP:GUIDE: Dust: shake outside before setup; vacuum weekly with a brush | Keep: away from the fireplace heat | Note: dark wicker shows dust first
+> TIP:GUIDE: Dust: shake outside before setup. Vacuum weekly with a brush | Keep: away from the fireplace heat | Note: dark wicker shows dust first
 
 ## 13. Light Wicker Scalloped Collar
 
@@ -207,19 +207,19 @@ This collar suits a slim tree in a bright room, especially with white or pastel 
 
 ## 14. Light Rattan Collar
 
-A light rattan collar is wicker's sleeker cousin: same natural weave, but with a cleaner, more regular pattern. It suits modern and coastal rooms where a rough basket would look out of place, and it pairs beautifully with a white tree.
+A light rattan collar is wicker's sleeker cousin, same natural weave, but with a cleaner, more regular pattern. It suits modern and coastal rooms where a rough basket would look out of place, and it pairs beautifully with a white tree.
 
-Rattan is light and easy to move, which makes watering a real tree simpler — lift the collar off, water, and set it back. Store it in a dry place, since damp rattan can mildew over the summer.
+Rattan is light and easy to move, which makes watering a real tree simpler, lift the collar off, water, and set it back. Store it in a dry place, since damp rattan can mildew over the summer.
 
 ![Light rattan tree collar on a white background](/images/diy-tree-collar/diy-tree-collar-light-rattan.jpg)
 
 > TIP:CHECK: lift the collar off to water, then set it back; store dry; damp rattan can mildew
 
-## 15. Gray-Brown Wicker Collar
+## 15. Gray Brown Wicker Collar
 
-A gray-brown wicker collar is the most versatile basket color: it works with red, gold, silver and white ornaments alike, and it never clashes with a wood floor. The grey tones keep it from feeling too yellow, which plain wicker sometimes does.
+A gray brown wicker collar is the most versatile basket color, it works with red, gold, silver and white ornaments alike, and it never clashes with a wood floor. The grey tones keep it from feeling too yellow, which plain wicker sometimes does.
 
-This is the basket to choose if you redecorate the tree every year, since it goes with every color scheme. A grey-brown collar also hides dust and needle drop better than a pale one.
+This is the basket to choose if you redecorate the tree every year, since it goes with every color scheme. A grey brown collar also hides dust and needle drop better than a pale one.
 
 ![Gray-brown woven wicker tree collar on a white background](/images/diy-tree-collar/diy-tree-collar-gray-brown-wicker.jpg)
 
@@ -227,7 +227,7 @@ This is the basket to choose if you redecorate the tree every year, since it goe
 
 ## 16. Honey Wicker Collar
 
-A honey-colored wicker collar is the warmest basket on this list, and it glows under warm white lights. The golden weave suits a traditional tree with red and gold ornaments, and it brings a honeyed warmth to a room with cool white walls.
+A honey colored wicker collar is the warmest basket on this list, and it glows under warm white lights. The golden weave suits a traditional tree with red and gold ornaments, and it brings a honeyed warmth to a room with cool white walls.
 
 Honey wicker darkens slightly with age and sunlight, so store it out of direct sun. A coat of clear matte sealer once a year keeps the color even and the weave from drying out.
 
@@ -235,9 +235,9 @@ Honey wicker darkens slightly with age and sunlight, so store it out of direct s
 
 > TIP:QUICK: Seal honey wicker once a year with clear matte sealer to keep the color even.
 
-## 17. Gray Rattan Weave Close-Up
+## 17. Gray Rattan Weave Close Up
 
-Seen up close, a gray rattan collar is all about the weave: thick horizontal strands, thin verticals, and a soft grey wash over the whole thing. It is the most modern basket option, with a cool, washed-out tone that suits Scandinavian and minimalist rooms.
+Seen up close, a gray rattan collar is all about the weave, thick horizontal strands, thin verticals, and a soft grey wash over the whole thing. It is the most modern basket option, with a cool, washed out tone that suits Scandinavian and minimalist rooms.
 
 Keep this collar away from the fireplace and radiators, since the pale finish shows soot and scorch marks. A quick brush with a dry cloth once a week keeps the weave looking fresh.
 
@@ -245,9 +245,9 @@ Keep this collar away from the fireplace and radiators, since the pale finish sh
 
 > TIP:CHECK: keep away from fireplaces and radiators; pale finish shows soot; brush weekly with a dry cloth
 
-## 18. White Faux-Fur Collar
+## 18. White Faux Fur Collar
 
-A white faux-fur collar turns the base of the tree into a snowdrift. It is soft, fluffy and completely different from every hard collar on this list, and it makes a small tree look bigger and more generous.
+A white faux fur collar turns the base of the tree into a snowdrift. It is soft, fluffy and completely different from every hard collar on this list, and it makes a small tree look bigger and more generous.
 
 Faux fur sheds a little at first, so shake it out outside before you set it up. It is also the warmest collar to handle, which matters when you are crawling under the tree to water it in December.
 
@@ -267,9 +267,9 @@ Knit collars are usually a cover that slips over a frame, so check that the fram
 
 ## 20. Red Plaid Fabric Collar
 
-A red plaid fabric collar is the coziest option here, and it is the easiest to make yourself: a cone of plaid fabric over a cardboard or wire frame. The plaid echoes blankets and scarves, so the whole tree feels like a winter cabin.
+A red plaid fabric collar is the coziest option here, and it is the easiest to make yourself, a cone of plaid fabric over a cardboard or wire frame. The plaid echoes blankets and scarves, so the whole tree feels like a winter cabin.
 
-Choose a heavy cotton or flannel so the cone holds its shape, and line it with a stiff interfacing if the fabric is light. A plaid collar is also the easiest to store — fold it flat and it takes up no space at all.
+Choose a heavy cotton or flannel so the cone holds its shape, and line it with a stiff interfacing if the fabric is light. A plaid collar is also the easiest to store, fold it flat and it takes up no space at all.
 
 ![Red plaid fabric tree collar under a Christmas tree](/images/diy-tree-collar/diy-tree-collar-red-plaid-fabric.jpg)
 
@@ -279,15 +279,15 @@ Choose a heavy cotton or flannel so the cone holds its shape, and line it with a
 
 A pleated cream fabric cone is the most tailored fabric collar on this list, with fine vertical folds that catch the light like a lampshade. It suits an elegant tree with cream and gold ornaments, and it brings a soft, tailored look to the base.
 
-Pleating takes patience, so buy a ready-made cone if you are short on time and add your own trim. A cream fabric shows dust, so keep it away from the fireplace and vacuum it gently with a brush attachment.
+Pleating takes patience, so buy a ready made cone if you are short on time and add your own trim. A cream fabric shows dust, so keep it away from the fireplace and vacuum it gently with a brush attachment.
 
 ![Pleated cream fabric tree collar cone under a Christmas tree](/images/diy-tree-collar/diy-tree-collar-pleated-cream-fabric.jpg)
 
-> TIP:GUIDE: Pleats: patience required, or buy ready-made | Color: cream shows dust | Vacuum: gently with a brush
+> TIP:GUIDE: Pleats: patience required, or buy ready made | Color: cream shows dust | Vacuum: gently with a brush
 
 ## 22. Brown Fabric Cone Collar
 
-A brown fabric cone collar is the understated option: a simple, tailored cone in a warm brown that disappears under the tree and lets the ornaments lead. It suits a traditional room and a tree with ribbons and natural ornaments.
+A brown fabric cone collar is the understated option, a simple, tailored cone in a warm brown that disappears under the tree and lets the ornaments lead. It suits a traditional room and a tree with ribbons and natural ornaments.
 
 Brown fabric hides dust and needle drop better than any pale collar, which makes it a practical choice for a real tree. A cone in a heavy linen or canvas holds its shape all season without sagging.
 
@@ -297,7 +297,7 @@ Brown fabric hides dust and needle drop better than any pale collar, which makes
 
 ## 23. Plain White Round Collar
 
-A plain white round collar is the minimalist option: a smooth, unadorned ring that hides the stand and nothing else. It suits a modern room and a tree with a single color of ornaments, where anything busier would distract.
+A plain white round collar is the minimalist option, a smooth, unadorned ring that hides the stand and nothing else. It suits a modern room and a tree with a single color of ornaments, where anything busier would distract.
 
 White shows every scuff, so handle it with clean hands and store it in a bag. The payoff is a base that looks clean and intentional, like the tree was designed rather than decorated.
 
@@ -307,7 +307,7 @@ White shows every scuff, so handle it with clean hands and store it in a bag. Th
 
 ## 24. Burlap Drawstring Collar
 
-A burlap drawstring collar is the simplest fabric option: a sack of burlap gathered around the stand with a twine tie. It takes five minutes to make, costs almost nothing, and looks wonderfully rustic under a farmhouse tree.
+A burlap drawstring collar is the simplest fabric option, a sack of burlap gathered around the stand with a twine tie. It takes five minutes to make, costs almost nothing, and looks wonderfully rustic under a farmhouse tree.
 
 Use a double layer of burlap so the stand does not show through, and tie the drawstring in a bow at the front. Burlap frays, so finish the top edge with a simple hem or a row of stitching.
 
@@ -329,7 +329,7 @@ Sew the tassels to a cord and tie the cord around the collar, so you can remove 
 
 A fringed burlap collar has a soft, shaggy edge that breaks up the hard line where the collar meets the floor. The fringe catches the tree lights and gives the base a handmade, homespun feel.
 
-Make the fringe by pulling threads from the bottom edge of the burlap — no sewing needed. Keep the fringe short, about two inches, so it does not tangle with the vacuum or trip anyone.
+Make the fringe by pulling threads from the bottom edge of the burlap, no sewing needed. Keep the fringe short, about two inches, so it does not tangle with the vacuum or trip anyone.
 
 ![Fringed burlap tree collar under a Christmas tree with red berries](/images/diy-tree-collar/diy-tree-collar-burlap-fringed.jpg)
 
@@ -337,9 +337,9 @@ Make the fringe by pulling threads from the bottom edge of the burlap — no sew
 
 ## 27. Ruffled Burlap Collar
 
-A ruffled burlap collar is burlap dressed up: layers of gathered fabric that look like a skirt for the tree. It is the most feminine fabric option here, and it suits a tree with soft colors and vintage ornaments.
+A ruffled burlap collar is burlap dressed up, layers of gathered fabric that look like a skirt for the tree. It is the most feminine fabric option here, and it suits a tree with soft colors and vintage ornaments.
 
-Gather the burlap with a running stitch and pin the ruffles to a base cone, spacing them evenly. Three layers is the sweet spot — more than that starts to look heavy, and fewer looks unfinished.
+Gather the burlap with a running stitch and pin the ruffles to a base cone, spacing them evenly. Three layers is the sweet spot, more than that starts to look heavy, and fewer looks unfinished.
 
 ![Ruffled burlap tree collar under a Christmas tree](/images/diy-tree-collar/diy-tree-collar-burlap-ruffled.jpg)
 
@@ -353,11 +353,11 @@ Galvanized collars usually fold flat for storage and clip together in seconds, w
 
 ![Galvanized metal tree collar with snowflake cutouts](/images/diy-tree-collar/diy-tree-collar-galvanized-snowflake.jpg)
 
-> TIP:QUICK: Galvanized collars usually fold flat and clip together in seconds — the easiest option here.
+> TIP:QUICK: Galvanized collars usually fold flat and clip together in seconds, the easiest option here.
 
 ## 29. Burlap Collar on a Dark Floor
 
-A burlap collar on a dark wood floor is a study in contrast: rough pale fabric against smooth dark boards. The collar stands out just enough to frame the tree, and the dark floor keeps the whole scene grounded.
+A burlap collar on a dark wood floor is a study in contrast, rough pale fabric against smooth dark boards. The collar stands out just enough to frame the tree, and the dark floor keeps the whole scene grounded.
 
 Burlap sheds fibers, so vacuum the floor around the collar once a week. A rug underneath the tree catches most of the shedding and protects the floor from tree water at the same time.
 
@@ -367,19 +367,19 @@ Burlap sheds fibers, so vacuum the floor around the collar once a week. A rug un
 
 ## 30. White Mesh Grid Collar with Rope Trim
 
-A white mesh grid collar with a rope trim is the most unusual option here: a light, airy cage of mesh over the stand, edged with thick natural rope. It lets the tree lights shine through the grid, and the rope gives it a coastal, nautical feel.
+A white mesh grid collar with a rope trim is the most unusual option here, a light, airy cage of mesh over the stand, edged with thick natural rope. It lets the tree lights shine through the grid, and the rope gives it a coastal, nautical feel.
 
-This collar suits a coastal or beach-house Christmas, especially with white and natural ornaments. The mesh is delicate, so handle it gently and store it in a box rather than a bag.
+This collar suits a coastal or beach house Christmas, especially with white and natural ornaments. The mesh is delicate, so handle it gently and store it in a box rather than a bag.
 
 ![White mesh grid tree collar with rope trim under a Christmas tree](/images/diy-tree-collar/diy-tree-collar-white-mesh-rope-trim.jpg)
 
-> TIP:GUIDE: Style: coastal or beach-house Christmas | Handle: gently, the mesh is delicate | Store: in a box, not a bag
+> TIP:GUIDE: Style: coastal or beach house Christmas | Handle: gently, the mesh is delicate | Store: in a box, not a bag
 
 ## Takeaway
 
-- A tree collar does not have to be wood to look finished — metal, wicker, rattan, burlap and fabric each bring a different mood to the same tree, and most of them need no building at all.
+- A tree collar does not have to be wood to look finished, metal, wicker, rattan, burlap and fabric each bring a different mood to the same tree, and most of them need no building at all.
 - Pick the material that matches your room, check that it fits your stand, and let the collar do the quiet work of hiding the stand while the tree takes the applause.
-- If you love the warmth of wood after all, our [30 DIY Wood Tree Collar Ideas for a Rustic Christmas](https://www.cozynesthomeideas.com/posts/diy-tree-collar-wood/) shows wooden collars in every style, from pallet boxes to barn-door X-brace designs.
+- If you love the warmth of wood after all, our [30 DIY Wood Tree Collar Ideas for a Rustic Christmas](https://www.cozynesthomeideas.com/posts/diy-tree-collar-wood/) shows wooden collars in every style, from pallet boxes to barn door X brace designs.
 
 ## Frequently Asked Questions
 
@@ -393,7 +393,7 @@ Measure the widest part of your tree stand and add at least two inches on every 
 
 ### Are metal tree collars better than wicker ones?
 
-Neither is better — they suit different rooms. Metal collars are sturdier, easier to clean and fold flat for storage, and they suit farmhouse and modern rooms. Wicker and rattan collars are lighter and warmer looking, and they suit coastal, boho and Scandinavian rooms. Choose by the room, not by the material.
+Neither is better, they suit different rooms. Metal collars are sturdier, easier to clean and fold flat for storage, and they suit farmhouse and modern rooms. Wicker and rattan collars are lighter and warmer looking, and they suit coastal, boho and Scandinavian rooms. Choose by the room, not by the material.
 
 ### Can I make a tree collar myself?
 
@@ -401,7 +401,7 @@ Yes, and the easiest ones take minutes. A burlap sack tied with twine is a colla
 
 ### How do I water a real tree with a collar on?
 
-Choose a collar with an open bottom and set the stand on a waterproof tray inside it. Leave a gap at the back for the watering can, or use a long-spout can to reach the reservoir over the rim. Check the water level every day — a real tree drinks a surprising amount in a warm room.
+Choose a collar with an open bottom and set the stand on a waterproof tray inside it. Leave a gap at the back for the watering can, or use a long spout can to reach the reservoir over the rim. Check the water level every day, a real tree drinks a surprising amount in a warm room.
 
 ### Do tree collars work with flocked trees?
 
@@ -409,8 +409,8 @@ Yes, and they look wonderful together. A white or pale collar blends into the fl
 
 ### How do I store a tree collar after Christmas?
 
-Metal collars usually fold flat — wipe them dry first so they never rust. Wicker and rattan collars stack or nest, and they need a dry place so they do not mildew. Fabric and burlap collars fold flat in a bag. Keep every collar out of direct sun and away from damp garages.
+Metal collars usually fold flat, wipe them dry first so they never rust. Wicker and rattan collars stack or nest, and they need a dry place so they do not mildew. Fabric and burlap collars fold flat in a bag. Keep every collar out of direct sun and away from damp garages.
 
 ### Can I use a tree collar with a tree skirt too?
 
-You can, but you rarely need to. A collar replaces a skirt, and using both usually looks crowded. The one exception is a fur or faux-fur rug under a metal or wicker collar, which softens the base and catches fallen needles. If you use both, keep the skirt flat and simple so the collar stays the feature.
+You can, but you rarely need to. A collar replaces a skirt, and using both usually looks crowded. The one exception is a fur or faux fur rug under a metal or wicker collar, which softens the base and catches fallen needles. If you use both, keep the skirt flat and simple so the collar stays the feature.

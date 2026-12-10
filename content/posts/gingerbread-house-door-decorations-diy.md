@@ -70,13 +70,13 @@ images:
 
 # 30 DIY Gingerbread House Door Decoration Ideas for a Sweet Welcome
 
-Gingerbread house door decorations diy projects are the sweetest kind of Christmas craft: a brown door, some white icing trim, a peppermint wreath you made yourself, and suddenly the whole entrance smells of Christmas — even if it is only felt and paint. These 30 gingerbread house door decorations diy ideas are all handmade, from a felt gingerbread house door hanger you can sew in an evening to a full cardboard cottage facade built over a weekend.
+Gingerbread house door decorations diy projects are the sweetest kind of Christmas craft, a brown door, some white icing trim, a peppermint wreath you made yourself, and suddenly the whole entrance smells of Christmas, even if it is only felt and paint. These 30 gingerbread house door decorations diy ideas are all handmade, from a felt gingerbread house door hanger you can sew in an evening to a full cardboard cottage facade built over a weekend.
 
-Every project below lists what you need and how it goes together, and most of them cost less than a shop-bought wreath. Start with one easy win — the painted sign or the paper garland — and work up to the big facade once you trust your hands. If you would rather shop the finished look first, our [30 Gingerbread House Door Decoration Ideas for a Sweet Welcome](/posts/gingerbread-house-door-decorations/) shows the same gingerbread door styles ready-made, so you can compare and pick your lane.
+Every project below lists what you need and how it goes together, and most of them cost less than a shop bought wreath. Start with one easy win, the painted sign or the paper garland, and work up to the big facade once you trust your hands. If you would rather shop the finished look first, our [30 Gingerbread House Door Decoration Ideas for a Sweet Welcome](/posts/gingerbread-house-door-decorations/) shows the same gingerbread door styles ready made, so you can compare and pick your lane.
 
 ## 1. DIY Peppermint Candy Wreath
 
-Glue red-and-white peppermint candies or painted wooden discs onto a foam wreath ring, working in overlapping rows until no foam shows. You need a foam ring, peppermints or wooden discs, paint and hot glue.
+Glue red and white peppermint candies or painted wooden discs onto a foam wreath ring, working in overlapping rows until no foam shows. You need a foam ring, peppermints or wooden discs, paint and hot glue.
 
 Work in small sections and overlap each row by half, so the wreath looks full and no foam peeks through between the candies.
 
@@ -84,7 +84,7 @@ Work in small sections and overlap each row by half, so the wreath looks full an
 
 > TIP:QUICK: Overlap each row of peppermints by half so no foam shows through.
 
-## 2. Hand-Painted Gingerbread House Door Sign
+## 2. Hand Painted Gingerbread House Door Sign
 
 Paint a wooden plaque brown, add white icing drips along the top edge with a brush, dot on gumdrop colours and letter Welcome in cream paint. You need a wooden plaque, acrylic paint, brushes and a sealer.
 
@@ -98,7 +98,7 @@ Sketch the house and lettering in pencil first, paint the brown base, then add t
 
 Twist greenery garland around the door frame, wire on candy canes, lollipops and peppermint discs, and finish with big striped bows at the corners. You need greenery garland, candy props, floral wire and ribbon.
 
-Wire the candy onto the garland while it lies flat on a table, then hang the whole frame — it is far easier than wiring pieces at arm's length on the door.
+Wire the candy onto the garland while it lies flat on a table, then hang the whole frame, it is far easier than wiring pieces at arm's length on the door.
 
 ![Front door framed with a candy cane and peppermint garland](/images/gingerbread-house-door-decorations-diy/gingerbread-house-door-decorations-diy-candy-cane-garland.jpg)
 
@@ -108,7 +108,7 @@ Wire the candy onto the garland while it lies flat on a table, then hang the who
 
 Take a green wreath and wire on mini gingerbread men, snowflake cookies, cinnamon sticks and gingham bows. You need a green wreath, gingerbread ornaments, cinnamon sticks and ribbon.
 
-Space the gingerbread men evenly around the ring first, pin them in place, then glue — moving a glued figure leaves a mark on the wreath.
+Space the gingerbread men evenly around the ring first, pin them in place, then glue, moving a glued figure leaves a mark on the wreath.
 
 ![Green Christmas wreath decorated with gingerbread men and gingham bows](/images/gingerbread-house-door-decorations-diy/gingerbread-house-door-decorations-diy-gingerbread-man-wreath.jpg)
 
@@ -128,7 +128,7 @@ Hang the garland across the top first and work down the sides, wiring each peppe
 
 Cut a full gingerbread house front from large cardboard boxes, paint it brown, add white icing trim with a caulk gun or puffy paint, and tape the panels around the door. You need cardboard, brown paint, white puffy paint and strong tape.
 
-Build the facade in three flat panels — left, right and top — so one person can carry it outside and tape it up without help.
+Build the facade in three flat panels, left, right and top, so one person can carry it outside and tape it up without help.
 
 ![Handmade cardboard gingerbread house door decoration](/images/gingerbread-house-door-decorations-diy/gingerbread-house-door-decorations-diy-cardboard-facade.jpg)
 
@@ -136,13 +136,13 @@ Build the facade in three flat panels — left, right and top — so one person 
 
 ## 7. DIY Felt Gingerbread House Door Hanger
 
-Sew a little gingerbread house from brown felt, with a red-and-green scalloped roof, white icing trim, felt pretzels and candy canes, and set it by the door or hang it from a ribbon loop. You need brown, white, red and green felt, embroidery floss, a needle and ribbon.
+Sew a little gingerbread house from brown felt, with a red and green scalloped roof, white icing trim, felt pretzels and candy canes, and set it by the door or hang it from a ribbon loop. You need brown, white, red and green felt, embroidery floss, a needle and ribbon.
 
 Sew the icing trim on before you glue the gumdrops down, so the stitching sits flat and the candy details layer neatly on top.
 
 ![Handmade felt gingerbread house with a red and green roof and felt trees](/images/gingerbread-house-door-decorations-diy/gingerbread-house-door-decorations-diy-felt-gingerbread-house.jpg)
 
-> TIP:QUICK: Stitch the icing trim on first, then glue the gumdrops — layering in that order keeps the hanger flat.
+> TIP:QUICK: Stitch the icing trim on first, then glue the gumdrops, layering in that order keeps the hanger flat.
 
 ## 8. DIY Felt Gumdrop Garland
 
@@ -172,13 +172,13 @@ Build the swag on a table first, wiring the greenery as the base and the candy o
 
 ![Candy swag with peppermints and ribbons hanging on a grey front door](/images/gingerbread-house-door-decorations-diy/gingerbread-house-door-decorations-diy-greenery-candy-swag.jpg)
 
-> TIP:QUICK: Build the swag flat on a table first — lift it to the door only when it is finished.
+> TIP:QUICK: Build the swag flat on a table first, lift it to the door only when it is finished.
 
 ## 11. DIY Candy Cane Door Bow
 
 Make an oversized bow from red ribbon, fluff the loops, and tie it over the door with a candy cane tucked through it, then frame the door with a candy garland. You need wired ribbon, floral wire, a candy cane prop and greenery garland.
 
-Use wired ribbon only — soft ribbon collapses outdoors, while wired ribbon holds its loops through wind and rain.
+Use wired ribbon only, soft ribbon collapses outdoors, while wired ribbon holds its loops through wind and rain.
 
 ![Front door with a giant red bow and candy cane garland](/images/gingerbread-house-door-decorations-diy/gingerbread-house-door-decorations-diy-candy-cane-bow.jpg)
 
@@ -186,7 +186,7 @@ Use wired ribbon only — soft ribbon collapses outdoors, while wired ribbon hol
 
 ## 12. DIY Gingerbread Village Window Clings
 
-Cut gingerbread houses, candy canes and snowflakes from coloured vinyl or static-cling sheets, and stick them on the glass door panels. You need cling sheets, a craft knife, a cutting mat and a template.
+Cut gingerbread houses, candy canes and snowflakes from coloured vinyl or static cling sheets, and stick them on the glass door panels. You need cling sheets, a craft knife, a cutting mat and a template.
 
 Cut the houses from a printed template taped under the cling sheet, and test one cling on the glass before cutting the whole village.
 
@@ -196,19 +196,19 @@ Cut the houses from a printed template taped under the cling sheet, and test one
 
 ## 13. DIY Wooden Gingerbread Cottage Stack
 
-Cut three gingerbread house shapes from thin plywood, layer them in a stack with candy-cane and lollipop details, and stand the stack on a base by the door. You need thin plywood, a jigsaw or scroll saw, wood glue and a base.
+Cut three gingerbread house shapes from thin plywood, layer them in a stack with candy cane and lollipop details, and stand the stack on a base by the door. You need thin plywood, a jigsaw or scroll saw, wood glue and a base.
 
-Sand the cut edges smooth before you glue the stack, and leave the wood natural or paint it — the bare wood looks beautiful against greenery.
+Sand the cut edges smooth before you glue the stack, and leave the wood natural or paint it, the bare wood looks beautiful against greenery.
 
 ![Stack of handmade wooden gingerbread houses on greenery](/images/gingerbread-house-door-decorations-diy/gingerbread-house-door-decorations-diy-painted-gingerbread-cottage.jpg)
 
 > TIP:QUICK: Paint the big shapes first and the icing details last, once the background is dry.
 
-## 14. DIY Pom-Pom Gumdrop Garland
+## 14. DIY Pom Pom Gumdrop Garland
 
 Make chunky felt balls in candy colours, add peppermint discs, and string them on twine for a soft, playful garland. You need felt balls in red, green and white, peppermint discs and twine.
 
-Alternate the colours in a repeating pattern — red, green, white, peppermint — so the garland looks even from a distance.
+Alternate the colours in a repeating pattern, red, green, white, peppermint, so the garland looks even from a distance.
 
 ![Felt ball garland with peppermint discs on a wooden table](/images/gingerbread-house-door-decorations-diy/gingerbread-house-door-decorations-diy-pom-pom-gumdrop-garland.jpg)
 
@@ -216,9 +216,9 @@ Alternate the colours in a repeating pattern — red, green, white, peppermint �
 
 ## 15. DIY Gingerbread Man Door Greeter
 
-Cut a life-size gingerbread man from plywood, paint him brown with white icing details and a red bow tie, and hang him on the door with a candy frame around him. You need plywood, a jigsaw, brown and white paint and a hanging wire.
+Cut a life size gingerbread man from plywood, paint him brown with white icing details and a red bow tie, and hang him on the door with a candy frame around him. You need plywood, a jigsaw, brown and white paint and a hanging wire.
 
-Trace the figure from a printed template in two halves — head and body — because a life-size template rarely fits on one sheet of paper.
+Trace the figure from a printed template in two halves, head and body, because a life size template rarely fits on one sheet of paper.
 
 ![Large gingerbread man decoration covering a front door](/images/gingerbread-house-door-decorations-diy/gingerbread-house-door-decorations-diy-gingerbread-man-greeter.jpg)
 
@@ -228,7 +228,7 @@ Trace the figure from a printed template in two halves — head and body — bec
 
 Bake gingerbread men and star cookies, decorate them with white icing and coloured sprinkles, and wire them onto a green wreath ring with ribbons. You need gingerbread dough, icing, a wreath ring and ribbon.
 
-Wire the cookies on while the wreath lies flat, spacing them evenly, and hang it indoors or under a covered porch — real cookies are for looks, not for eating after a week outside.
+Wire the cookies on while the wreath lies flat, spacing them evenly, and hang it indoors or under a covered porch, real cookies are for looks, not for eating after a week outside.
 
 ![Christmas wreath decorated with gingerbread cookies and ribbons](/images/gingerbread-house-door-decorations-diy/gingerbread-house-door-decorations-diy-gingerbread-cookie-wreath.jpg)
 
@@ -236,9 +236,9 @@ Wire the cookies on while the wreath lies flat, spacing them evenly, and hang it
 
 ## 17. DIY Candy Lollipop Door Swag
 
-Make a door swag starring giant lollipops: wire red-and-white lollipops, candy canes and striped bows onto a pine base and hang it on the door. You need pine branches, lollipop props, candy canes, floral wire and ribbon.
+Make a door swag starring giant lollipops, wire red and white lollipops, candy canes and striped bows onto a pine base and hang it on the door. You need pine branches, lollipop props, candy canes, floral wire and ribbon.
 
-Put the biggest lollipop at the top so it reads from the street, and wire everything twice — a swag is heavy and a single wire will slip.
+Put the biggest lollipop at the top so it reads from the street, and wire everything twice, a swag is heavy and a single wire will slip.
 
 ![Candy swag with lollipops and ribbons on a glass front door](/images/gingerbread-house-door-decorations-diy/gingerbread-house-door-decorations-diy-candy-lollipop-decor.jpg)
 
@@ -256,7 +256,7 @@ Dab the paint on with a stencil brush instead of brushing it, so the paint does 
 
 ## 19. DIY Embroidered Christmas Wreath Hoop
 
-Stretch linen in a wooden embroidery hoop and stitch a Christmas wreath — holly leaves, red berries, pinecones and a gold bow — in the centre, with Merry Christmas lettering. You need a hoop, linen, embroidery floss and a needle.
+Stretch linen in a wooden embroidery hoop and stitch a Christmas wreath, holly leaves, red berries, pinecones and a gold bow, in the centre, with Merry Christmas lettering. You need a hoop, linen, embroidery floss and a needle.
 
 Transfer the wreath design with a disappearing ink pen first, so the stitching follows the lines and the wreath stays centred in the hoop.
 
@@ -266,7 +266,7 @@ Transfer the wreath design with a disappearing ink pen first, so the stitching f
 
 ## 20. DIY Gingerbread Advent Calendar Door
 
-Make a gingerbread house advent calendar with 24 little doors — wooden, cardboard or felt — and hang it on or beside the door for December. You need a house-shaped board, 24 small doors, numbers and paint.
+Make a gingerbread house advent calendar with 24 little doors, wooden, cardboard or felt, and hang it on or beside the door for December. You need a house shaped board, 24 small doors, numbers and paint.
 
 Number the doors in order so the calendar reads top to bottom, left to right, and leave the tops hinged so each door opens.
 
@@ -276,7 +276,7 @@ Number the doors in order so the calendar reads top to bottom, left to right, an
 
 ## 21. DIY Twine and Felt Gingerbread Garland
 
-Cut gingerbread men from brown and tan felt, stitch white icing outlines on each one, and string them on red-and-white twine with candy canes between them. You need felt, floss, twine and candy canes.
+Cut gingerbread men from brown and tan felt, stitch white icing outlines on each one, and string them on red and white twine with candy canes between them. You need felt, floss, twine and candy canes.
 
 Stitch the icing on all the houses before you string them, so you can work flat at a table instead of fumbling with a hanging garland.
 
@@ -286,7 +286,7 @@ Stitch the icing on all the houses before you string them, so you can work flat 
 
 ## 22. DIY Round Gingerbread Holiday Sign
 
-Paint a round wooden sign blue, add a gingerbread house with candy-cane pillars, peppermint swirls and two Christmas trees, and letter Welcome across the bottom. You need a round wooden sign, acrylic paint and brushes.
+Paint a round wooden sign blue, add a gingerbread house with candy cane pillars, peppermint swirls and two Christmas trees, and letter Welcome across the bottom. You need a round wooden sign, acrylic paint and brushes.
 
 Paint the house first and the lettering last, and seal the sign so the blue paint stays bright outdoors.
 
@@ -298,7 +298,7 @@ Paint the house first and the lettering last, and seal the sign so the blue pain
 
 Cut gingerbread men from brown card or bake real gingerbread men, decorate with white icing, and clip them to twine with wooden pegs to hang across the mantel or door. You need brown card or gingerbread dough, white icing, twine and pegs.
 
-Space the figures evenly along the twine and hang the garland where it will not be knocked — real gingerbread men are fragile, so card versions last longer on a busy door.
+Space the figures evenly along the twine and hang the garland where it will not be knocked, real gingerbread men are fragile, so card versions last longer on a busy door.
 
 ![Gingerbread men paper garland hanging on a mantel](/images/gingerbread-house-door-decorations-diy/gingerbread-house-door-decorations-diy-gingerbread-man-garland.jpg)
 
@@ -322,7 +322,7 @@ Paint the lettering with a small flat brush in two thin coats, because one thick
 
 ![Gingerbread Baking Co sign hanging in a bakery window](/images/gingerbread-house-door-decorations-diy/gingerbread-house-door-decorations-diy-gingerbread-bakery-sign.jpg)
 
-> TIP:QUICK: Two thin coats of white lettering paint, never one thick coat — it always looks patchy.
+> TIP:QUICK: Two thin coats of white lettering paint, never one thick coat, it always looks patchy.
 
 ## 26. DIY Salt Dough Gingerbread Ornaments for the Door
 
@@ -336,13 +336,13 @@ Poke the hanging hole with a straw before baking, because drilling a hole in bak
 
 ## 27. DIY Ribbon and Candy Door Hanger
 
-Layer loops of red, white and green ribbon into a big wreath, tuck in a felt gingerbread girl, cinnamon-roll swirls and peppermint discs, and hang it on the door. You need ribbon in three colours, floral wire, a wreath base and a felt figure.
+Layer loops of red, white and green ribbon into a big wreath, tuck in a felt gingerbread girl, cinnamon roll swirls and peppermint discs, and hang it on the door. You need ribbon in three colours, floral wire, a wreath base and a felt figure.
 
 Cut all the ribbon loops to the same length first, then layer them longest at the back and shortest at the front for a tidy cascade.
 
 ![Red wreath with a gingerbread man and layered ribbons on a door](/images/gingerbread-house-door-decorations-diy/gingerbread-house-door-decorations-diy-ribbon-candy-hanger.jpg)
 
-> TIP:GUIDE: Budget: under $15 for ribbon and trims | Time: forty-five minutes to layer | Skill: beginner
+> TIP:GUIDE: Budget: under $15 for ribbon and trims | Time: forty five minutes to layer | Skill: beginner
 
 ## 28. DIY Mini Gingerbread House Lanterns
 
@@ -352,7 +352,7 @@ Cut the windows before you glue the house together, because cutting them afterwa
 
 ![Glowing paper gingerbread house lantern on a dark countertop](/images/gingerbread-house-door-decorations-diy/gingerbread-house-door-decorations-diy-mini-gingerbread-lanterns.jpg)
 
-> TIP:QUICK: Cut the windows out before you glue the house together — afterwards the walls crush.
+> TIP:QUICK: Cut the windows out before you glue the house together, afterwards the walls crush.
 
 ## 29. DIY Burlap Gingerbread Man Door Hanger
 
@@ -376,16 +376,16 @@ Wrap the yarn tightly with no gaps, anchoring each colour change with a dab of h
 
 ## Takeaway
 
-- The best first project is the one you can finish tonight: the painted sign, the paper banner or the felt door hanger.
-- Once it is on the door, the bigger builds — the cardboard facade, the life-size greeter — stop feeling daunting and start feeling like next weekend's plan.
+- The best first project is the one you can finish tonight, the painted sign, the paper banner or the felt door hanger.
+- Once it is on the door, the bigger builds, the cardboard facade, the life size greeter, stop feeling daunting and start feeling like next weekend's plan.
 - Keep your palette to brown, white, red and green, save your templates, and next Christmas you will only need an evening to hang the whole collection again.
-- And if you want to see how these handmade pieces look beside the shop-bought versions, our [30 Gingerbread House Door Decoration Ideas for a Sweet Welcome](/posts/gingerbread-house-door-decorations/) puts the finished looks side by side.
+- And if you want to see how these handmade pieces look beside the shop bought versions, our [30 Gingerbread House Door Decoration Ideas for a Sweet Welcome](/posts/gingerbread-house-door-decorations/) puts the finished looks side by side.
 
 ## Frequently Asked Questions
 
 ### What is the easiest DIY gingerbread door decoration to make?
 
-The felt gingerbread house door hanger is the easiest: cut a house from brown felt, stitch white icing trim along the roof, glue on felt gumdrops and hang it from a ribbon. It needs no power tools, costs under ten dollars, and most people finish it in one evening.
+The felt gingerbread house door hanger is the easiest, cut a house from brown felt, stitch white icing trim along the roof, glue on felt gumdrops and hang it from a ribbon. It needs no power tools, costs under ten dollars, and most people finish it in one evening.
 
 ### How do I make a gingerbread house door decoration from cardboard?
 
@@ -405,12 +405,12 @@ Yes, use a foam wreath ring and pin the felt figures on with dressmaking pins, o
 
 ### How long does a DIY gingerbread door decoration take to make?
 
-Small projects like the felt hanger, the paper banner or the stencilled doormat take one to two hours. A wreath takes an evening, and the full cardboard facade or the life-size greeter takes a weekend, mostly in drying time between paint coats.
+Small projects like the felt hanger, the paper banner or the stencilled doormat take one to two hours. A wreath takes an evening, and the full cardboard facade or the life size greeter takes a weekend, mostly in drying time between paint coats.
 
 ### How do I hang DIY gingerbread decorations without damaging my door?
 
-Use over-door hooks for wreaths, removable adhesive hooks for garlands, and painter's tape or removable mounting strips for foam panels. Never screw into the door itself, and test the whole arrangement by opening and closing the door a few times.
+Use over door hooks for wreaths, removable adhesive hooks for garlands, and painter's tape or removable mounting strips for foam panels. Never screw into the door itself, and test the whole arrangement by opening and closing the door a few times.
 
 ### Can kids help make gingerbread house door decorations?
 
-Absolutely — the pom-pom garland, the salt dough ornaments and the paper banner are all safe for children with adult supervision. Let kids paint, cut felt shapes and string beads, and leave the craft knife, jigsaw and hot glue gun to the adults.
+Absolutely, the pom pom garland, the salt dough ornaments and the paper banner are all safe for children with adult supervision. Let kids paint, cut felt shapes and string beads, and leave the craft knife, jigsaw and hot glue gun to the adults.
