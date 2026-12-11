@@ -7,16 +7,16 @@ category: "Outdoor Decor"
 date: "2026-12-03"
 pin_url: "https://www.pinterest.com/pin/1151091986066721444/"
 images:
-  - file: "grinch-door-decorations-grinch-face-green-front-door.jpg"
-    alt: "Green front door with a Grinch face wearing a Santa hat, a sleigh of gifts and snow on the porch"
+  - file: "grinch-door-decorations-grinch-face-wreath-grey-door.jpg"
+    alt: "Grinch face wearing a Santa hat in the centre of a pine wreath with berries on a grey door"
   - file: "grinch-door-decorations-grinch-santa-suit-classroom-door.jpg"
     alt: "Classroom door decorated as the Grinch in a Santa suit with a green face and fluffy white trim"
   - file: "grinch-door-decorations-grinch-arm-leg-peeking-door.jpg"
     alt: "White interior door with a fuzzy green Grinch arm holding an ornament and a Grinch leg peeking out"
   - file: "grinch-door-decorations-merry-grinchmas-round-door-hanger.jpg"
     alt: "Round Merry Grinchmas door hanger with the Grinch in a Santa suit and Max on a blue door"
-  - file: "grinch-door-decorations-grinch-face-wreath-grey-door.jpg"
-    alt: "Grinch face wearing a Santa hat in the centre of a pine wreath with berries on a grey door"
+  - file: "grinch-door-decorations-grinch-face-green-front-door.jpg"
+    alt: "Green front door with a Grinch face wearing a Santa hat, a sleigh of gifts and snow on the porch"
   - file: "grinch-door-decorations-grinch-stealing-lights-red-door.jpg"
     alt: "Red door with a Grinch face decoration and a string of Christmas lights being pulled down"
   - file: "grinch-door-decorations-grinch-stealing-christmas-tree-classroom.jpg"
@@ -75,15 +75,15 @@ Grinch door decorations turn the most ordinary door in the house into the funnie
 
 This list gathers 30 Grinch door decoration ideas, from full door Grinch faces and Whoville classroom doors to wreaths with a green hand stealing an ornament and garage door banners big enough to see from the road. Most of them are cheap paper, felt or printable cutouts, and every one of them works with the same three colours, Grinch green, Santa red and snowy white.
 
-## 1. Classic Grinch Face on a Green Front Door
+## 1. Grinch Face Wreath on a Grey Door
 
-A big Grinch face with a Santa hat on a green front door is the simplest Grinch door decoration there is, and still the one neighbours photograph most. The green face blends into a green door, so the yellow eyes, the sly grin and the red hat do all the work, and a little sleigh of gifts and a dusting of fake snow at the base finish the scene.
+Put the Grinch's face right in the middle of a pine wreath and the traditional Christmas wreath becomes a joke, red Santa hat with white fur trim, yellow eyes, pinecones and red berries around him, snowflake decals on the glass behind. It works on any dark door because the green face and red hat pop against the grey.
 
-Cut the face from green felt or painted cardboard, and make the hat from red felt with a white faux fur trim and pom pom. Hang it with a wreath hook over the top of the door so there are no holes, and keep the face high enough that the door handle stays clear.
+Build it on a plain pine wreath, then mount a flat Grinch face cutout in the centre with wire so it sits proud of the greenery. Add the berries and pinecones around the edges, not over the face, so the grin stays the first thing anyone sees.
 
-![Green front door with a Grinch face wearing a Santa hat, a sleigh of gifts and snow on the porch](/images/grinch-door-decorations/grinch-door-decorations-grinch-face-green-front-door.jpg)
+![Grinch face wearing a Santa hat in the centre of a pine wreath with berries on a grey door](/images/grinch-door-decorations/grinch-door-decorations-grinch-face-wreath-grey-door.jpg)
 
-> TIP:QUICK: Hang the face from a wreath hook over the door top, no holes, and the handle stays clear.
+> TIP:CHECK: flat face cutout wired to the wreath centre; berries and pinecones at the edges, never over the face; snowflake decals on the glass behind
 
 ## 2. Grinch in a Santa Suit Classroom Door
 
@@ -115,15 +115,15 @@ Buy one ready painted or paint a plain wooden round yourself, the Grinch's grump
 
 > TIP:QUICK: Seal a wooden hanger with outdoor varnish, rain will lift unsealed paint in a week.
 
-## 5. Grinch Face Wreath on a Grey Door
+## 5. Classic Grinch Face on a Green Front Door
 
-Put the Grinch's face right in the middle of a pine wreath and the traditional Christmas wreath becomes a joke, red Santa hat with white fur trim, yellow eyes, pinecones and red berries around him, snowflake decals on the glass behind. It works on any dark door because the green face and red hat pop against the grey.
+A big Grinch face with a Santa hat on a green front door is the simplest Grinch door decoration there is, and still the one neighbours photograph most. The green face blends into a green door, so the yellow eyes, the sly grin and the red hat do all the work, and a little sleigh of gifts and a dusting of fake snow at the base finish the scene.
 
-Build it on a plain pine wreath, then mount a flat Grinch face cutout in the centre with wire so it sits proud of the greenery. Add the berries and pinecones around the edges, not over the face, so the grin stays the first thing anyone sees.
+Cut the face from green felt or painted cardboard, and make the hat from red felt with a white faux fur trim and pom pom. Hang it with a wreath hook over the top of the door so there are no holes, and keep the face high enough that the door handle stays clear.
 
-![Grinch face wearing a Santa hat in the centre of a pine wreath with berries on a grey door](/images/grinch-door-decorations/grinch-door-decorations-grinch-face-wreath-grey-door.jpg)
+![Green front door with a Grinch face wearing a Santa hat, a sleigh of gifts and snow on the porch](/images/grinch-door-decorations/grinch-door-decorations-grinch-face-green-front-door.jpg)
 
-> TIP:CHECK: flat face cutout wired to the wreath centre; berries and pinecones at the edges, never over the face; snowflake decals on the glass behind
+> TIP:QUICK: Hang the face from a wreath hook over the door top, no holes, and the handle stays clear.
 
 ## 6. Grinch Stealing the Lights on a Red Door
 

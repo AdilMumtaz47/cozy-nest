@@ -7,14 +7,14 @@ category: "Outdoor Decor"
 date: "2026-12-07"
 pin_url: "https://www.pinterest.com/pin/1151091986066874723/"
 images:
-  - file: "gingerbread-man-door-decoration-ideas-giant-door-hanger.jpg"
-    alt: "Large gingerbread man door hanger with a red gingham bow on a dark front door"
+  - file: "gingerbread-man-door-decoration-ideas-giant-pair-flanking-door.jpg"
+    alt: "Two giant gingerbread man figures flanking a red front door with candy garland"
   - file: "gingerbread-man-door-decoration-ideas-gingerbread-man-wreath.jpg"
     alt: "Christmas wreath with a plush gingerbread man, ribbons and snowflakes on a black door"
   - file: "gingerbread-man-door-decoration-ideas-life-size-porch-cutout.jpg"
     alt: "Life-size gingerbread man cutout standing on a porch beside a front door with a wreath"
-  - file: "gingerbread-man-door-decoration-ideas-giant-pair-flanking-door.jpg"
-    alt: "Two giant gingerbread man figures flanking a red front door with candy garland"
+  - file: "gingerbread-man-door-decoration-ideas-giant-door-hanger.jpg"
+    alt: "Large gingerbread man door hanger with a red gingham bow on a dark front door"
   - file: "gingerbread-man-door-decoration-ideas-welcome-sign.jpg"
     alt: "Wooden gingerbread welcome sign with a red bow on a brown front door"
   - file: "gingerbread-man-door-decoration-ideas-gingerbread-man-doormat.jpg"
@@ -75,15 +75,15 @@ Nothing says Christmas quite like a smiling gingerbread man on the front door. H
 
 Every idea here keeps the gingerbread man front and centre, so the door reads as one happy character rather than a jumble of candy. Pick one hero man, a hanger, a wreath or a porch cutout, add one small matching touch, and the entrance is done. And if you want the whole gingerbread cottage instead of just the man, our [30 Gingerbread House Door Decoration Ideas for a Sweet Welcome](/posts/gingerbread-house-door-decorations/) covers full facades, peppermint wreaths and candy cane columns.
 
-## 1. A Giant Gingerbread Man Door Hanger
+## 1. A Pair of Giant Gingerbread Men Flanking the Door
 
-A big painted gingerbread man hanging on the door is the simplest idea on this list and one of the best. The smiling face, the gingham bow and the peppermint swirl buttons read instantly from the pavement, and a wooden or foam cutout lasts for years.
+Two giant gingerbread men, one on each side of the door, turn the entrance into a guard of honour. The symmetry does the work, two matching figures, same height, same smile, framing the doorway like bookends.
 
-Hang it from an over door hook so it sits dead centre at eye level, and pick a version with the icing details painted on, the wavy trim on the arms and legs is what makes it read as gingerbread rather than a plain brown cutout.
+Keep the pair identical and at the same height, and give them the same spacing from the door on both sides. A lopsided pair looks like a mistake. A matched pair looks deliberate.
 
-![Large gingerbread man door hanger with a red gingham bow on a dark front door](/images/gingerbread-man-door-decoration-ideas/gingerbread-man-door-decoration-ideas-giant-door-hanger.jpg)
+![Two giant gingerbread man figures flanking a red front door with candy garland](/images/gingerbread-man-door-decoration-ideas/gingerbread-man-door-decoration-ideas-giant-pair-flanking-door.jpg)
 
-> TIP:QUICK: Hang the man dead centre at eye level, a hanger that sits too high reads as a sign, not a greeter.
+> TIP:QUICK: Match the pair exactly, same height, same spacing from the door, or the symmetry falls apart.
 
 ## 2. A Gingerbread Man Wreath
 
@@ -105,15 +105,15 @@ Set him on the handle side of the door so visitors meet him as they reach for th
 
 > TIP:GUIDE: Budget: from $30 for a freestanding cutout | Time: five minutes to stand up | Skill: beginner
 
-## 4. A Pair of Giant Gingerbread Men Flanking the Door
+## 4. A Giant Gingerbread Man Door Hanger
 
-Two giant gingerbread men, one on each side of the door, turn the entrance into a guard of honour. The symmetry does the work, two matching figures, same height, same smile, framing the doorway like bookends.
+A big painted gingerbread man hanging on the door is the simplest idea on this list and one of the best. The smiling face, the gingham bow and the peppermint swirl buttons read instantly from the pavement, and a wooden or foam cutout lasts for years.
 
-Keep the pair identical and at the same height, and give them the same spacing from the door on both sides. A lopsided pair looks like a mistake. A matched pair looks deliberate.
+Hang it from an over door hook so it sits dead centre at eye level, and pick a version with the icing details painted on, the wavy trim on the arms and legs is what makes it read as gingerbread rather than a plain brown cutout.
 
-![Two giant gingerbread man figures flanking a red front door with candy garland](/images/gingerbread-man-door-decoration-ideas/gingerbread-man-door-decoration-ideas-giant-pair-flanking-door.jpg)
+![Large gingerbread man door hanger with a red gingham bow on a dark front door](/images/gingerbread-man-door-decoration-ideas/gingerbread-man-door-decoration-ideas-giant-door-hanger.jpg)
 
-> TIP:QUICK: Match the pair exactly, same height, same spacing from the door, or the symmetry falls apart.
+> TIP:QUICK: Hang the man dead centre at eye level, a hanger that sits too high reads as a sign, not a greeter.
 
 ## 5. A Gingerbread Welcome Sign
 
