@@ -5,6 +5,7 @@ description: "30 sage green bedroom decor ideas , painted walls, layered bedding
 keyword: "sage green bedroom decor ideas"
 category: "Bedroom Decor"
 date: "2026-12-05"
+pin_url: "https://www.pinterest.com/pin/1151091986067089655/"
 images:
   - file: "sage-green-bedroom-decor-ideas-sage-accent-wall.jpg"
     alt: "Sage green bedroom with a painted accent wall behind the bed, white bedding and framed botanical art"

@@ -606,3 +606,115 @@ Discovery candidates (from autocomplete extensions): modern farmhouse small bath
 Passers: 0. All six REJECT on listicle count (green kitchen also saturated).
 Discovery candidates (from autocomplete extensions): small basement living room decor ideas; basement living room wall decor ideas; sage green kitchen decor ideas; green kitchen decor ideas for small kitchens; green kitchen decor ideas with white cabinets; walk in closet ideas for small spaces; walk in closet ideas minimalist.
 Note: the screen #14 spares are now exhausted (fall porch, outdoor kitchen, she shed, man cave remain unscreened, plus the borderline re-checks: guest bedroom, breakfast nook, craft room, maximalist living room, spring bedroom, small dining room, mantel garland ideas).
+
+## Screen #18 — Dec 10, 2026 (device browser, signed in as cozynestbysayed)
+20 phrases screened, 10 winter plus 10 Valentines Day, to build the post-Christmas seasonal bridge and control the January dip. Method as before.
+
+| # | Phrase | Autocomplete exact | Listicles (top 12) | Verdict |
+|---|--------|-------------------|-------------------|---------|
+| 1 | winter living room decor ideas | Yes (later re-check showed closest "cozy winter living room decor ideas") | 11 | REJECT |
+| 2 | winter bedroom decor ideas | No | 11 | REJECT |
+| 3 | winter mantel decor ideas | No | 12 | REJECT |
+| 4 | winter table decor ideas | No | 9 | REJECT |
+| 5 | cozy winter decor ideas | No | 11 | REJECT |
+| 6 | winter porch decor ideas | No | 12 | REJECT |
+| 7 | winter kitchen decor ideas | No | 12 | REJECT |
+| 8 | winter wreath ideas for front door | No | 8 | REJECT |
+| 9 | winter bathroom decor ideas | No | 11 | REJECT |
+| 10 | winter entryway decor ideas | No | 11 | REJECT |
+| 11 | valentines day living room decor ideas | No | 9 | REJECT |
+| 12 | valentines day bedroom decor ideas | No | 8 | REJECT |
+| 13 | valentines day table decor ideas | No | 11 | REJECT |
+| 14 | valentines day door decor ideas | No | 11 | REJECT |
+| 15 | valentines day wreath ideas | No | 11 | REJECT |
+| 16 | valentines kitchen decor ideas | No | 9 | REJECT |
+| 17 | valentines day fireplace decor ideas | No | 11 | REJECT |
+| 18 | romantic valentines decor ideas | No | 11 | REJECT |
+| 19 | valentines day party decor ideas | No | 11 | REJECT |
+| 20 | valentines porch decor ideas | No | 10 | REJECT |
+
+Passers: 0. All twenty REJECT on listicle count. Every broad winter and Valentines head phrase is saturated with 8 to 12 listicles. Notes: phrases 12 to 16 and 19 showed the apostrophe variant "valentine's day" in autocomplete, not the verbatim phrase. Phrases 10, 11 and 17 had an empty autocomplete dropdown. The dip plan therefore moves to narrower long-tail angles in screen 19, small space, budget, farmhouse, fireplace, lantern and for two variants.
+
+## Screen #19 — Dec 10, 2026 (device browser, signed in as cozynestbysayed)
+20 narrower long-tail winter and Valentines Day phrases, the dip-plan follow-up to screen 18. Method as before. Tab closed unexpectedly at about 10:39 PM PKT while typing phrase 17, recovered in a new tab in the same browser window, Cozy Nest sign-in survived, phrases 17 to 20 and the phrase 1 autocomplete re-check completed there. No sign-in requested or attempted.
+
+| # | Phrase | Autocomplete exact | Listicles (top 12) | Verdict |
+|---|--------|-------------------|-------------------|---------|
+| 1 | winter living room decor ideas with fireplace | No (exact phrase appeared while typing the partial, settled list empty) | 11 | REJECT |
+| 2 | winter bedroom decor ideas cozy small | No | 9 | REJECT |
+| 3 | winter decor ideas for small apartment | Yes (sole settled suggestion) | 12 | REJECT |
+| 4 | winter mantel decor ideas with greenery | No | 12 | REJECT |
+| 5 | winter table decor ideas rustic farmhouse | No | 10 | REJECT |
+| 6 | winter porch decor ideas with lanterns | No | 11 | REJECT |
+| 7 | cozy winter decor ideas on a budget | No | 9 | REJECT |
+| 8 | winter entryway decor ideas small | No | 10 | REJECT |
+| 9 | winter kitchen decor ideas cozy | No | 10 | REJECT |
+| 10 | winter bathroom decor ideas spa | No | 12 | REJECT |
+| 11 | valentines day decor ideas for small apartment | No | 11 | REJECT |
+| 12 | valentines day table decor ideas for two | No | 11 | REJECT |
+| 13 | valentines day bedroom decor ideas romantic simple | No (close variant only) | 8 | REJECT |
+| 14 | valentines day mantel decor ideas farmhouse | No | 9 | REJECT |
+| 15 | valentines day decor ideas diy budget | No | 12 | REJECT |
+| 16 | valentines day door decor ideas wreath | No | 12 | REJECT |
+| 17 | valentines day living room decor ideas simple | No (close suggestion without "ideas" only) | 11 | REJECT |
+| 18 | valentines day party decor ideas at home | No | 11 | REJECT |
+| 19 | valentines kitchen decor ideas heart | No | 10 | REJECT |
+| 20 | valentines porch decor ideas simple | No | 10 | REJECT |
+
+Passers: 0. All twenty REJECT on listicle count. Even the narrower long-tail angles are saturated, 8 to 12 listicles, lowest was phrase 13 at 8. Two screens in a row, 40 winter and Valentines phrases, zero passers. The winter and Valentines listicle space on Pinterest is closed for now. Next move is screen 20 with the remaining unscreened evergreen topics (fall porch, outdoor kitchen, she shed, man cave, plus borderline re-checks: guest bedroom, breakfast nook, craft room, maximalist living room, spring bedroom, small dining room, mantel garland ideas) and early spring angles, since spring articles go live late January and February anyway.
+
+## Screen #20 — Dec 10, 2026 (device browser, signed in as cozynestbysayed)
+20 phrases: the remaining unscreened evergreen topics (fall porch, outdoor kitchen, she shed, man cave), the borderline re-checks (guest bedroom, breakfast nook, craft room, maximalist living room, spring bedroom, small dining room, mantel garland ideas), and early spring and Easter angles. Method as before. Phrase 11 re-checked once for a 7 count, confirmed 7 of 12. No sign-in requested or attempted.
+
+| # | Phrase | Autocomplete exact | Listicles (top 12) | Verdict |
+|---|--------|-------------------|-------------------|---------|
+| 1 | fall porch decor ideas | No | 10 | REJECT |
+| 2 | outdoor kitchen decor ideas | No | 10 | REJECT |
+| 3 | she shed decor ideas | No | 12 | REJECT |
+| 4 | man cave decor ideas | No | 9 | REJECT |
+| 5 | guest bedroom decor ideas | No | 11 | REJECT |
+| 6 | breakfast nook decor ideas | No | 12 | REJECT |
+| 7 | craft room decor ideas | No | 9 | REJECT |
+| 8 | maximalist living room decor ideas | No | 11 | REJECT |
+| 9 | spring bedroom decor ideas | No | 12 | REJECT |
+| 10 | small dining room decor ideas | No | 10 | REJECT |
+| 11 | mantel garland ideas | No | 7 (re-checked, same) | REJECT |
+| 12 | spring living room decor ideas | No | 10 | REJECT |
+| 13 | spring mantel decor ideas | No | 11 | REJECT |
+| 14 | spring table decor ideas | No | 9 | REJECT |
+| 15 | spring wreath ideas for front door | No | 12 | REJECT |
+| 16 | spring porch decor ideas | No | 12 | REJECT |
+| 17 | spring kitchen decor ideas | No | 8 | REJECT |
+| 18 | spring entryway decor ideas | No | 11 | REJECT |
+| 19 | easter table decor ideas | No | 10 | REJECT |
+| 20 | easter mantel decor ideas | No | 11 | REJECT |
+
+Passers: 0. All twenty REJECT on listicle count. Closest was phrase 11 at 7, still REJECT. Three screens in a row (18, 19, 20), 60 phrases, zero STRONG and zero WINNABLE. The listicle space is saturated at every level tested, broad, narrow, evergreen, spring and Easter. Next screen should change the angle, not just the phrase: how-to guides (different competition than listicles), micro-specific angles (one room plus one object plus one style), and gingerbread variants, since gingerbread is where the site's actual traffic sits.
+
+## Screen #21 — Dec 10, 2026 (device browser, signed in as cozynestbysayed)
+20 phrases with a changed angle after screens 18, 19 and 20 found zero passers: 8 how-to guide phrases, 6 micro-specific angles (one room plus one object plus one style), and 6 gingerbread variants. Method as before, plus dominant result format recorded per phrase. Counts of 6 or 7 re-checked once by reloading. No sign-in requested or attempted.
+
+| # | Phrase | Autocomplete exact | Listicles (top 12) | Dominant format | Verdict |
+|---|--------|-------------------|-------------------|----------------|---------|
+| 1 | how to decorate a mantel for winter | No | 12 | listicle | REJECT |
+| 2 | how to style a small living room on a budget | No | 9 | listicle | REJECT |
+| 3 | how to decorate a bedroom for spring | No | 11 | listicle | REJECT |
+| 4 | how to hang a gallery wall without nails | No | 7 (re-checked, confirmed) | listicle | REJECT |
+| 5 | how to style open shelves in a kitchen | No | 9 | listicle | REJECT |
+| 6 | how to decorate a small apartment living room | No | 8 | listicle | REJECT |
+| 7 | how to make a living room cozy for winter | No | 8 | listicle | REJECT |
+| 8 | how to decorate a fireplace mantel for christmas | No | 11 | listicle | REJECT |
+| 9 | small bathroom wall decor ideas with plants | No | 8 | listicle | REJECT |
+| 10 | boho bedroom wall decor ideas for small rooms | No | 11 | listicle | REJECT |
+| 11 | farmhouse kitchen wall decor ideas with wood | No | 7 (re-checked, confirmed) | listicle | REJECT |
+| 12 | modern living room shelf decor ideas with books | No | 10 | listicle | REJECT |
+| 13 | rustic bedroom nightstand decor ideas | No | 7 (re-checked, confirmed) | listicle | REJECT |
+| 14 | scandinavian hallway decor ideas with mirror | No | 9 | listicle | REJECT |
+| 15 | gingerbread kitchen decor ideas | No | 7 (re-checked, confirmed) | listicle | REJECT |
+| 16 | gingerbread bathroom decor ideas | No | 9 | listicle | REJECT |
+| 17 | gingerbread mantel decor ideas | No | 4 | listicle plurality, rest single-image inspiration | WINNABLE |
+| 18 | gingerbread table decor ideas | No | 8 | listicle | REJECT |
+| 19 | gingerbread window decor ideas | No | 5 | listicle plurality, rest single-image inspiration | WINNABLE |
+| 20 | gingerbread bedroom decor ideas | No | 7 (re-checked, confirmed) | listicle | REJECT |
+
+Passers: 0 STRONG, 2 WINNABLE, 18 REJECT. How-to phrases and micro angles all rejected, mostly at 8 to 12 listicles, and even how-to searches return listicles on Pinterest. The only passers are both gingerbread variants, mantel at 4 and window at 5, same cluster, so at most one article. First passers in four screens (18 to 21, 80 phrases). Per the drought plan, the best available gets written: gingerbread mantel decor ideas, the lower count, Christmas season running now, gingerbread is where the site's actual traffic sits. Window goes to reserve as the same-cluster spare.
