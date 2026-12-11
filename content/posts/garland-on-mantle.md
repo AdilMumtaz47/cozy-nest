@@ -383,6 +383,10 @@ A burlap bow wreath is easy to make, a grapevine wreath, some greenery and a big
 
 ## Frequently Asked Questions
 
+### How do I decorate a mantel with garland?
+
+Start with the garland itself, draped in a soft swag across the mantel with the ends trailing down both sides. Secure it with removable hooks or garland ties, then layer in fairy lights, pinecones and a few ornaments so the greenery looks full. Keep the tallest pieces near the ends and the middle low, and step back to check both sides balance before you add stockings.
+
 ### How do I hang garland on a mantel without damaging it?
 
 Use removable adhesive hooks or garland ties made for mantels, and never nail into the wood or stone. Stick the hooks to the underside or back edge where they stay hidden, and test one hook first, some finishes do not hold adhesive well. Remove hooks slowly in January, warming the adhesive with a hair dryer if it resists.

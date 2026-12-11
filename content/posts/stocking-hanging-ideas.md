@@ -387,7 +387,7 @@ This is the idea for a window that faces the street, the neighbors get the displ
 
 Use a wooden ladder, a freestanding stocking stand, a peg rail on the wall, or the stair banister. All four hold a full row of stockings without a mantel, need no drilling, and can be moved or folded away in January. A ladder or stand is the easiest starting point.
 
-### How do I hang stockings on a staircase?
+### How do I hang stockings on a stair railing?
 
 Run a garland along the banister first, then hang one stocking per spindle from ribbon loops tied to the garland. Use S hooks on a wooden rail or adhesive hooks on a painted one, and hang the stockings on the side facing the room.
 
