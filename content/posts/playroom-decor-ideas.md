@@ -5,6 +5,7 @@ description: "30 playroom decor ideas for a fun, tidy kids' space , reading nook
 keyword: "playroom decor ideas"
 category: "Home Decor"
 date: "2026-12-05"
+pin_url: "https://www.pinterest.com/pin/1151091986067162583/"
 images:
   - file: "playroom-decor-ideas-reading-nook-teepee.jpg"
     alt: "Children's playroom reading nook with a white teepee tent, fairy lights, cushions and a fluffy rug"
