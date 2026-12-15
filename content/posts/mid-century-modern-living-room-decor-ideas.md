@@ -4,6 +4,7 @@ slug: "mid-century-modern-living-room-decor-ideas"
 description: "30 mid century modern living room decor ideas , tapered legs, walnut wood, sunburst clocks, sputnik lights and warm retro colour that make a living room feel timeless."
 keyword: "mid century modern living room decor ideas"
 category: "Living Room Decor"
+pin_url: "https://www.pinterest.com/pin/1151091986067317873/"
 date: "2026-12-05"
 images:
   - file: "mid-century-modern-living-room-decor-ideas-low-profile-tapered-leg-sofa.jpg"
