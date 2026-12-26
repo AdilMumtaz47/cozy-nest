@@ -16,11 +16,12 @@ SITE_URL = "https://www.cozynesthomeideas.com"
 SITE_DESC = "Home decor inspiration, room ideas, seasonal looks and cozy corners, one list at a time."
 # Seasonal featured article for the homepage hero (build_home): the best
 # article for the current season sits at the top of the site when it opens,
-# not just the newest one. Rotate with the season — Christmas now through
-# Dec 25, 2026; rotate ~Dec 26 to "winter-home" for winter, then to
+# not just the newest one. Rotate with the season — New Year from
+# Dec 26, 2026 with "new-year-living-room-decor-ideas", then mid-January
+# 2027 to "winter-home", then late January 2027 to
 # "valentine-mantel-decor" for Valentine's Day. build_home falls back to
 # articles[0] if no article matches, so a typo here never breaks the homepage.
-FEATURED_SLUG = "cozy-christmas"
+FEATURED_SLUG = "new-year-living-room-decor-ideas"
 LOGO_URL = "/images/logo.jpg"
 # Pinterest domain verification (website claim, Nov 25, 2026) — must stay in <head> on every page.
 PINTEREST_VERIFY = '<meta name="p:domain_verify" content="b3a9c8b49732f06d4d7bd127982c0c0c">'
