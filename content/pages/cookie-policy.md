@@ -1,5 +1,5 @@
 ---
-title: "Cookie Policy — Cozy Nest"
+title: "Cookie Policy, Cozy Nest"
 slug: "cookie-policy"
 description: "Cozy Nest itself sets no cookies. Links to Pinterest may involve cookies set by Pinterest under its own policy."
 ---

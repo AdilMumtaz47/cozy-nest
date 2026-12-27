@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Static-site builder for the Pinterest home-decor blog (Cozy Nest)."""
+import hashlib
 import html
 import json
 import os
@@ -23,6 +24,9 @@ SITE_DESC = "Home decor inspiration, room ideas, seasonal looks and cozy corners
 # articles[0] if no article matches, so a typo here never breaks the homepage.
 FEATURED_SLUG = "new-year-living-room-decor-ideas"
 LOGO_URL = "/images/logo.jpg"
+PINTEREST_URL = "https://www.pinterest.com/cozynestbysayed/"
+ORG_ID = SITE_URL + "/#organization"
+WEBSITE_ID = SITE_URL + "/#website"
 # Pinterest domain verification (website claim, Nov 25, 2026) — must stay in <head> on every page.
 PINTEREST_VERIFY = '<meta name="p:domain_verify" content="b3a9c8b49732f06d4d7bd127982c0c0c">'
 # Newsletter signup (Formspree "Cozy Nest Newsletter", free plan, Nov 27,
@@ -44,6 +48,102 @@ def categories_of(articles):
 
 def esc(s):
     return html.escape(s or "", quote=True)
+
+
+def asset_version(name):
+    """Short content hash for cache busting a changed stylesheet or script,
+    so returning visitors never keep an old cached copy."""
+    try:
+        with open(os.path.join(ROOT, name), "rb") as f:
+            return hashlib.md5(f.read()).hexdigest()[:8]
+    except OSError:
+        return "1"
+
+
+def plain_text(md):
+    """Markdown to plain text for schema, so the structured data matches
+    the words a reader sees instead of carrying markup marks."""
+    t = re.sub(r"\[(.+?)\]\(.+?\)", r"\1", md or "")
+    t = t.replace("**", "").replace("*", "")
+    return " ".join(t.split())
+
+
+def json_ld(obj):
+    return ('<script type="application/ld+json">'
+            + json.dumps(obj, ensure_ascii=False).replace("</", "<\\/")
+            + "</script>")
+
+
+def site_schema():
+    """Organization and WebSite entities on every page, so search engines
+    and AI answer tools can tie every list to the same publisher. The
+    search action points at the real site search, which reads the q
+    value and opens with those results."""
+    return json_ld({
+        "@context": "https://schema.org",
+        "@graph": [
+            {
+                "@type": "Organization",
+                "@id": ORG_ID,
+                "name": SITE_NAME,
+                "url": SITE_URL + "/",
+                "description": SITE_DESC,
+                "logo": {"@type": "ImageObject", "url": SITE_URL + LOGO_URL},
+                "sameAs": [PINTEREST_URL],
+            },
+            {
+                "@type": "WebSite",
+                "@id": WEBSITE_ID,
+                "name": SITE_NAME,
+                "url": SITE_URL + "/",
+                "description": SITE_DESC,
+                "inLanguage": "en",
+                "publisher": {"@id": ORG_ID},
+                "potentialAction": {
+                    "@type": "SearchAction",
+                    "target": {
+                        "@type": "EntryPoint",
+                        "urlTemplate": SITE_URL + "/?q={search_term_string}",
+                    },
+                    "query-input": "required name=search_term_string",
+                },
+            },
+        ],
+    })
+
+
+def breadcrumb_schema(items):
+    """items is a list of (name, absolute url) matching the visible crumb."""
+    return json_ld({
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+            {"@type": "ListItem", "position": i + 1, "name": name, "item": url}
+            for i, (name, url) in enumerate(items)
+        ],
+    })
+
+
+_IMG_SIZE_CACHE = {}
+
+
+def image_size(slug, filename):
+    """Real pixel size of an article photo, read once and cached, so the
+    page can reserve the right space before the photo loads."""
+    key = (slug, filename)
+    if key not in _IMG_SIZE_CACHE:
+        try:
+            from PIL import Image
+            with Image.open(os.path.join(ROOT, "images", slug, filename)) as im:
+                _IMG_SIZE_CACHE[key] = im.size
+        except Exception:
+            _IMG_SIZE_CACHE[key] = None
+    return _IMG_SIZE_CACHE[key]
+
+
+def size_attrs(slug, filename):
+    size = image_size(slug, filename)
+    return f' width="{size[0]}" height="{size[1]}"' if size else ""
 
 
 def fmt_date(iso):
@@ -253,7 +353,8 @@ def md_to_html(body, meta):
                     out.append(
                         f'<figure><a class="pin-badge" href="{fig_pin}" target="_blank" rel="noopener">P</a>'
                         f'<img src="/images/{esc(meta["slug"])}/{esc(im["file"])}" '
-                        f'alt="{esc(im["alt"])}" loading="lazy">'
+                        f'alt="{esc(im["alt"])}"{size_attrs(meta["slug"], im["file"])} '
+                        f'loading="lazy" decoding="async">'
                         f"<figcaption>{esc(im['alt'])}</figcaption></figure>"
                     )
                     if item_idx == 3:
@@ -295,7 +396,8 @@ def md_to_html(body, meta):
     return "".join(out), faqs, toc
 
 
-def page_shell(title, meta_desc, body_html, extra_head="", nav_cats=None, og_image=None):
+def page_shell(title, meta_desc, body_html, extra_head="", nav_cats=None, og_image=None,
+               canonical_path="/", og_type="website", published=None, section=None):
     nav_links = '<a href="/">Home</a>'
     for name, slug in (nav_cats or []):
         nav_links += f'<a href="/categories/{slug}/">{esc(name)}</a>'
@@ -303,6 +405,13 @@ def page_shell(title, meta_desc, body_html, extra_head="", nav_cats=None, og_ima
     if og_image:
         og_img = (f'<meta property="og:image" content="{esc(og_image)}">\n'
                   f'<meta name="twitter:image" content="{esc(og_image)}">\n')
+    canonical = SITE_URL + canonical_path
+    article_meta = ""
+    if og_type == "article" and published:
+        article_meta = (f'<meta property="article:published_time" content="{esc(published)}">\n'
+                        f'<meta property="article:modified_time" content="{esc(published)}">\n')
+        if section:
+            article_meta += f'<meta property="article:section" content="{esc(section)}">\n'
     cat_links = "".join(
         f'<a href="/categories/{slug}/">{esc(name)}</a>' for name, slug in (nav_cats or [])
     )
@@ -315,23 +424,31 @@ def page_shell(title, meta_desc, body_html, extra_head="", nav_cats=None, og_ima
 {PINTEREST_VERIFY}
 <title>{esc(title)}</title>
 <meta name="description" content="{esc(meta_desc)}">
+<link rel="canonical" href="{esc(canonical)}">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
 <meta property="og:title" content="{esc(title)}">
 <meta property="og:description" content="{esc(meta_desc)}">
-<meta property="og:type" content="website">
-<meta name="twitter:card" content="summary_large_image">
-{og_img}<link rel="stylesheet" href="/styles.css">
+<meta property="og:type" content="{esc(og_type)}">
+<meta property="og:url" content="{esc(canonical)}">
+<meta property="og:site_name" content="{esc(SITE_NAME)}">
+{article_meta}<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{esc(title)}">
+<meta name="twitter:description" content="{esc(meta_desc)}">
+{og_img}<link rel="stylesheet" href="/styles.css?v={asset_version("styles.css")}">
 <link rel="icon" href="/favicon.ico">
+{site_schema()}
 {extra_head}</head>
 <body>
+<a class="skip-link" href="#main">Skip to content</a>
 <header class="site-header"><div class="header-top">
 <a class="brand-logo" href="/" aria-label="Cozy Nest home"><img src="{LOGO_URL}" alt="Cozy Nest logo" width="64" height="64"></a>
 <a class="brand" href="/"><span><span class="brand-name">{esc(SITE_NAME)}</span>
 <span class="brand-tag">HOME DECOR IDEAS</span></span></a>
 <a class="nav-follow header-follow" href="https://www.pinterest.com/cozynestbysayed/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#fff"/><text x="12" y="16.5" text-anchor="middle" font-size="13" font-weight="bold" fill="#e60023" font-family="Georgia, serif">P</text></svg><span class="follow-text">Follow on Pinterest</span><span class="follow-short">Follow</span></a>
-</div><nav class="main-nav"><div class="nav-inner"><div class="nav-links">{nav_links}</div>
+</div><nav class="main-nav" aria-label="Main"><div class="nav-inner"><div class="nav-links">{nav_links}</div>
 <button class="nav-search" type="button" id="search-open" aria-label="Search" aria-haspopup="dialog" title="Search"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><line x1="16.5" y1="16.5" x2="21" y2="21"/></svg></button>
 </div></nav></header>
-<main>
+<main id="main">
 {body_html}
 </main>
 <footer class="site-footer"><div class="footer-inner">
@@ -358,7 +475,7 @@ def page_shell(title, meta_desc, body_html, extra_head="", nav_cats=None, og_ima
 <div class="search-results" id="search-results"></div>
 </div>
 </div>
-<script src="/search.js" defer></script>
+<script src="/search.js?v={asset_version("search.js")}" defer></script>
 </body>
 </html>
 """
@@ -379,7 +496,8 @@ def load_articles():
             continue
         body_html, faqs, toc = md_to_html(body, meta)
         articles.append({"meta": meta, "body_html": body_html, "faqs": faqs,
-                         "toc": toc, "file": fn, "read_mins": read_minutes(body)})
+                         "toc": toc, "file": fn, "read_mins": read_minutes(body),
+                         "word_count": len(re.findall(r"[A-Za-z0-9']+", body))})
     articles.sort(key=lambda a: a["meta"].get("date", ""), reverse=True)
     return articles
 
@@ -501,11 +619,26 @@ def build_pages(pages, nav_cats):
         m = p["meta"]
         slug = m["slug"]
         body_html = contact_body_html(p["body"]) if slug == "contact" else md_simple_to_html(p["body"])
+        page_url = f"{SITE_URL}/{slug}/"
+        heading = m["title"].split(",")[0].strip()
+        extra = breadcrumb_schema([("Home", SITE_URL + "/"), (heading, page_url)])
+        extra += json_ld({
+            "@context": "https://schema.org",
+            "@type": "WebPage",
+            "@id": page_url + "#webpage",
+            "url": page_url,
+            "name": m["title"],
+            "description": m.get("description", ""),
+            "inLanguage": "en",
+            "isPartOf": {"@id": WEBSITE_ID},
+            "about": {"@id": ORG_ID},
+        })
         body = (
             f'<div class="article-layout"><div class="article-col">'
-            f'<p class="crumb"><a href="/">Home</a> / {esc(m["title"])}</p>'
+            f'<nav class="crumb" aria-label="Breadcrumb"><a href="/">Home</a> / '
+            f'<span aria-current="page">{esc(heading)}</span></nav>'
             f'<article class="article-card">'
-            f"<h1>{esc(m['title'])}</h1>"
+            f"<h1>{esc(heading)}</h1>"
             f"{body_html}"
             f"</article></div></div>"
             f'<p><a class="back-link" href="/">&larr; Back to all ideas</a></p>'
@@ -514,7 +647,9 @@ def build_pages(pages, nav_cats):
         os.makedirs(out_dir, exist_ok=True)
         with open(os.path.join(out_dir, "index.html"), "w", encoding="utf-8") as f:
             f.write(page_shell(m["title"], m.get("description", ""), body,
-                               nav_cats=nav_cats, og_image=None))
+                               extra_head=extra, nav_cats=nav_cats,
+                               og_image=SITE_URL + LOGO_URL,
+                               canonical_path=f"/{slug}/"))
         slugs.append(slug)
         print(f"built /{slug}/ (static page)")
     return slugs
@@ -524,34 +659,54 @@ def build_article(a, all_articles):
     m = a["meta"]
     slug = m["slug"]
     n = len(m.get("images", []))
-    # FAQ JSON-LD, 1:1 with the visible answers
+    page_url = f"{SITE_URL}/posts/{slug}/"
+    # FAQ schema mirrors the visible questions and answers word for word,
+    # with markdown marks removed so the text reads as it shows on page.
     faq_json = ""
     if a["faqs"]:
-        items = ",\n".join(
-            '{"@type": "Question", "name": %s, "acceptedAnswer": {"@type": "Answer", "text": %s}}'
-            % (json_str(q), json_str(ans)) for q, ans in a["faqs"]
-        )
-        faq_json = (
-            '<script type="application/ld+json">{"@context": "https://schema.org", '
-            f'"@type": "FAQPage", "mainEntity": [{items}]}}</script>'
-        )
-    article_json = (
-        '<script type="application/ld+json">{"@context": "https://schema.org", '
-        f'"@type": "Article", "headline": {json_str(m["title"])}, '
-        f'"datePublished": {json_str(m.get("date", ""))}, '
-        f'"author": {{"@type": "Organization", "name": {json_str(SITE_NAME)}}}}}</script>'
-    )
-    # BreadcrumbList schema, 1:1 with the visible crumb (Home / Category / Title).
-    crumb_json = (
-        '<script type="application/ld+json">{"@context": "https://schema.org", '
-        '"@type": "BreadcrumbList", "itemListElement": ['
-        '{"@type": "ListItem", "position": 1, "name": "Home", "item": %s}, '
-        '{"@type": "ListItem", "position": 2, "name": %s, "item": %s}, '
-        '{"@type": "ListItem", "position": 3, "name": %s, "item": %s}]}</script>'
-        % (json_str(SITE_URL + "/"), json_str(m.get("category", "")),
-           json_str(f"{SITE_URL}/categories/{cat_slug(m.get('category', ''))}/"),
-           json_str(m["title"]), json_str(f"{SITE_URL}/posts/{slug}/"))
-    )
+        faq_json = json_ld({
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "@id": page_url + "#faq",
+            "mainEntity": [
+                {"@type": "Question", "name": plain_text(q),
+                 "acceptedAnswer": {"@type": "Answer", "text": plain_text(ans)}}
+                for q, ans in a["faqs"]
+            ],
+        })
+    article_obj = {
+        "@context": "https://schema.org",
+        "@type": "Article",
+        "@id": page_url + "#article",
+        "headline": m["title"],
+        "description": m.get("description", ""),
+        "url": page_url,
+        "mainEntityOfPage": {"@type": "WebPage", "@id": page_url},
+        "datePublished": m.get("date", ""),
+        "dateModified": m.get("date", ""),
+        "author": {"@id": ORG_ID},
+        "publisher": {"@id": ORG_ID},
+        "articleSection": m.get("category", ""),
+        "inLanguage": "en",
+        "isAccessibleForFree": True,
+        "wordCount": a.get("word_count", 0),
+    }
+    if m.get("images"):
+        first = m["images"][0]
+        size = image_size(slug, first["file"])
+        image_obj = {"@type": "ImageObject",
+                     "url": f"{SITE_URL}/images/{slug}/{first['file']}",
+                     "caption": first["alt"]}
+        if size:
+            image_obj["width"] = size[0]
+            image_obj["height"] = size[1]
+        article_obj["image"] = image_obj
+    article_json = json_ld(article_obj)
+    crumb_json = breadcrumb_schema([
+        ("Home", SITE_URL + "/"),
+        (m.get("category", ""), f"{SITE_URL}/categories/{cat_slug(m.get('category', ''))}/"),
+        (m["title"], page_url),
+    ])
     # Similar Posts: same-category articles first, then the newest others —
     # the old code just took the 3 newest, whatever their topic.
     same_cat = [x for x in all_articles
@@ -562,8 +717,11 @@ def build_article(a, all_articles):
     rel_html = ""
     if related:
         cards = "".join(card_html(r) for r in related)
+        rel_heading = (f"More {m.get('category', '')} ideas to save"
+                       if all(r["meta"].get("category") == m.get("category") for r in related)
+                       else "More home decor ideas to save")
         rel_html = (
-            f"<section class='related'><h2>Similar Posts</h2>"
+            f"<section class='related'><h2>{esc(rel_heading)}</h2>"
             f"<div class='grid'>{cards}</div></section>"
         )
     faq_html = ""
@@ -601,7 +759,9 @@ def build_article(a, all_articles):
         f"<section class='author-box'><img src='{LOGO_URL}' alt='Cozy Nest logo' width='64' height='64'>"
         f"<div><h3>About Cozy Nest</h3><p>Cozy Nest shares warm, practical home decor "
         f"ideas, room by room, season by season, so your home feels like home. "
-        f"Every list is made to be saved and actually used.</p></div></section>"
+        f"Every list is made to be saved and actually used. Read more "
+        f"<a href='/about/'>about Cozy Nest</a> and see how every list is made "
+        f"in our <a href='/editorial-policy/'>editorial policy</a>.</p></div></section>"
     )
     # Table of contents: all 30 ideas + FAQ, linked to the H2 anchors.
     toc_entries = list(a.get("toc", []))
@@ -625,7 +785,7 @@ def build_article(a, all_articles):
         more_html = (
             f"<aside class='more-like'><p>More like this</p>"
             f"<a href='/posts/{esc(rm['slug'])}/'>"
-            f"<img src='/images/{esc(rm['slug'])}/{esc(rthumb)}' alt='{esc(rm['title'])}' loading='lazy'>"
+            f"<img src='/images/{esc(rm['slug'])}/{esc(rthumb)}' alt='{esc(rm['images'][0]['alt'])}' width='72' height='96' loading='lazy' decoding='async'>"
             f"<span>{esc(rm['title'])}</span></a></aside>"
         )
         body_html = body_html.replace("<!--MORELIKE-->", more_html, 1)
@@ -637,7 +797,8 @@ def build_article(a, all_articles):
         fim = m["images"][0]
         hero_html = (
             f'<div class="article-hero"><a class="pin-badge" href="{pin_url}" target="_blank" rel="noopener">P</a>'
-            f'<img src="/images/{esc(slug)}/{esc(fim["file"])}" alt="{esc(fim["alt"])}"></div>'
+            f'<img src="/images/{esc(slug)}/{esc(fim["file"])}" alt="{esc(fim["alt"])}" '
+            f'width="1600" height="900" fetchpriority="high" decoding="async"></div>'
         )
     # Sidebar: latest posts (3 stacked items, thumb above title).
     latest = [x for x in all_articles if x["meta"]["slug"] != slug][:3]
@@ -646,12 +807,12 @@ def build_article(a, all_articles):
         rm = r["meta"]
         sthumb = thumb_for(rm["slug"], rm["images"][0]["file"]) if rm.get("images") else ""
         simg = (f"<img src='/images/{esc(rm['slug'])}/{esc(sthumb)}' "
-                f"alt='{esc(rm['title'])}' loading='lazy'>") if sthumb else ""
+                f"alt='{esc(rm['images'][0]['alt'])}' width='400' height='300' loading='lazy' decoding='async'>") if sthumb else ""
         side_items += (
             f"<a class='side-item' href='/posts/{esc(rm['slug'])}/'>{simg}"
             f"<span class='side-title'>{esc(rm['title'])}</span></a>"
         )
-    sidebar_html = f"<aside class='sidebar'><h2>Latest Post</h2>{side_items}{SIDEBAR_NEWSLETTER_HTML}</aside>"
+    sidebar_html = f"<aside class='sidebar'><h2>Latest home decor ideas</h2>{side_items}{SIDEBAR_NEWSLETTER_HTML}</aside>"
     # Prev/next by publish order (articles are date-sorted, newest first):
     # "Previous" is the older article, "Next" the newer one — the same
     # navigation the friend's site and Nesting Oak both carry.
@@ -673,14 +834,17 @@ def build_article(a, all_articles):
         prev_next_html = f"<nav class='post-nav'>{prev_html}{next_html}</nav>"
     body = (
         f'<div class="article-layout"><div class="article-col">'
-        f'<p class="crumb"><a href="/">Home</a> / '
+        f'<nav class="crumb" aria-label="Breadcrumb"><a href="/">Home</a> / '
         f'<a href="/categories/{cat_slug(m.get("category", ""))}/">{esc(m.get("category", ""))}</a> / '
-        f'<span class="crumb-current">{esc(m["title"])}</span></p>'
+        f'<span class="crumb-current" aria-current="page">{esc(m["title"])}</span></nav>'
         f"{hero_html}"
         f'<article class="article-card">'
-        f'<p class="cat-label">{esc(m.get("category", ""))}</p>'
+        f'<p class="cat-label"><a href="/categories/{cat_slug(m.get("category", ""))}/">{esc(m.get("category", ""))}</a></p>'
         f"<h1>{esc(m['title'])}</h1>"
-        f'<p class="meta-line">By Cozy Nest &middot; {fmt_date(m.get("date", ""))} &middot; {a.get("read_mins", 1)} min read</p>'
+        f'<p class="meta-line">By <a href="/about/">Cozy Nest</a> &middot; '
+        f'<time datetime="{esc(m.get("date", ""))}">{fmt_date(m.get("date", ""))}</time> &middot; '
+        f'{a.get("read_mins", 1)} min read &middot; '
+        f'<a href="/categories/{cat_slug(m.get("category", ""))}/">More {esc(m.get("category", ""))} ideas</a></p>'
         f"{pin_html}{body_html}{faq_html}{author_html}"
         f"</article></div>{sidebar_html}</div>"
         f"{prev_next_html}{rel_html}"
@@ -690,7 +854,10 @@ def build_article(a, all_articles):
     os.makedirs(out_dir, exist_ok=True)
     with open(os.path.join(out_dir, "index.html"), "w", encoding="utf-8") as f:
         f.write(page_shell(m["title"], m.get("description", ""), body,
-                           faq_json + article_json + crumb_json, nav_cats=nav_cats, og_image=og_image))
+                           faq_json + article_json + crumb_json, nav_cats=nav_cats,
+                           og_image=og_image, canonical_path=f"/posts/{slug}/",
+                           og_type="article", published=m.get("date", ""),
+                           section=m.get("category", "")))
     return slug
 
 
@@ -743,7 +910,7 @@ def card_html(a):
         srcset_attr = f" {srcset}" if srcset else ""
         img = (f'<img src="/images/{esc(m["slug"])}/{esc(thumb)}"'
                f'{srcset_attr} '
-               f'alt="{esc(im["alt"])}" loading="lazy">')
+               f'alt="{esc(im["alt"])}" width="360" height="480" loading="lazy" decoding="async">')
     return (
         f'<article class="card"><a href="/posts/{esc(m["slug"])}/">{img}'
         f"<h2>{esc(m['title'])}</h2><p>{esc(m.get('description', ''))}</p>"
@@ -778,7 +945,8 @@ def build_home(articles):
             # Eager load: this is the first thing on the page, so it must
             # appear immediately instead of leaving empty space while loading.
             fimg = (f'<img src="/images/{esc(fm["slug"])}/{esc(fim["file"])}" '
-                    f'alt="{esc(fim["alt"])}" fetchpriority="high">')
+                    f'alt="{esc(fim["alt"])}" width="1600" height="900" '
+                    f'fetchpriority="high" decoding="async">')
             feat_pin = pin_create_url(
                 f"{SITE_URL}/posts/{fm['slug']}/",
                 f"{SITE_URL}/images/{fm['slug']}/{fim['file']}",
@@ -819,10 +987,24 @@ def build_home(articles):
     else:
         hero = ""
         grid = "<section class='grid'><p>First articles coming soon. The first list is being written now.</p></section>"
-    body = f"{hero}{grid}"
+    intro = (
+        "<section class='home-intro'>"
+        "<h1>Cozy home decor ideas for every room and season</h1>"
+        "<p>Cozy Nest shares warm and practical home decor ideas, room by room "
+        "and season by season. Each list brings 30 ideas with real photos, "
+        "practical tips and answers to common questions, so you can see a look "
+        "clearly and copy the parts that suit your home.</p></section>"
+    )
+    body = f"{intro}{hero}{grid}"
+    og_image = SITE_URL + LOGO_URL
+    if articles:
+        featured = next((a for a in articles if a["meta"].get("slug") == FEATURED_SLUG), articles[0])
+        if featured["meta"].get("images"):
+            og_image = (f"{SITE_URL}/images/{featured['meta']['slug']}/"
+                        f"{featured['meta']['images'][0]['file']}")
     with open(os.path.join(ROOT, "index.html"), "w", encoding="utf-8") as f:
         f.write(page_shell(SITE_NAME + ", Home Decor Ideas", SITE_DESC, body,
-                           nav_cats=nav_cats, og_image=SITE_URL + LOGO_URL))
+                           nav_cats=nav_cats, og_image=og_image, canonical_path="/"))
 
 
 def build_categories(articles):
@@ -830,17 +1012,56 @@ def build_categories(articles):
     for cat, items in categories_of(articles).items():
         slug = cat_slug(cat)
         cards = "".join(card_html(a) for a in items)
+        n = len(items)
+        page_url = f"{SITE_URL}/categories/{slug}/"
+        desc = (f"{cat} ideas from Cozy Nest with {n} idea list"
+                f"{'s' if n != 1 else ''} of 30 real photo ideas, practical "
+                f"tips and answers to common questions for your home.")
+        extra = breadcrumb_schema([("Home", SITE_URL + "/"), (cat, page_url)])
+        extra += json_ld({
+            "@context": "https://schema.org",
+            "@type": "CollectionPage",
+            "@id": page_url + "#webpage",
+            "url": page_url,
+            "name": f"{cat} Ideas",
+            "description": desc,
+            "inLanguage": "en",
+            "isPartOf": {"@id": WEBSITE_ID},
+            "mainEntity": {
+                "@type": "ItemList",
+                "numberOfItems": n,
+                "itemListElement": [
+                    {"@type": "ListItem", "position": i + 1,
+                     "name": a["meta"]["title"],
+                     "url": f"{SITE_URL}/posts/{a['meta']['slug']}/"}
+                    for i, a in enumerate(items)
+                ],
+            },
+        })
+        og_image = None
+        if items and items[0]["meta"].get("images"):
+            og_image = (f"{SITE_URL}/images/{items[0]['meta']['slug']}/"
+                        f"{items[0]['meta']['images'][0]['file']}")
         body = (
-            f"<section class='category-hero'><h1>{esc(cat)}</h1>"
-            f"<p>{len(items)} idea list{'s' if len(items) != 1 else ''} to make your home feel like home.</p></section>"
+            f'<nav class="crumb" aria-label="Breadcrumb"><a href="/">Home</a> / '
+            f'<span aria-current="page">{esc(cat)}</span></nav>'
+            f"<section class='category-hero'><h1>{esc(cat)} Ideas</h1>"
+            f"<p>{n} idea list{'s' if n != 1 else ''} to make your home feel like home.</p>"
+            f"<h2>What kind of {esc(cat)} ideas will you find here?</h2>"
+            f"<p>You will find {n} idea list{'s' if n != 1 else ''} in this "
+            f"collection, and each list has 30 ideas with real photos, practical "
+            f"tips and answers to common questions. Start with the newest list "
+            f"below, or choose the room, season or style that fits your home "
+            f"best.</p></section>"
             f"<section class='grid'>{cards}</section>"
         )
         out_dir = os.path.join(ROOT, "categories", slug)
         os.makedirs(out_dir, exist_ok=True)
         with open(os.path.join(out_dir, "index.html"), "w", encoding="utf-8") as f:
-            f.write(page_shell(f"{cat}, {SITE_NAME}",
-                               f"{cat} ideas from {SITE_NAME}, room ideas, seasonal looks and cozy corners.",
-                               body, nav_cats=nav_cats))
+            f.write(page_shell(f"{cat} Ideas, {SITE_NAME}", desc, body,
+                               extra_head=extra, nav_cats=nav_cats,
+                               og_image=og_image,
+                               canonical_path=f"/categories/{slug}/"))
     return [cat_slug(c) for c in categories_of(articles)]
 
 
@@ -867,20 +1088,77 @@ def build_search_index(articles):
 
 
 def build_sitemap(articles, cat_slugs=None, page_slugs=None):
-    urls = [SITE_URL + "/"]
-    for s in (cat_slugs or []):
-        urls.append(f"{SITE_URL}/categories/{s}/")
+    """Sitemap dates come from the articles themselves, so a rebuild does
+    not pretend every page changed today. Static pages carry no date in
+    their source, so they are listed without a lastmod value."""
+    cats = categories_of(articles)
+    entries = []
+    newest = max((a["meta"].get("date", "") for a in articles), default="")
+    entries.append((SITE_URL + "/", newest))
+    for cat, items in cats.items():
+        entries.append((f"{SITE_URL}/categories/{cat_slug(cat)}/",
+                        max((a["meta"].get("date", "") for a in items), default="")))
     for a in articles:
-        urls.append(f"{SITE_URL}/posts/{a['meta']['slug']}/")
-    for s in (page_slugs or []):
-        urls.append(f"{SITE_URL}/{s}/")
-    today = date.today().isoformat()
-    items = "".join(f"<url><loc>{esc(u)}</loc><lastmod>{today}</lastmod></url>" for u in urls)
+        entries.append((f"{SITE_URL}/posts/{a['meta']['slug']}/",
+                        a["meta"].get("date", "")))
+    for slug in (page_slugs or []):
+        entries.append((f"{SITE_URL}/{slug}/", ""))
+    items = "".join(
+        f"<url><loc>{esc(u)}</loc>"
+        + (f"<lastmod>{esc(d)}</lastmod>" if d else "")
+        + "</url>"
+        for u, d in entries
+    )
     with open(os.path.join(ROOT, "sitemap.xml"), "w", encoding="utf-8") as f:
         f.write('<?xml version="1.0" encoding="UTF-8"?>\n'
                 f'<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{items}</urlset>')
+    ai_bots = ["GPTBot", "ChatGPT-User", "OAI-SearchBot", "PerplexityBot",
+               "Perplexity-User", "ClaudeBot", "Claude-User", "Google-Extended",
+               "Applebot-Extended", "CCBot"]
+    robots = "User-agent: *\nAllow: /\n\n"
+    robots += "\n".join(f"User-agent: {bot}\nAllow: /\n" for bot in ai_bots)
+    robots += f"\nSitemap: {SITE_URL}/sitemap.xml\n"
     with open(os.path.join(ROOT, "robots.txt"), "w", encoding="utf-8") as f:
-        f.write(f"User-agent: *\nAllow: /\nSitemap: {SITE_URL}/sitemap.xml\n")
+        f.write(robots)
+
+
+def build_llms(articles):
+    """A plain guide for AI answer tools, rebuilt with the site so the
+    category counts and latest lists always match the live pages."""
+    lines = [
+        "# Cozy Nest",
+        "",
+        "> Home decor inspiration, room ideas, seasonal looks and cozy corners, one list at a time.",
+        "",
+        "Cozy Nest shares warm and practical home decor ideas, room by room "
+        "and season by season. Each list brings 30 ideas with real photos, "
+        "practical tips and answers to common questions, so readers can see "
+        "a look clearly and copy the parts that suit their home.",
+        "",
+        "## Categories",
+        "",
+    ]
+    for cat, items in categories_of(articles).items():
+        lines.append(f"- [{cat} Ideas]({SITE_URL}/categories/{cat_slug(cat)}/) "
+                     f"with {len(items)} idea list{'s' if len(items) != 1 else ''}")
+    lines += ["", "## Latest lists", ""]
+    for a in articles[:12]:
+        m = a["meta"]
+        lines.append(f"- [{m['title']}]({SITE_URL}/posts/{m['slug']}/) "
+                     f"{m.get('description', '')}")
+    lines += [
+        "",
+        "## About and trust",
+        "",
+        f"- [About Cozy Nest]({SITE_URL}/about/)",
+        f"- [Editorial Policy]({SITE_URL}/editorial-policy/)",
+        f"- [Contact Cozy Nest]({SITE_URL}/contact/)",
+        f"- [Cozy Nest on Pinterest]({PINTEREST_URL})",
+        "",
+    ]
+    with open(os.path.join(ROOT, "llms.txt"), "w", encoding="utf-8") as f:
+        f.write("\n".join(lines))
+    print("llms.txt written")
 
 
 def main():
@@ -896,6 +1174,7 @@ def main():
     page_slugs = build_pages(pages, nav_cats)
     build_sitemap(articles, cat_slugs, page_slugs)
     build_search_index(articles)
+    build_llms(articles)
     print(f"done: {len(articles)} article(s), {len(cat_slugs)} categor(ies), {len(pages)} static page(s), homepage + sitemap written.")
 
 

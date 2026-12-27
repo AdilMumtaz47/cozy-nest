@@ -105,7 +105,7 @@
       document.body.style.overflow = "hidden";
       input.focus();
       loadIndex().then(function (data) {
-        hint.textContent = "Search " + data.length + " lists — try “bathroom”, “bookshelf” or “fall”.";
+        hint.textContent = "Search " + data.length + " lists. Try bathroom, bookshelf or fall.";
         if (input.value.trim()) render(input.value);
       });
     }
@@ -120,6 +120,12 @@
     }
 
     openBtn.addEventListener("click", open);
+    /* Arriving with a search value in the address opens the search with
+       those results showing, which is what the site search schema promises. */
+    try {
+      var q = new URLSearchParams(window.location.search).get("q");
+      if (q) { input.value = q; open(); }
+    } catch (e) {}
     closeBtn.addEventListener("click", close);
     overlay.addEventListener("click", function (ev) {
       if (ev.target === overlay) close();

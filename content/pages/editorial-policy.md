@@ -1,7 +1,7 @@
 ---
-title: "Editorial Policy — Cozy Nest"
+title: "Editorial Policy, Cozy Nest"
 slug: "editorial-policy"
-description: "How Cozy Nest lists are made: 30 ideas, 30 real photos, 8 FAQs and practical tips — with no paid placements."
+description: "How Cozy Nest lists are made with 30 ideas, 30 real photos, common questions and practical tips, and no paid placements."
 ---
 
 ## How Cozy Nest lists are made

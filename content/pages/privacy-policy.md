@@ -1,5 +1,5 @@
 ---
-title: "Privacy Policy — Cozy Nest"
+title: "Privacy Policy, Cozy Nest"
 slug: "privacy-policy"
 description: "Cozy Nest collects your email address only if you subscribe to the newsletter or send a message through the contact form. No accounts, no advertising trackers."
 ---

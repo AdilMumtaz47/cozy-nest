@@ -1,7 +1,7 @@
 ---
-title: "Disclaimer — Cozy Nest"
+title: "Disclaimer, Cozy Nest"
 slug: "disclaimer"
-description: "Cozy Nest ideas are home inspiration, not professional advice — measure first, and hire a qualified professional for specialist work."
+description: "Cozy Nest ideas are home inspiration, not professional advice. Measure first, and hire a qualified professional for specialist work."
 ---
 
 ## Home inspiration, not professional advice

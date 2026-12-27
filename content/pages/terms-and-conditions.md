@@ -1,7 +1,7 @@
 ---
-title: "Terms and Conditions — Cozy Nest"
+title: "Terms and Conditions, Cozy Nest"
 slug: "terms-and-conditions"
-description: "The terms for using Cozy Nest: free to read, made for personal inspiration, and updated from time to time."
+description: "The terms for using Cozy Nest, free to read and made for personal inspiration, updated from time to time."
 ---
 
 ## Using Cozy Nest

@@ -1,7 +1,7 @@
 ---
-title: "About — Cozy Nest"
+title: "About Cozy Nest"
 slug: "about"
-description: "Cozy Nest is a home decor idea site with 30 real-photo ideas per list, made to be saved and actually used."
+description: "Cozy Nest is a home decor idea site with 30 real photo ideas per list, made to be saved and actually used."
 ---
 
 ## A home decor site made to be saved and actually used

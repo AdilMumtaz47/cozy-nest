@@ -1,7 +1,7 @@
 ---
-title: "Contact — Cozy Nest"
+title: "Contact Cozy Nest"
 slug: "contact"
-description: "Get in touch with Cozy Nest — send a message through the contact form, or reach us on Pinterest."
+description: "Get in touch with Cozy Nest through the contact form, or reach us on Pinterest."
 ---
 
 ## Get in touch
