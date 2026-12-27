@@ -373,3 +373,11 @@ Still to do on Nov 28 (per the pin brief): schedule manually in Pinterest (uploa
 - **Measurement:** Pinterest Analytics per pin (impressions, outbound clicks, saves, CTR, save rate); first read at 2 weeks (directional), verdict at 6–8 weeks. Honest limit: directional, not a clean A/B test — topics differ between groups, control carries a year badge while samples don't. Winner becomes the default; close race gets a head-to-head re-test on similar topics.
 - **Rejected:** Before/After split (needs a genuine makeover — cannot fake from listicle photos); video pins (separate format test later); "X Ways to Y" / Single-Promise Hero (copy formulas, not layouts).
 - Full plan: `pin-style-test-plan.md`.
+
+## Seasonal featured rotation — New Year, LIVE Dec 26, 2026
+- Featured is now **new-year-living-room-decor-ideas** from Dec 26, 2026, replacing cozy-christmas on the live homepage. Note the local build.py had already been set to winter-home earlier that day but that change had not been pushed, so the live site went straight from cozy-christmas to the New Year article.
+- First image checked before rebuilding, gold silver bauble mantel garland, 848 by 1264, sharp and eye catching, so no image swap was needed.
+- Build passed with 83 articles, 9 categories and 7 static pages. The older task numbers of 62 articles and 79 sitemap urls were out of date.
+- Pushed with push-site.py, branch main moved from 91cf2c2f to commit 522ae03cd8c9b86e0b402da69376574cae2e6bf5, 3343 files on main.
+- Verified live with curl after deployment lag, homepage 200 with the hero linking to /posts/new-year-living-room-decor-ideas/ and its gold silver bauble mantel garland image, zero pinned, Pinterest verification meta intact, article 200, sitemap 200 with 100 urls.
+- Next rotations, do not forget, mid January 2027 rotate featured to winter-home, then late January 2027 rotate featured to valentine-mantel-decor for Valentine's Day.
