@@ -965,15 +965,45 @@ def build_home(articles):
             f"<h2>{esc(fm['title'])}</h2><p>{esc(fm.get('description', ''))}</p>"
             f"<span class='feature-link'>See the 30 ideas &rarr;</span></div></a></section>"
         )
-        # One section per category: every article sits visibly in a section
-        # on the homepage (48 cards in 9 sections). Christmas Decor first
-        # (seasonal, peak Dec 7), then the rest by article count descending,
-        # alphabetical for ties. The featured article also appears as a card
-        # in its own category section.
+        # Seasonal order for late December and January. New Year and
+        # January reset articles lead, evergreen room sections follow and
+        # Christmas Decor sits lower after its peak. Every article still
+        # appears in its own category section below.
+        seasonal_slugs = [
+            "new-year-living-room-decor-ideas",
+            "january-home-reset-ideas-cozy-living-room",
+            "sage-green-living-room-decor-ideas",
+            "new-year-bedroom-decor-ideas",
+            "january-bedroom-reset-ideas-cozy",
+            "sage-green-bedroom-decor-ideas",
+            "winter-home",
+            "winter-home-organization-ideas-entryway",
+            "cozy-winter-bathroom-decor-ideas-candles",
+        ]
+        by_slug = {a["meta"].get("slug"): a for a in articles}
+        seasonal = [by_slug[s] for s in seasonal_slugs if s in by_slug]
         cats = categories_of(articles)
+        category_order = {
+            "Living Room Decor": 0,
+            "Bedroom Decor": 1,
+            "Home Decor": 2,
+            "Kitchen Decor": 3,
+            "Bathroom Decor": 4,
+            "Outdoor Decor": 5,
+            "Hallway Decor": 6,
+            "Dining Room Decor": 7,
+            "Christmas Decor": 8,
+        }
         ordered = sorted(cats.items(),
-                         key=lambda kv: (kv[0] != "Christmas Decor", -len(kv[1]), kv[0]))
+                         key=lambda kv: (category_order.get(kv[0], 7), kv[0]))
         sections = []
+        if seasonal:
+            cards = "".join(card_html(a) for a in seasonal)
+            sections.append(
+                "<h2 class='section-title'>New Year and January Reset</h2>"
+                "<p class='section-sub'>Fresh room ideas for a calm start to the year.</p>"
+                f"<section class='grid'>{cards}</section>"
+            )
         for cat, items in ordered:
             cards = "".join(card_html(a) for a in items)
             n = len(items)
