@@ -314,3 +314,25 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 3px soli
   .nav-links::-webkit-scrollbar { display: none; }
   .nav-links a { padding: 11px 10px; font-size: 14px; white-space: nowrap; }
 }
+
+/* Professional header Dec 28 2026, same style as Nails and Knots. */
+.site-header{position:sticky;top:0;z-index:20;background:rgba(246,243,231,.97);backdrop-filter:blur(10px);box-shadow:0 6px 24px rgba(66,93,11,.08)}
+.header-top{position:relative;display:flex;justify-content:center;align-items:center;padding:16px 20px 10px;text-align:center}
+.brand-logo{position:absolute;left:20px;top:50%;transform:translateY(-50%)}
+.brand-logo img{width:52px;height:52px}
+.brand{display:block;margin:0 auto;text-align:center}
+.brand-name{display:block;font-size:28px;text-align:center}
+.brand-tag{text-align:center;text-indent:1.5px}
+.header-follow{position:absolute;right:20px;top:50%;transform:translateY(-50%)}
+.main-nav .nav-links{justify-content:flex-start;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}
+.main-nav .nav-links::-webkit-scrollbar{display:none}
+.main-nav .nav-links a{white-space:nowrap;padding:12px 13px}
+@media(max-width:640px){
+.header-top{padding:10px 14px 8px}
+.brand-logo{left:14px}
+.brand-logo img{width:42px;height:42px}
+.brand-name{font-size:23px;text-align:center}
+.brand-tag{font-size:9px;letter-spacing:1.2px;text-align:center;text-indent:1.2px}
+.header-follow{right:14px}
+.main-nav .nav-links a{padding:10px;font-size:14px}
+}
