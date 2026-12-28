@@ -7,8 +7,8 @@ category: "Living Room Decor"
 date: "2026-12-04"
 pin_url: "https://www.pinterest.com/pin/1151091986067018161/"
 images:
-  - file: "small-apartment-living-room-decor-ideas-on-a-budget-thrifted-sofa-slipcovers.jpg"
-    alt: "Small apartment living room with a thrifted sofa dressed in a fresh white slipcover, budget cushions and a soft throw"
+  - file: "small-apartment-living-room-decor-ideas-on-a-budget-colour-block-paint-wall.jpg"
+    alt: "Small apartment living room with one wall painted in a bold colour block behind the sofa"
   - file: "small-apartment-living-room-decor-ideas-on-a-budget-peel-stick-wallpaper-accent.jpg"
     alt: "Small apartment living room with a peel-and-stick wallpaper accent wall behind a compact sofa"
   - file: "small-apartment-living-room-decor-ideas-on-a-budget-thrifted-frame-gallery-wall.jpg"
@@ -61,8 +61,8 @@ images:
     alt: "Small apartment living room with a storage ottoman holding blankets, with a tray on top"
   - file: "small-apartment-living-room-decor-ideas-on-a-budget-studio-dining-ledge.jpg"
     alt: "Small studio apartment living room with a narrow wall ledge used as a dining spot for two"
-  - file: "small-apartment-living-room-decor-ideas-on-a-budget-colour-block-paint-wall.jpg"
-    alt: "Small apartment living room with one wall painted in a bold colour block behind the sofa"
+  - file: "small-apartment-living-room-decor-ideas-on-a-budget-thrifted-sofa-slipcovers.jpg"
+    alt: "Small apartment living room with a thrifted sofa dressed in a fresh white slipcover, budget cushions and a soft throw"
   - file: "small-apartment-living-room-decor-ideas-on-a-budget-stool-plant-stand.jpg"
     alt: "Small apartment living room with a wooden stool used as a plant stand beside the sofa"
   - file: "small-apartment-living-room-decor-ideas-on-a-budget-under-100-makeover.jpg"
@@ -75,15 +75,15 @@ A small living room is not a decorating problem, it is a decorating brief. With 
 
 Every idea below works in a room under 200 square feet, and most of them cost under $50, several cost nothing at all. They cover the sofa and the seating, the walls and the light, the storage that hides the clutter, and the styling moves that make a small room feel intentional instead of cramped. Pick three or four, start this weekend, and the room will feel like a different place by Sunday night.
 
-## 1. A Thrifted Sofa with a Fresh Slipcover
+## 1. A Colour Blocked Paint Wall
 
-The sofa is the biggest thing in a small living room, and the most expensive to replace, so don't replace it. A thrifted sofa in a good frame with tired fabric becomes a new sofa with a washable slipcover, and a slipcover costs a tenth of a new couch. Choose a plain colour, cream or soft grey, and let the pillows do the talking, the cover makes the sofa look deliberate, and the pillows make it look yours.
+One wall painted in a bold block of colour, a rectangle behind the sofa, or the lower half of the wall in a deep green, is the cheapest statement a small living room can make. A tester pot of paint costs a few dollars, the block takes an afternoon, and the room suddenly has an architecture it never had. The block should sit behind the sofa, so the furniture anchors it, and the colour should be one you already have in the pillows.
 
-Measure the sofa before you order, slipcovers come in arm styles, and a loose cover looks worse than the old fabric. Tuck the excess into the seat creases with a wooden spoon handle, and add one throw folded over an arm to hide any place the cover pulls. If the sofa sags, a sheet of plywood under the cushions firms it up for free.
+Use painter's tape and a spirit level for the edges, because a wonky line ruins the whole effect, and paint two coats even if the first looks done, the second coat is what makes the colour look flat and deliberate. If the landlord won't allow paint, do the same block in peel and stick wallpaper cut to size, the effect is identical, and it peels off when you leave. A colour block works best in a room that is otherwise calm, it is the one loud thing, and everything else stays quiet.
 
-![Small apartment living room with a thrifted sofa dressed in a fresh white slipcover, budget cushions and a soft throw](/images/small-apartment-living-room-decor-ideas-on-a-budget/small-apartment-living-room-decor-ideas-on-a-budget-thrifted-sofa-slipcovers.jpg)
+![Small apartment living room with one wall painted in a bold colour block behind the sofa](/images/small-apartment-living-room-decor-ideas-on-a-budget/small-apartment-living-room-decor-ideas-on-a-budget-colour-block-paint-wall.jpg)
 
-> TIP:QUICK: A plain cream or soft grey slipcover costs a tenth of a new sofa, measure the arm style before you order.
+> TIP:QUICK: Tester pot, painter's tape, a spirit level, one bold block behind the sofa, and everything else in the room stays quiet.
 
 ## 2. A Peel and Stick Wallpaper Accent Wall
 
@@ -345,15 +345,15 @@ Fix the ledge into studs, because two people leaning on it is a real load, and r
 
 > TIP:GUIDE: Depth: 12 inches, at table height | Fixing: into studs, front edge rounded | Stools: backless, so they slide fully underneath
 
-## 28. A Colour Blocked Paint Wall
+## 28. A Thrifted Sofa with a Fresh Slipcover
 
-One wall painted in a bold block of colour, a rectangle behind the sofa, or the lower half of the wall in a deep green, is the cheapest statement a small living room can make. A tester pot of paint costs a few dollars, the block takes an afternoon, and the room suddenly has an architecture it never had. The block should sit behind the sofa, so the furniture anchors it, and the colour should be one you already have in the pillows.
+The sofa is the biggest thing in a small living room, and the most expensive to replace, so don't replace it. A thrifted sofa in a good frame with tired fabric becomes a new sofa with a washable slipcover, and a slipcover costs a tenth of a new couch. Choose a plain colour, cream or soft grey, and let the pillows do the talking, the cover makes the sofa look deliberate, and the pillows make it look yours.
 
-Use painter's tape and a spirit level for the edges, because a wonky line ruins the whole effect, and paint two coats even if the first looks done, the second coat is what makes the colour look flat and deliberate. If the landlord won't allow paint, do the same block in peel and stick wallpaper cut to size, the effect is identical, and it peels off when you leave. A colour block works best in a room that is otherwise calm, it is the one loud thing, and everything else stays quiet.
+Measure the sofa before you order, slipcovers come in arm styles, and a loose cover looks worse than the old fabric. Tuck the excess into the seat creases with a wooden spoon handle, and add one throw folded over an arm to hide any place the cover pulls. If the sofa sags, a sheet of plywood under the cushions firms it up for free.
 
-![Small apartment living room with one wall painted in a bold colour block behind the sofa](/images/small-apartment-living-room-decor-ideas-on-a-budget/small-apartment-living-room-decor-ideas-on-a-budget-colour-block-paint-wall.jpg)
+![Small apartment living room with a thrifted sofa dressed in a fresh white slipcover, budget cushions and a soft throw](/images/small-apartment-living-room-decor-ideas-on-a-budget/small-apartment-living-room-decor-ideas-on-a-budget-thrifted-sofa-slipcovers.jpg)
 
-> TIP:QUICK: Tester pot, painter's tape, a spirit level, one bold block behind the sofa, and everything else in the room stays quiet.
+> TIP:QUICK: A plain cream or soft grey slipcover costs a tenth of a new sofa, measure the arm style before you order.
 
 ## 29. A Stool as a Plant Stand
 
