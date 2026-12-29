@@ -1,7 +1,7 @@
 ---
-title: "30 Warm Wood Mid Century Bedroom Decor Ideas for a Timeless Retreat"
+title: "30 Warm Wood Mid Century Bedroom Ideas for Calm Nights"
 slug: "warm-wood-mid-century-bedroom-decor-ideas"
-description: "30 warm wood mid century bedroom decor ideas with walnut beds, tapered legs, slat headboards, credenzas, rattan, brass and calm earthy colour."
+description: "See 30 warm wood mid century bedroom ideas with walnut beds, slat headboards, rattan, brass and earthy bedding for calm nights."
 keyword: "warm wood mid century bedroom decor ideas"
 category: "Bedroom Decor"
 date: "2026-12-27"
@@ -68,11 +68,13 @@ images:
     alt: "A wood bed with sheer canopy drapes in a bedroom with warm wood walls and shutters"
 ---
 
-# 30 Warm Wood Mid Century Bedroom Decor Ideas for a Timeless Retreat
+# 30 Warm Wood Mid Century Bedroom Ideas for Calm Nights
 
 Warm wood mid century bedroom decor ideas bring the calm of walnut, teak tones, tapered legs and clean lines into the room where the day ends. The look feels timeless because the furniture stays simple and the warmth comes from real grain rather than busy decoration.
 
 This list gathers 30 warm wood mid century bedroom decor ideas from low beds and slat headboards to credenzas, rattan, brass and earthy bedding. Start with one strong wood piece, repeat its tone gently, then add soft layers so the room stays restful.
+
+For a softer colour pairing, see our [sage green bedroom decor ideas for a calm retreat](/posts/sage-green-bedroom-decor-ideas/), and for a simple seasonal refresh, see our [January bedroom reset ideas for a calm cozy room](/posts/january-bedroom-reset-ideas-cozy/).
 
 ## 1. Anchor the Room With a Low Wood Bed and Dark Walls
 

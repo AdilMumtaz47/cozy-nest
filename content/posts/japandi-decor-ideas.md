@@ -1,7 +1,7 @@
 ---
-title: "30 Japandi Decor Ideas for a Calm, Minimal Home"
+title: "30 Japandi Decor Ideas for a Calm and Minimal Home"
 slug: "japandi-decor-ideas"
-description: "30 japandi decor ideas for a calm, minimal home , low wooden furniture, linen, paper light neutrals, wabi sabi ceramics and quiet corners that make every room feel peaceful."
+description: "See 30 Japandi decor ideas with low wood furniture, linen, paper light neutrals and ceramics for a calm and minimal home reset."
 keyword: "japandi decor ideas"
 category: "Living Room Decor"
 date: "2026-12-05"
@@ -15,7 +15,7 @@ images:
   - file: "japandi-decor-ideas-wooden-cabinet-chair-vignette.jpg"
     alt: "Minimalist Japandi interior with a light pine cabinet, a wooden chair and abstract art"
   - file: "japandi-decor-ideas-black-wood-plates-woven-basket.jpg"
-    alt: "Black wooden plates and a woven basket in dramatic shadow, Japandi wabi-sabi styling"
+    alt: "Black wooden plates and a woven basket in dramatic shadow, Japandi wabi sabi styling"
   - file: "japandi-decor-ideas-framed-drawings-art-wall.jpg"
     alt: "Japandi living room with framed abstract drawings on a white wall above a wooden cabinet"
   - file: "japandi-decor-ideas-wooden-cube-concrete-pot-display.jpg"
@@ -31,7 +31,7 @@ images:
   - file: "japandi-decor-ideas-linen-throw-pillow-sofa.jpg"
     alt: "Cream sofa with a brown linen throw and soft pillows in a Japandi living room"
   - file: "japandi-decor-ideas-open-plan-kitchen-white-wood.jpg"
-    alt: "Small open-plan kitchen in white and light wood with a dining table and patterned rug"
+    alt: "Small open plan kitchen in white and light wood with a dining table and patterned rug"
   - file: "japandi-decor-ideas-bright-airy-minimal-living-room.jpg"
     alt: "Bright and airy Japandi living room with a white sofa, light wood furniture and soft daylight"
   - file: "japandi-decor-ideas-low-platform-bed-linen.jpg"
@@ -47,7 +47,7 @@ images:
   - file: "japandi-decor-ideas-round-table-chair-tea-corner.jpg"
     alt: "Round wooden table and chair by a window, set for slow tea in a Japandi home"
   - file: "japandi-decor-ideas-wood-wall-round-mirror-shelves.jpg"
-    alt: "Japandi hallway with wood-slat walls, open shelves and a display cupboard"
+    alt: "Japandi hallway with wood slat walls, open shelves and a display cupboard"
   - file: "japandi-decor-ideas-retro-wooden-chair.jpg"
     alt: "Retro wooden chair with curved arms against a ribbed wall in a Japandi interior"
   - file: "japandi-decor-ideas-low-coffee-table-books-vase-candle.jpg"
@@ -59,7 +59,7 @@ images:
   - file: "japandi-decor-ideas-calming-bedroom-bed-table.jpg"
     alt: "Calming Japandi bedroom with a low bed, a small black side table and soft evening light"
   - file: "japandi-decor-ideas-wabi-sabi-concrete-vase-log.jpg"
-    alt: "Wabi-sabi Japandi styling with a grey concrete vase on a tree-stump side table"
+    alt: "Wabi sabi Japandi styling with a grey concrete vase on a tree stump side table"
   - file: "japandi-decor-ideas-sunlit-bedroom-floor-book-vase.jpg"
     alt: "Sunlit Japandi bedroom floor with a grey vase, an open book and white linen bedding"
   - file: "japandi-decor-ideas-serene-minimalist-living-room.jpg"
@@ -68,11 +68,13 @@ images:
     alt: "Japandi interior with a light wood cabinet, a rattan vase and abstract art on a white wall"
 ---
 
-# 30 Japandi Decor Ideas for a Calm, Minimal Home
+# 30 Japandi Decor Ideas for a Calm and Minimal Home
 
 Japandi is where Japanese calm meets Scandinavian warmth, low furniture, pale wood, linen, clay and stone, and nothing in the room that does not earn its place. These 30 japandi decor ideas work in a living room, a bedroom, a dining corner or a whole flat, and none of them needs a renovation, just a slower eye and a few honest materials.
 
 Every idea below follows the same three rules, keep the palette quiet, let one natural material lead, and leave empty space on purpose. Pick three or four, start with the room you sit in most, and the house will feel calmer by the weekend, not emptier, just easier to breathe in.
+
+For a gentle colour version of the same calm, see our [sage green bedroom decor ideas for a calm retreat](/posts/sage-green-bedroom-decor-ideas/), and for a room by room refresh, see our [January bedroom reset ideas for a calm cozy room](/posts/january-bedroom-reset-ideas-cozy/).
 
 ## 1. A Low, Deep Sofa You Can Sink Into
 
@@ -120,7 +122,7 @@ Japandi is not all pale wood and white walls, it needs shadow to feel deep. Blac
 
 Use black sparingly, as an accent rather than a theme, one dark tray, one black bowl, one woven basket in a deep tone. The contrast works because everything around it is pale, the dark pieces read as punctuation, not as a second colour scheme. Natural materials matter here too, blackened wood and hand woven fibre, never glossy plastic.
 
-![Black wooden plates and a woven basket in dramatic shadow, Japandi wabi-sabi styling](/images/japandi-decor-ideas/japandi-decor-ideas-black-wood-plates-woven-basket.jpg)
+![Black wooden plates and a woven basket in dramatic shadow, Japandi wabi sabi styling](/images/japandi-decor-ideas/japandi-decor-ideas-black-wood-plates-woven-basket.jpg)
 
 > TIP:CHECK: black as an accent, never a theme; natural materials only, blackened wood and woven fibre; place dark pieces where daylight can throw their shadows
 
@@ -200,7 +202,7 @@ Japandi works beautifully in a small open plan kitchen, because the style's rule
 
 Keep the worktop clear except for the kettle and a chopping board, and hide everything else behind the cabinet doors. A patterned rug in grey and white under the table softens the hard floor without adding colour, and a single woven wall hanging warms the white wall. The kitchen stops looking like a workspace and starts looking like part of the living room, which is exactly the point.
 
-![Small open-plan kitchen in white and light wood with a dining table and patterned rug](/images/japandi-decor-ideas/japandi-decor-ideas-open-plan-kitchen-white-wood.jpg)
+![Small open plan kitchen in white and light wood with a dining table and patterned rug](/images/japandi-decor-ideas/japandi-decor-ideas-open-plan-kitchen-white-wood.jpg)
 
 > TIP:QUICK: White cabinets, light wood, clear worktops, the kitchen should look like part of the living room, not a workspace.
 
@@ -280,7 +282,7 @@ A wood slat feature wall brings the warmth of timber to a plain hallway or livin
 
 Keep the shelves sparse, one shelf in three empty, because a slatted wall with crowded shelves looks like a shop display. The mirror should be round, not rectangular, so its soft curve breaks up all the straight lines. If the slats feel like too big a job, a single slatted panel behind the sofa or the bed gives the same effect on a smaller scale.
 
-![Japandi hallway with wood-slat walls, open shelves and a display cupboard](/images/japandi-decor-ideas/japandi-decor-ideas-wood-wall-round-mirror-shelves.jpg)
+![Japandi hallway with wood slat walls, open shelves and a display cupboard](/images/japandi-decor-ideas/japandi-decor-ideas-wood-wall-round-mirror-shelves.jpg)
 
 > TIP:GUIDE: Wall: vertical pale oak slats | Mirror: round, to break up the straight lines | Shelves: sparse, one shelf in three left empty
 
@@ -340,7 +342,7 @@ Wabi sabi is the Japanese half of Japandi, the beauty of things imperfect, imper
 
 Let the log keep its bark and its cracks, and let the vase keep its uneven edge. Put the arrangement where you will see it every day, beside the sofa, by the bed, because wabi sabi is a daily reminder, not a display piece. If a stem breaks or a leaf falls, leave it, the arrangement is supposed to change, and the change is part of the beauty.
 
-![Wabi-sabi Japandi styling with a grey concrete vase on a tree-stump side table](/images/japandi-decor-ideas/japandi-decor-ideas-wabi-sabi-concrete-vase-log.jpg)
+![Wabi sabi Japandi styling with a grey concrete vase on a tree stump side table](/images/japandi-decor-ideas/japandi-decor-ideas-wabi-sabi-concrete-vase-log.jpg)
 
 > TIP:GUIDE: Vase: grey concrete, uneven edge | Table: a tree stump, bark and cracks kept | Stems: dried, leaning as they dried, change is part of the beauty
 

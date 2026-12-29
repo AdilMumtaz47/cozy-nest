@@ -1,7 +1,7 @@
 ---
-title: "30 Valentine Mantel Decor Ideas for a Romantic Home"
+title: "30 Valentine Mantel Decor Ideas You Can Copy Today"
 slug: "valentine-mantel-decor"
-description: "30 valentine mantel decor ideas with heart garlands, roses, candles and soft pink touches for a romantic, cozy home."
+description: "See 30 Valentine mantel decor ideas with heart garlands, roses, candles and soft pink touches you can copy in one afternoon at home."
 keyword: "valentine mantel decor"
 category: "Living Room Decor"
 date: "2026-11-26"
@@ -68,11 +68,11 @@ images:
     alt: "Pink living room mantel with a heart wreath, red candles and heart cushions"
 ---
 
-# 30 Valentine Mantel Decor Ideas for a Romantic Home
+# 30 Valentine Mantel Decor Ideas You Can Copy Today
 
 Valentine mantel decor is the fastest way to make a living room feel romantic, one shelf, a garland of hearts, a few candles, and the whole room softens. These 30 valentine mantel decor ideas cover every style, from rustic felt hearts and mason jar candles to marble mantels piled with roses, so you can pick one look or mix a few and have the mantel done in an afternoon.
 
-The trick is layering, something tall at the back, something soft across the middle, and a little glow in front. If you love garlands on the mantel in every season, our [30 Garland on Mantle Ideas for Every Season](/posts/garland-on-mantle/) shows how the same shelf carries greenery, lights and swags all year round.
+The trick is layering, something tall at the back, something soft across the middle, and a little glow in front. If you love garlands on the mantel in every season, our [30 Garland on Mantle Ideas for Every Season](/posts/garland-on-mantle/) shows how the same shelf carries greenery, lights and swags all year round. To warm the whole room around the mantel, see our [cozy winter home ideas to keep after Christmas](/posts/winter-home/) and our [New Year living room decor ideas for a fresh start](/posts/new-year-living-room-decor-ideas/).
 
 ## 1. Felt Heart Garland and Candles
 
