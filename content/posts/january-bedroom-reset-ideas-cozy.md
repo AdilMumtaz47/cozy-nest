@@ -1,7 +1,7 @@
 ---
-title: "30 January Bedroom Reset Ideas for a Cozy Room"
+title: "30 January Bedroom Reset Ideas for a Calm Cozy Room"
 slug: "january-bedroom-reset-ideas-cozy"
-description: "30 january bedroom reset ideas cozy rooms can copy, fresh white layers, warm lamps, clear nightstands, reading corners, soft throws and calm winter colour."
+description: "See 30 January bedroom reset ideas with fresh bedding, clear nightstands, warm lamps and soft throws for a calm room after Christmas."
 keyword: "january bedroom reset ideas cozy"
 category: "Bedroom Decor"
 date: "2026-12-23"
@@ -68,7 +68,7 @@ images:
     alt: "Rumpled blush and cream bedding with soft pillows in natural light"
 ---
 
-# 30 January Bedroom Reset Ideas for a Cozy Room
+# 30 January Bedroom Reset Ideas for a Calm Cozy Room
 
 January bedroom reset ideas cozy rooms can copy start with fresh bedding, clear surfaces and one warm light beside the bed. After Christmas, the bedroom often holds spare boxes, tired decorations and piles of clothes, so a gentle reset can make sleep feel easier without buying a whole new room.
 This list gathers 30 january bedroom reset ideas cozy homes can use in small steps, from white layers by a bright window to candlelight, books and a bed tray for slow mornings. Pick three ideas for this weekend, live with them for a week, then add only what your nights truly need.

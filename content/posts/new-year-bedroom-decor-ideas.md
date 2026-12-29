@@ -1,7 +1,7 @@
 ---
 title: "30 New Year Bedroom Decor Ideas for a Fresh Start"
 slug: "new-year-bedroom-decor-ideas"
-description: "30 new year bedroom decor ideas , fresh bedding, soft light, calm decluttered styling and small touches for a fresh start that lasts past January."
+description: "See 30 New Year bedroom decor ideas with fresh bedding, soft light and calm styling for a lighter room that lasts past January."
 keyword: "new year bedroom decor ideas"
 category: "Bedroom Decor"
 date: "2026-11-27"

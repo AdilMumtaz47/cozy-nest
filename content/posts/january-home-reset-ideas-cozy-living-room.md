@@ -1,7 +1,7 @@
 ---
-title: "30 January Home Reset Ideas for a Cozy Living Room"
+title: "30 January Home Reset Ideas for Your Living Room"
 slug: "january-home-reset-ideas-cozy-living-room"
-description: "30 january home reset ideas for a cozy living room, clear coffee tables, reading chairs, candlelight, calm walls and warm layers that make winter evenings feel fresh again."
+description: "See 30 January home reset ideas for a cozy living room with clear surfaces, reading chairs, candlelight and warm layers for winter evenings."
 keyword: "january home reset ideas for cozy living room"
 category: "Living Room Decor"
 date: "2026-12-15"
@@ -68,7 +68,7 @@ images:
     alt: "Lit white pillar candles of different heights with green sprigs on a tray"
 ---
 
-# 30 January Home Reset Ideas for a Cozy Living Room
+# 30 January Home Reset Ideas for Your Living Room
 
 January home reset ideas for a cozy living room start with taking Christmas away and noticing what the room actually needs. Clear surfaces, one good reading chair, warm lamplight and a few natural textures can make the same sofa and rug feel fresh again, without buying a whole new room.
 This list gathers 30 january home reset ideas for a cozy living room, from a fireplace with a clear coffee table to a tiny side table ritual with books, a mug and a candle. Pick three ideas for this weekend, live with them for a week, then add only what your evenings truly ask for.

@@ -1,7 +1,7 @@
 ---
-title: "30 Doorway Garland Ideas for a Welcoming Home"
+title: "30 Doorway Garland Ideas for Christmas Doors and Arches"
 slug: "doorway-garland"
-description: "30 doorway garland ideas , front doors, interior doorways, arches and hallways dressed with Christmas greenery, lights, bows and wreaths."
+description: "See 30 doorway garland ideas for front doors, arches and hallways, with greenery, lights, bows and wreaths you can copy for Christmas."
 keyword: "doorway garland"
 category: "Outdoor Decor"
 date: "2026-11-26"
@@ -69,7 +69,7 @@ images:
     alt: "Grand hallway with a row of Christmas garland arches and a red carpet"
 ---
 
-# 30 Doorway Garland Ideas for a Welcoming Home
+# 30 Doorway Garland Ideas for Christmas Doors and Arches
 
 A doorway garland is the first Christmas decoration your guests see, and the one that makes coming home feel like an occasion. One long swag of greenery around the front door, or an interior doorway, an arch or a hallway, frames the entrance and sets the mood for the whole house.
 

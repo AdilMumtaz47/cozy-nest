@@ -1,7 +1,7 @@
 ---
-title: "30 Sage Green Living Room Decor Ideas for a Fresh January Reset"
+title: "30 Sage Green Living Room Decor Ideas for January"
 slug: "sage-green-living-room-decor-ideas"
-description: "30 sage green living room decor ideas with soft green sofas, armchairs, cushions, plants, warm wood and cream layers for a fresh January reset."
+description: "See 30 sage green living room decor ideas with soft sofas, cushions, plants, warm wood and cream layers for a fresh January reset."
 keyword: "sage green living room decor ideas"
 category: "Living Room Decor"
 date: "2026-12-27"
@@ -68,7 +68,7 @@ images:
     alt: "A green velvet chair and potted palm on a patterned rug"
 ---
 
-# 30 Sage Green Living Room Decor Ideas for a Fresh January Reset
+# 30 Sage Green Living Room Decor Ideas for January
 
 Sage green living room decor ideas are a gentle way to start January with a room that feels fresh and calm. Sage sits between grey and green, so it pairs happily with cream, beige, warm wood and brass while still giving a plain room real colour.
 

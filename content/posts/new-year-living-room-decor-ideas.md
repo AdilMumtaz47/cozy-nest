@@ -1,7 +1,7 @@
 ---
 title: "30 New Year Living Room Decor Ideas for a Fresh Start"
 slug: "new-year-living-room-decor-ideas"
-description: "30 new year living room decor ideas , gold accents, cozy winter layers and party ready touches for a fresh start that lasts into January."
+description: "See 30 New Year living room decor ideas with gold accents, cozy layers and party touches that still feel fresh through January."
 keyword: "new year living room decor ideas"
 category: "Living Room Decor"
 date: "2026-11-27"
