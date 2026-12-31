@@ -380,6 +380,11 @@ Set it up an hour before midnight and clear it the next morning, the point is th
 - Start with the three cheapest moves, declutter the shelves, swap in gold pillows, and light the candles. If those three feel right, add a bar cart and a mantel garland.
 - For the wider winter look once the party is over, our [30 Winter Home Ideas for a Cozy, Snowy Season](/posts/winter-home/) carries the same warmth through the whole house, and our [30 Winter Window Art Ideas for a Bright, Seasonal Home](/posts/winter-window-art/) keeps the windows glowing into February.
 
+
+## Keep Exploring
+
+See our [January home reset ideas](/posts/january-home-reset-ideas-cozy-living-room/) for more ideas that work with this look. See our [sage green living room ideas](/posts/sage-green-living-room-decor-ideas/) for more ideas that work with this look. See our [Valentine mantel decor ideas](/posts/valentine-mantel-decor/) for more ideas that work with this look.
+
 ## Frequently Asked Questions
 
 ### How do I decorate my living room for New Year on a budget?

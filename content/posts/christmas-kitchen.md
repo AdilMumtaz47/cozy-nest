@@ -1,7 +1,7 @@
 ---
 title: "30 Christmas Kitchen Ideas for a Warm, Festive Heart of the Home"
 slug: "christmas-kitchen"
-description: "30 christmas kitchen ideas for a warm, festive heart of the home , garland over the cabinets, wreaths in the windows, cocoa bars, island centerpieces and cookie baking corners."
+description: "30 Christmas kitchen ideas with garland, wreaths, cocoa bars and island centrepieces for a festive home."
 keyword: "christmas kitchen"
 category: "Kitchen Decor"
 date: "2026-11-24"

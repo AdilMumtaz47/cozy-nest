@@ -1,7 +1,7 @@
 ---
 title: "30 Farmhouse Living Room Ideas for a Warm, Collected Home"
 slug: "farmhouse-living-room"
-description: "30 farmhouse living room ideas for a warm, collected home , slipcovered sofas, wood mantels, plaid pillows, exposed beams and open shelves that make the room feel lived in."
+description: "30 farmhouse living room ideas with slipcovers, warm wood, woven textures and soft neutrals for a cozy home."
 keyword: "farmhouse living room"
 category: "Living Room Decor"
 date: "2026-11-24"

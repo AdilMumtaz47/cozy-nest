@@ -1,7 +1,7 @@
 ---
 title: "30 Playroom Decor Ideas for a Fun, Tidy Kids' Space"
 slug: "playroom-decor-ideas"
-description: "30 playroom decor ideas for a fun, tidy kids' space , reading nooks, labelled toy storage, art corners, climbing arches and clever organisation that keeps playtime joyful and the mess under control."
+description: "30 playroom decor ideas with reading nooks, toy storage, art corners and tidy zones for a fun kids space."
 keyword: "playroom decor ideas"
 category: "Home Decor"
 date: "2026-12-05"

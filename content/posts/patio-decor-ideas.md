@@ -1,7 +1,7 @@
 ---
 title: "30 Patio Decor Ideas for Relaxed Outdoor Living"
 slug: "patio-decor-ideas"
-description: "30 patio decor ideas for relaxed outdoor living , string lights, outdoor rugs, potted plants, cozy seating and warm textures that turn a patio into the favorite room of the house."
+description: "30 patio decor ideas with outdoor seating, shade, plants and warm lighting for a relaxing garden space."
 keyword: "patio decor ideas"
 category: "Outdoor Decor"
 date: "2026-11-24"

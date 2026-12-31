@@ -1,7 +1,7 @@
 ---
 title: "30 Bookshelf Decor Ideas for a Collected, Lived In Look"
 slug: "bookshelf-decor-ideas"
-description: "30 bookshelf decor ideas for a collected, lived in look , styled shelves with books, plants, baskets and personal pieces that make a bookcase feel gathered, not staged."
+description: "30 bookshelf decor ideas with books, baskets, art and collected objects for a warm lived in look."
 keyword: "bookshelf decor ideas"
 category: "Living Room Decor"
 date: "2026-11-24"

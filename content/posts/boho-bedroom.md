@@ -1,7 +1,7 @@
 ---
 title: "30 Boho Bedroom Ideas for a Calm, Layered Retreat"
 slug: "boho-bedroom"
-description: "30 boho bedroom ideas for a calm, layered retreat , macrame wall hangings, rattan beds, jute rugs, plants and warm earth tones that make a bedroom feel collected."
+description: "30 boho bedroom ideas with layered textiles, rattan, plants and warm neutrals for a calm relaxed retreat."
 keyword: "boho bedroom"
 category: "Bedroom Decor"
 date: "2026-11-24"

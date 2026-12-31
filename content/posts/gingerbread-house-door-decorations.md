@@ -381,6 +381,11 @@ Keep the two sides mirror images, same cane height, same bow, same spacing, beca
 - Keep to that palette and the door will look like a cottage, not a sweet shop explosion.
 - If you caught the making bug, our [30 DIY Gingerbread House Door Decoration Ideas for a Sweet Welcome](/posts/gingerbread-house-door-decorations-diy/) turns every one of these looks into a project you can build yourself.
 
+
+## Keep Exploring
+
+See our [DIY gingerbread house door ideas](/posts/gingerbread-house-door-decorations-diy/) for more ideas that work with this look. See our [gingerbread man door ideas](/posts/gingerbread-man-door-decoration-ideas/) for more ideas that work with this look. See our [gingerbread mantel decor ideas](/posts/gingerbread-mantel-decor-ideas/) for more ideas that work with this look.
+
 ## Frequently Asked Questions
 
 ### How do I decorate my front door like a gingerbread house?

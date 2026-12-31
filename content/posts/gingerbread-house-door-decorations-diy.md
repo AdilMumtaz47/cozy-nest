@@ -1,7 +1,7 @@
 ---
 title: "30 DIY Gingerbread House Door Decoration Ideas for a Sweet Welcome"
 slug: "gingerbread-house-door-decorations-diy"
-description: "Try 30 gingerbread house door decorations diy projects, from felt gingerbread houses and painted signs to candy garlands and cardboard facades, all handmade for Christmas."
+description: "30 DIY gingerbread house door decoration ideas with candy details and sweet festive touches for a warm welcome."
 keyword: "gingerbread house door decorations diy"
 category: "Outdoor Decor"
 date: "2026-11-26"

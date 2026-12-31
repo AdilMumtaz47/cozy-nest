@@ -1,7 +1,7 @@
 ---
 title: "30 Bathroom Decor Ideas for Small Spaces"
 slug: "bathroom-decor-ideas-small-spaces"
-description: "30 bathroom decor ideas for small spaces , floating vanities, oversized mirrors, slim storage and clever layouts that make a tiny bathroom feel bigger without a renovation."
+description: "30 bathroom decor ideas for small spaces with smart storage, mirrors and light colours that feel bigger."
 keyword: "bathroom decor ideas small spaces"
 category: "Bathroom Decor"
 date: "2026-11-25"

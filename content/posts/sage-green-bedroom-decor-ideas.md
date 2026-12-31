@@ -381,6 +381,11 @@ Texture carries this room, because colour barely does, a natural fibre rug under
 - Start with the cheapest wins, sage pillow covers, a folded throw, a painted nightstand, and live with the colour for a week before committing to painted walls or a sage bed frame.
 - Then carry the look into the rest of the house the same way, and if you want the same calm palette without the green, our [30 Neutral Bedroom Ideas](https://www.cozynesthomeideas.com/posts/neutral-bedroom/) shows how cream, beige and soft white build a retreat on the same principles.
 
+
+## Keep Exploring
+
+See our [sage green living room ideas](/posts/sage-green-living-room-decor-ideas/) for more ideas that work with this look. See our [January bedroom reset ideas](/posts/january-bedroom-reset-ideas-cozy/) for more ideas that work with this look. See our [warm wood bedroom ideas](/posts/warm-wood-mid-century-bedroom-decor-ideas/) for more ideas that work with this look.
+
 ## Frequently Asked Questions
 
 ### What colours go best with sage green in a bedroom?

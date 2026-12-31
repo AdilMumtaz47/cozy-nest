@@ -979,6 +979,9 @@ def build_home(articles):
             "winter-home",
             "winter-home-organization-ideas-entryway",
             "cozy-winter-bathroom-decor-ideas-candles",
+            "sage-green-kitchen-decor-ideas",
+            "warm-wood-mid-century-bedroom-decor-ideas",
+            "valentine-mantel-decor",
         ]
         by_slug = {a["meta"].get("slug"): a for a in articles}
         seasonal = [by_slug[s] for s in seasonal_slugs if s in by_slug]

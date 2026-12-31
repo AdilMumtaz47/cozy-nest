@@ -259,6 +259,11 @@ The rule is abundance in the middle and emptiness at the edges, a full centerpie
 - Start with one soft thing on the sofa, add warm light at a low height, and finish with one seasonal touch per room, garland in the entry, plaid on the sofa, candles on the table.
 - If you want the same layered warmth in spring's lighter rooms, our [30 Boho Living Room Ideas for a Relaxed, Layered Home](/posts/boho-living-room/) shows the same textures without the season.
 
+
+## Keep Exploring
+
+See our [January home reset ideas](/posts/january-home-reset-ideas-cozy-living-room/) for more ideas that work with this look. See our [cozy winter bathroom ideas](/posts/cozy-winter-bathroom-decor-ideas-candles/) for more ideas that work with this look. See our [Valentine mantel decor ideas](/posts/valentine-mantel-decor/) for more ideas that work with this look.
+
 ## Frequently Asked Questions
 
 ### How do I make my home feel cozy in winter?

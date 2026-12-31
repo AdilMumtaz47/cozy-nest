@@ -1,7 +1,7 @@
 ---
 title: "30 Rustic Home Kitchen Ideas for a Warm, Natural Heart of the Home"
 slug: "rustic-home-kitchen"
-description: "30 rustic home kitchen ideas for a warm, natural heart of the home , exposed beams, open shelves, farmhouse sinks and reclaimed wood that make the kitchen feel lived in."
+description: "30 rustic home kitchen ideas with warm wood, stone, open shelves and natural textures for a welcoming room."
 keyword: "rustic home kitchen"
 category: "Kitchen Decor"
 date: "2026-11-24"

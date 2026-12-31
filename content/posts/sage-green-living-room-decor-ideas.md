@@ -380,6 +380,11 @@ A patterned rug with green in its weave ties velvet, wood and plants together. R
 - Pair sage with cream, beige, warm wood and brass for a calm January room.
 - Use one deeper green piece as an anchor and keep walls and rugs light around it.
 
+
+## Keep Exploring
+
+See our [sage green kitchen decor ideas](/posts/sage-green-kitchen-decor-ideas/) for more ideas that work with this look. See our [sage green bedroom ideas](/posts/sage-green-bedroom-decor-ideas/) for more ideas that work with this look. See our [January home reset ideas](/posts/january-home-reset-ideas-cozy-living-room/) for more ideas that work with this look.
+
 ## Frequently Asked Questions
 
 ### What colours go with a sage green living room?

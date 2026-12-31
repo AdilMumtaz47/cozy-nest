@@ -1,7 +1,7 @@
 ---
 title: "30 Modern Farmhouse Bedroom Ideas for a Fresh, Calm Retreat"
 slug: "modern-farmhouse-bedroom"
-description: "30 modern farmhouse bedroom ideas for a fresh, calm retreat , white shiplap, barn doors, exposed beams, layered linen and warm wood that make the bedroom feel restful."
+description: "30 modern farmhouse bedroom ideas with shiplap, warm wood, layered linen and calm colours for a fresh retreat."
 keyword: "modern farmhouse bedroom"
 category: "Bedroom Decor"
 date: "2026-11-24"

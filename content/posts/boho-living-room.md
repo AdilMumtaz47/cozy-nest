@@ -261,6 +261,11 @@ Leather and macrame are an unlikely pair that works, the smooth, warm leather ag
 - Start with a warm neutral base, anchor the seating with a natural fiber rug big enough for the furniture's front legs, then add textiles, plants and one or two handmade pieces at a time.
 - Edit as often as you add, and let the room collect slowly. If you want to see these same layers dressed for the holidays, our [30 Cozy Christmas Ideas for a Warm, Glowing Home](/posts/cozy-christmas/) shows the seasonal version.
 
+
+## Keep Exploring
+
+See our [sage green living room ideas](/posts/sage-green-living-room-decor-ideas/) for more ideas that work with this look. See our [January home reset ideas](/posts/january-home-reset-ideas-cozy-living-room/) for more ideas that work with this look. See our [gallery wall ideas for a living room](/posts/gallery-wall-ideas-living-room/) for more ideas that work with this look.
+
 ## Frequently Asked Questions
 
 ### What makes a living room feel boho?

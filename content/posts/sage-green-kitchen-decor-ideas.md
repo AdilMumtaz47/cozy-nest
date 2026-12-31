@@ -326,6 +326,11 @@ Start small and live with the change for a day before adding more. Natural light
 
 > TIP:QUICK: Repeat the main colour once nearby and leave one surface clear.
 
+
+## Keep Exploring
+
+See our [sage green living room ideas](/posts/sage-green-living-room-decor-ideas/) for more ideas that work with this look. See our [sage green bedroom ideas](/posts/sage-green-bedroom-decor-ideas/) for more ideas that work with this look. See our [small kitchen decor ideas](/posts/small-kitchen-decor-ideas/) for more ideas that work with this look.
+
 ## Frequently Asked Questions
 
 ### What colour goes best with sage green kitchen cabinets?

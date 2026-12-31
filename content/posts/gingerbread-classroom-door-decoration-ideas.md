@@ -1,7 +1,7 @@
 ---
 title: "30 Gingerbread Classroom Door Decoration Ideas for a Sweet School Christmas"
 slug: "gingerbread-classroom-door-decoration-ideas"
-description: "Discover 30 gingerbread classroom door decoration ideas , candy cane columns, peppermint wreaths, student made gingerbread people and more , to turn your classroom door into the sweetest welcome in school."
+description: "30 gingerbread classroom door decoration ideas with candy cane columns, wreaths and student made festive details."
 keyword: "gingerbread classroom door decoration ideas"
 category: "Christmas Decor"
 date: "2026-12-04"

@@ -381,6 +381,11 @@ Add one candle on the vanity in the evening. Brick looks especially handsome in 
 - Soft layers do the rest. Folded towels, a fringed throw, wood, brick and a patterned rug warm white tile and porcelain.
 - Keep flames safe and simple. One gentle scent, clear paths for wet feet and candles blown out before you leave the room.
 
+
+## Keep Exploring
+
+See our [bathroom decor ideas for small spaces](/posts/bathroom-decor-ideas-small-spaces/) for more ideas that work with this look. See our [apartment bathroom decor ideas](/posts/bathroom-decor-ideas-apartment/) for more ideas that work with this look. See our [cozy winter home ideas](/posts/winter-home/) for more ideas that work with this look.
+
 ## Frequently Asked Questions
 
 ### How do I make my bathroom cozy in winter?

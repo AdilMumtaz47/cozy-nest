@@ -1,7 +1,7 @@
 ---
 title: "30 Hallway Decor Ideas for a Warm First Impression"
 slug: "hallway-decor-ideas"
-description: "30 hallway decor ideas for a warm first impression , console tables, mirrors, runners, gallery walls and clever storage that turn a plain passage into a welcoming entrance."
+description: "30 hallway decor ideas with runners, mirrors, lighting and storage for a warm and welcoming entry."
 keyword: "hallway decor ideas"
 category: "Hallway Decor"
 date: "2026-11-24"

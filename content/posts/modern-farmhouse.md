@@ -1,7 +1,7 @@
 ---
 title: "30 Modern Farmhouse Ideas for a Fresh, Warm Home"
 slug: "modern-farmhouse"
-description: "30 modern farmhouse ideas for a fresh, warm home , shiplap walls, wood beams, white kitchens, cozy bedrooms and covered porches that make the whole house feel gathered."
+description: "30 modern farmhouse decor ideas with warm wood, white walls, black accents and layered textures for a calm home."
 keyword: "modern farmhouse"
 category: "Home Decor"
 date: "2026-11-24"

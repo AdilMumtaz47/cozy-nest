@@ -1,7 +1,7 @@
 ---
 title: "30 Coffee Bar Ideas DIY for a Cozy Kitchen Corner"
 slug: "coffee-bar-ideas-diy"
-description: "30 coffee bar ideas diy for a cozy kitchen corner , floating shelves, rolling carts, mug racks, repurposed furniture and budget builds for your own home coffee station."
+description: "30 DIY coffee bar ideas with shelves, mugs, storage and warm styling for a practical kitchen corner."
 keyword: "coffee bar ideas diy"
 category: "Kitchen Decor"
 date: "2026-12-04"

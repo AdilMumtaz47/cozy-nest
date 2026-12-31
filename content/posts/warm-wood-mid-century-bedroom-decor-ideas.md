@@ -382,6 +382,11 @@ White fabric lightens a timber room and adds movement beside straight lines. Cho
 - Balance straight timber lines with round lamps, soft bedding and natural fibres.
 - Keep surfaces clear so grain, shape and warm light can do the decorating.
 
+
+## Keep Exploring
+
+See our [January bedroom reset ideas](/posts/january-bedroom-reset-ideas-cozy/) for more ideas that work with this look. See our [sage green bedroom ideas](/posts/sage-green-bedroom-decor-ideas/) for more ideas that work with this look. See our [mid century living room ideas](/posts/mid-century-modern-living-room-decor-ideas/) for more ideas that work with this look.
+
 ## Frequently Asked Questions
 
 ### What wood suits a mid century bedroom best?

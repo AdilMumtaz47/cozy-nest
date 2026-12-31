@@ -1,7 +1,7 @@
 ---
 title: "30 Bathroom Decor Ideas for a Calm, Spa Like Retreat"
 slug: "bathroom-decor-ideas"
-description: "30 bathroom decor ideas for a calm, spa like retreat , soft towels, warm wood, plants, mirrors and clever storage that make a small bathroom feel like a sanctuary."
+description: "30 bathroom decor ideas with calm colours, warm wood, soft towels and spa touches for a restful room."
 keyword: "bathroom decor ideas"
 category: "Bathroom Decor"
 date: "2026-11-24"

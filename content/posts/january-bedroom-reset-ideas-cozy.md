@@ -379,6 +379,11 @@ Choose washable natural fabrics that look good creased. When bedding forgives da
 - Keep winter warmth after Christmas with throws, cushions, wood, plants and candlelight, while festive pieces rest in storage.
 - Build one small night ritual, a lamp, a book, a warm drink or a bed tray, and repeat it until the room feels like yours again.
 
+
+## Keep Exploring
+
+See our [sage green bedroom ideas](/posts/sage-green-bedroom-decor-ideas/) for more ideas that work with this look. See our [warm wood bedroom ideas](/posts/warm-wood-mid-century-bedroom-decor-ideas/) for more ideas that work with this look. See our [neutral bedroom ideas](/posts/neutral-bedroom/) for more ideas that work with this look.
+
 ## Frequently Asked Questions
 
 ### How do I reset my bedroom in January?

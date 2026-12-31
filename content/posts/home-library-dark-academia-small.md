@@ -1,7 +1,7 @@
 ---
 title: "30 Home Library Dark Academia Small Ideas for a Moody Reading Nook"
 slug: "home-library-dark-academia-small"
-description: "30 home library dark academia small ideas for a moody reading nook , dark walls, wood shelves, brass lamps, leather chairs and small space layouts for a tiny library corner."
+description: "30 small dark academia home library ideas with moody shelves, warm lamps and rich wood for a reading nook."
 keyword: "home library dark academia small"
 category: "Home Decor"
 date: "2026-12-04"

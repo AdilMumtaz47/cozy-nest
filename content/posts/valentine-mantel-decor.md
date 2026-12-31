@@ -380,6 +380,11 @@ When the whole room joins in, keep the mantel itself simple, garland, candles, d
 - Then add roses if you want romance, a sign if you want a message, or lanterns if you want glow, and stop the moment the shelf looks full from the doorway.
 - If you want the garland to work beyond February, our [30 Garland on Mantle Ideas for Every Season](/posts/garland-on-mantle/) shows the same shelf dressed for every season of the year.
 
+
+## Keep Exploring
+
+See our [spring mantel decorating ideas](/posts/spring-mantel-decorating-ideas-with-tv/) for more ideas that work with this look. See our [January home reset ideas](/posts/january-home-reset-ideas-cozy-living-room/) for more ideas that work with this look. See our [cozy winter home ideas](/posts/winter-home/) for more ideas that work with this look.
+
 ## Frequently Asked Questions
 
 ### How do I decorate my mantel for Valentine's Day?

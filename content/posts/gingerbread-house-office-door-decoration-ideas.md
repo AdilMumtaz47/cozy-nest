@@ -1,7 +1,7 @@
 ---
 title: "30 Gingerbread House Office Door Decoration Ideas for a Festive Workplace"
 slug: "gingerbread-house-office-door-decoration-ideas"
-description: "Discover 30 gingerbread house office door decoration ideas , peppermint wreaths, candy cane columns, gingerbread welcome signs and more , to bring a sweet Christmas welcome to your office door."
+description: "30 gingerbread house office door decoration ideas with candy details and festive touches for a cheerful workplace."
 keyword: "gingerbread house office door decoration ideas"
 category: "Christmas Decor"
 date: "2026-12-04"

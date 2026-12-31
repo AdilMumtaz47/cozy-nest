@@ -379,6 +379,11 @@ Light the candles at the same time each evening to mark the end of work. Small r
 - Keep winter texture after Christmas, pinecones, greenery, wool, wood and candlelight, while red and gold holiday pieces rest in storage.
 - Build one small ritual corner, a reading chair, a side table or a lantern with a warm drink, and repeat it until the room feels like yours again.
 
+
+## Keep Exploring
+
+See our [cozy winter home ideas](/posts/winter-home/) for more ideas that work with this look. See our [sage green living room ideas](/posts/sage-green-living-room-decor-ideas/) for more ideas that work with this look. See our [Valentine mantel decor ideas](/posts/valentine-mantel-decor/) for more ideas that work with this look.
+
 ## Frequently Asked Questions
 
 ### How do I reset my living room in January?

@@ -1,7 +1,7 @@
 ---
 title: "30 Gingerbread Mantel Decor Ideas for a Sweet Christmas Fireplace"
 slug: "gingerbread-mantel-decor-ideas"
-description: "Discover 30 gingerbread mantel decor ideas, from a row of gingerbread houses and a classic brick mantel to plates of gingerbread cookies and a little red truck village, for a sweet Christmas fireplace."
+description: "30 gingerbread mantel decor ideas with gingerbread houses, garland, cookies and warm festive details."
 keyword: "gingerbread mantel decor ideas"
 category: "Christmas Decor"
 pin_url: "https://www.pinterest.com/pin/1151091986067237742/"

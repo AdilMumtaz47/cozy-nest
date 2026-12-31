@@ -1,7 +1,7 @@
 ---
 title: "30 Christmas Dining Room Decor Ideas for a Warm, Festive Gathering"
 slug: "christmas-dining-room-decor-ideas"
-description: "30 christmas dining room decor ideas for a warm, festive gathering , candlelit tables, greenery runners, plaid place settings and chandeliers dressed for the holidays."
+description: "30 Christmas dining room decor ideas with garland, candlelight, festive tables and warm colours for gathering."
 keyword: "christmas dining room decor ideas"
 category: "Dining Room Decor"
 date: "2026-11-24"
