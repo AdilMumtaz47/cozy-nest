@@ -336,3 +336,7 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 3px soli
 .header-follow{right:14px}
 .main-nav .nav-links a{padding:10px;font-size:14px}
 }
+
+/* Detailed SEO Jan 1 nav overflow guard */
+.main-nav{max-width:100%;overflow:hidden}.nav-inner{min-width:0;box-sizing:border-box}.nav-links{min-width:0;max-width:100%}
+@media(min-width:1024px){.main-nav .nav-links{flex-wrap:wrap;justify-content:center;overflow-x:visible}.main-nav .nav-links a{padding:11px 12px;font-size:14px}}

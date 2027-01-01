@@ -351,7 +351,7 @@ def md_to_html(body, meta):
                         title,
                     )
                     out.append(
-                        f'<figure><a class="pin-badge" href="{fig_pin}" target="_blank" rel="noopener">P</a>'
+                        f'<figure><a class="pin-badge" href="{fig_pin}" target="_blank" rel="noopener" aria-label="Save this idea on Pinterest">P</a>'
                         f'<img src="/images/{esc(meta["slug"])}/{esc(im["file"])}" '
                         f'alt="{esc(im["alt"])}"{size_attrs(meta["slug"], im["file"])} '
                         f'loading="lazy" decoding="async">'
@@ -797,7 +797,7 @@ def build_article(a, all_articles):
     if m.get("images"):
         fim = m["images"][0]
         hero_html = (
-            f'<div class="article-hero"><a class="pin-badge" href="{pin_url}" target="_blank" rel="noopener">P</a>'
+            f'<div class="article-hero"><a class="pin-badge" href="{pin_url}" target="_blank" rel="noopener" aria-label="Save this idea on Pinterest">P</a>'
             f'<img src="/images/{esc(slug)}/{esc(fim["file"])}" alt="{esc(fim["alt"])}" '
             f'width="1600" height="900" fetchpriority="high" decoding="async"></div>'
         )
@@ -957,7 +957,7 @@ def build_home(articles):
         # it — nested links are invalid HTML and the click would follow the
         # article). .feature is position:relative, so the badge still sits
         # over the top-left of the feature image, exactly as before.
-        badge = (f"<a class='pin-badge' href='{feat_pin}' target='_blank' rel='noopener'>P</a>"
+        badge = (f"<a class='pin-badge' href='{feat_pin}' target='_blank' rel='noopener' aria-label='Save this featured idea on Pinterest'>P</a>"
                  if feat_pin else "")
         hero = (
             f"<section class='feature'>{badge}<a href='/posts/{esc(fm['slug'])}/'>"
@@ -985,7 +985,7 @@ def build_home(articles):
             "valentine-mantel-decor",
         ]
         by_slug = {a["meta"].get("slug"): a for a in articles}
-        seasonal = [by_slug[s] for s in seasonal_slugs if s in by_slug]
+        seasonal = [by_slug[s] for s in seasonal_slugs if s in by_slug and s != FEATURED_SLUG]
         cats = categories_of(articles)
         category_order = {
             "Living Room Decor": 0,
@@ -1009,7 +1009,7 @@ def build_home(articles):
                 f"<section class='grid'>{cards}</section>"
             )
         for cat, items in ordered:
-            cards = "".join(card_html(a) for a in items)
+            cards = "".join(card_html(a) for a in items if a is not featured)
             n = len(items)
             sections.append(
                 f"<h2 class='section-title'>{esc(cat)}</h2>"
