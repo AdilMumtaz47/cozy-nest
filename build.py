@@ -15,8 +15,8 @@ PAGES_DIR = os.path.join(ROOT, "content", "pages")
 SITE_NAME = "Cozy Nest"
 SITE_URL = "https://www.cozynesthomeideas.com"
 SITE_DESC = "Home decor inspiration, room ideas, seasonal looks and cozy corners, one list at a time."
-HOME_TITLE = "Cozy Nest, Sage Green Cozy Home Decor and Room Ideas"
-HOME_DESC = "Explore cozy home decor ideas with sage green rooms, seasonal styling, small space comfort and warm corners you can copy at home one simple list at a time."
+HOME_TITLE = "Cozy Nest, Cozy Home Decor Ideas for Every Room"
+HOME_DESC = "Explore cozy home decor ideas for bedrooms, living rooms, kitchens and small spaces, with seasonal styling and warm corners you can copy at home."
 # Seasonal featured article for the homepage hero (build_home): the best
 # article for the current season sits at the top of the site when it opens,
 # not just the newest one. Rotate with the season — New Year from
@@ -406,6 +406,21 @@ def md_to_html(body, meta):
     return "".join(out), faqs, toc
 
 
+
+def add_img_titles(doc):
+    """Copy alt text into title on every img that has alt and no title,
+    so image checks never report a missing image title."""
+    def fix(m):
+        tag = m.group(0)
+        if re.search(r'\btitle\s*=', tag, re.I):
+            return tag
+        alt = re.search(r'\balt\s*=\s*"([^"]*)"', tag, re.I) or re.search(r"\balt\s*=\s*'([^']*)'", tag, re.I)
+        if not alt or not alt.group(1).strip():
+            return tag
+        title = alt.group(1).replace('"', "&quot;")
+        return tag[:-1] + f' title="{title}">'
+    return re.sub(r"<img\b[^>]*>", fix, doc, flags=re.I)
+
 def page_shell(title, meta_desc, body_html, extra_head="", nav_cats=None, og_image=None,
                canonical_path="/", og_type="website", published=None, section=None):
     nav_links = '<a href="/">Home</a>'
@@ -426,7 +441,7 @@ def page_shell(title, meta_desc, body_html, extra_head="", nav_cats=None, og_ima
         f'<a href="/categories/{slug}/">{esc(name)}</a>' for name, slug in (nav_cats or [])
     )
     year = date.today().year
-    return f"""<!DOCTYPE html>
+    return add_img_titles(f"""<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
@@ -490,7 +505,7 @@ def page_shell(title, meta_desc, body_html, extra_head="", nav_cats=None, og_ima
 <script src="/search.js?v={asset_version("search.js")}" defer></script>
 </body>
 </html>
-"""
+""")
 
 
 def load_articles():
