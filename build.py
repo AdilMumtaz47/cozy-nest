@@ -15,6 +15,8 @@ PAGES_DIR = os.path.join(ROOT, "content", "pages")
 SITE_NAME = "Cozy Nest"
 SITE_URL = "https://www.cozynesthomeideas.com"
 SITE_DESC = "Home decor inspiration, room ideas, seasonal looks and cozy corners, one list at a time."
+HOME_TITLE = "Cozy Nest, Sage Green Cozy Home Decor and Room Ideas"
+HOME_DESC = "Explore cozy home decor ideas with sage green rooms, seasonal styling, small space comfort and warm corners you can copy at home one simple list at a time."
 # Seasonal featured article for the homepage hero (build_home): the best
 # article for the current season sits at the top of the site when it opens,
 # not just the newest one. Rotate with the season — New Year from
@@ -1046,7 +1048,7 @@ def build_home(articles):
             og_image = (f"{SITE_URL}/images/{featured['meta']['slug']}/"
                         f"{featured['meta']['images'][0]['file']}")
     with open(os.path.join(ROOT, "index.html"), "w", encoding="utf-8") as f:
-        f.write(page_shell(SITE_NAME + ", Home Decor Ideas", SITE_DESC, body,
+        f.write(page_shell(HOME_TITLE, HOME_DESC, body,
                            nav_cats=nav_cats, og_image=og_image, canonical_path="/"))
 
 
