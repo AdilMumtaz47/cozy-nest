@@ -68,6 +68,14 @@ def plain_text(md):
     return " ".join(t.split())
 
 
+def publisher_org():
+    """Explicit publisher Organization with name, logo and url on every
+    article and page schema, so tools that do not resolve @id references
+    still read the publisher. Matches the visible site name and logo."""
+    return {"@type": "Organization", "@id": ORG_ID, "name": SITE_NAME,
+            "url": SITE_URL + "/",
+            "logo": {"@type": "ImageObject", "url": SITE_URL + LOGO_URL}}
+
 def json_ld(obj):
     return ('<script type="application/ld+json">'
             + json.dumps(obj, ensure_ascii=False).replace("</", "<\\/")
@@ -98,7 +106,7 @@ def site_schema():
                 "url": SITE_URL + "/",
                 "description": SITE_DESC,
                 "inLanguage": "en",
-                "publisher": {"@id": ORG_ID},
+                "publisher": publisher_org(),
                 "potentialAction": {
                     "@type": "SearchAction",
                     "target": {
@@ -424,6 +432,7 @@ def page_shell(title, meta_desc, body_html, extra_head="", nav_cats=None, og_ima
 {PINTEREST_VERIFY}
 <title>{esc(title)}</title>
 <meta name="description" content="{esc(meta_desc)}">
+<meta name="publisher" content="{esc(SITE_NAME)}">
 <link rel="canonical" href="{esc(canonical)}">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
 <meta property="og:title" content="{esc(title)}">
@@ -632,7 +641,7 @@ def build_pages(pages, nav_cats):
             "description": m.get("description", ""),
             "inLanguage": "en",
             "isPartOf": {"@id": WEBSITE_ID},
-            "about": {"@id": ORG_ID},
+            "about": {"@id": ORG_ID}, "publisher": publisher_org(),
         })
         body = (
             f'<div class="article-layout"><div class="article-col">'
@@ -686,7 +695,7 @@ def build_article(a, all_articles):
         "datePublished": m.get("date", ""),
         "dateModified": m.get("date", ""),
         "author": {"@id": ORG_ID},
-        "publisher": {"@id": ORG_ID},
+        "publisher": publisher_org(),
         "articleSection": m.get("category", ""),
         "inLanguage": "en",
         "isAccessibleForFree": True,
@@ -1060,7 +1069,7 @@ def build_categories(articles):
             "name": f"{cat} Ideas",
             "description": desc,
             "inLanguage": "en",
-            "isPartOf": {"@id": WEBSITE_ID},
+            "isPartOf": {"@id": WEBSITE_ID}, "publisher": publisher_org(),
             "mainEntity": {
                 "@type": "ItemList",
                 "numberOfItems": n,
